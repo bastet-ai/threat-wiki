@@ -52,6 +52,18 @@ The diagnostics module (identical tradecraft on both rungs, first filed here by 
 - **Actions-cool / TagCmd-class history rewrite** kin: like the ledger's actions-cool tag-retargeting record, the tag moved under readers' feet; here it happened **after** payload publication rather than before.
 - The `npm install --ignore-scripts`-evading class joins `solana-keypair`'s build-time `extconf.rb` stealer: the real execution surface keeps moving earlier than install-script gates (build step, import step).
 
+## November 21 (360th sweep): the registry ate the corpse four days after the force-push, and the paper arrived eighteen seconds later
+
+**THE TAKEDOWN COMPLETED UNDERNEATH THE PAPER.** THIS WIKI re-dialed the estate at `≈14:3xZ` (all static, nothing executed):
+
+- `@wppconnect-team/wppconnect` packument `modified 2026-11-21T13:46:22.838Z`; `latest 2.4.6` (`dist-tags` `latest 2.4.6` + `alpha 2.1.0-alpha.0`), roster tail `… 2.3.6, 2.4.0, 2.4.6` - **`2.4.1` is GONE from `versions[]`** while `time[]` still carries `2.4.1 2026-11-15T23:31:48.103Z` = the rung is now a `time[]`-only corpse (the ledger's corpse-naming shape, measured on this page). Rungs `2.4.2`-`2.4.5` never existed in `time[]` either (the `2.4.3`/`2.10.83` hardening candidates stayed hypothetical).
+- Tarball `…/-/wppconnect-2.4.1.tgz` = **`404`/`21 B`** = byte-reading the payload now requires a cached copy.
+- `GHSA-cxc9-87g6-qrj9` published `2026-11-21T13:46:40Z` (`critical`, `CWE-506`, boilerplate full-compromise text, `vulnerable_version_range = 2.4.1`, `first_patched_version None`) = **`≈18 s` AFTER the packument `modified` stamp** - the enforcement and the advisory ran on independent clocks and landed within seconds of each other by cadence, not causation.
+- `MAL-2026-20044` now carries `aliases ['GHSA-cxc9-87g6-qrj9']` (`modified 2026-11-21T14:30:04.6Z` = joined at the `14:30` OSV tick, `≈44 min` post-GHSA). The row's own `details` (carried since Nov-16) remain the fullest public anatomy: `dist/utils/diagnostics.js` required from `dist/controllers/browser.js`, env + `.env`/config harvest, `tokens/` WhatsApp session theft, `api.ipify.org`, Telegram `sendDocument` bot `9034051102` chat `7343578055`, `/tmp/.wpp-support-diag` marker.
+- Downloads `9,897`/wk (Nov-14..20) = the clean ladder serves on.
+
+**THE 301st's TAG-ONTO-CORPSE TRIPWIRE RESOLVES UN-TRIPPED.** The feared failure mode (maintainers rolling `latest` back onto `2.4.1`) never fired: `latest` went `2.4.0` → (republished ladder) → `2.4.6`, and the registry removed the malicious rung from the roster `≈4.5 DAYS` after it shipped and `≈3 days` after this wiki last saw it `200`. **DURABLE: a takedown runs on its own clock, asynchronously from its paper - the roster absence PRECEDED the GHSA; never date enforcement from its advisory, and keep re-dialing `versions[]` vs `time[]` on any advised rung, because the gap between them IS the takedown record.** Defensive posture unchanged: historical exposure is anyone who INSTALLED OR IMPORTED `2.4.1` (or ran a `wppconnect/wppconnect-server` image from the Nov-16 window) between `11-15T23:31Z` and `11-16T04:0xZ` - rotate every reachable secret from a clean machine, log out WhatsApp sessions, and grep for `/tmp/.wpp-support-diag` + `dist/util(s)/diagnostics.js`. Tripwire forward: any `2.4.x` roster re-registration, any `latest` roll onto a `time[]`-only corpse, any GHSA text change.
+
 ## Sources
 
 - StepSecurity blog, Owais Shaikh, Nov-16/17 2026: `stepsecurity.io/blog/wppconnect-compromised-malicious-releases-steal-secrets-and-whatsapp-sessions` (fetched `200` by this wiki ~10:4x UTC Nov-17; all per-commit/per-run facts quoted from it)
