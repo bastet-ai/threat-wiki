@@ -1678,7 +1678,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [data leak site](#data-leak-site) (3)
 - [data scraping](#data-scraping) (1)
 - [data theft](#data-theft) (11)
-- [data-exfiltration](#data-exfiltration) (2)
+- [data-exfiltration](#data-exfiltration) (3)
 - [data-quality](#data-quality) (1)
 - [data-wiping](#data-wiping) (1)
 - [database](#database) (1)
@@ -2485,6 +2485,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Go modules](#go-modules) (2)
 - [Go net/http user agent](#go-nethttp-user-agent) (1)
 - [Go stealer](#go-stealer) (1)
+- [go-binary](#go-binary) (1)
 - [Go2Tunnel](#go2tunnel) (1)
 - [GoCaracal](#gocaracal) (1)
 - [GoDaddy federation](#godaddy-federation) (1)
@@ -2837,7 +2838,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [insecure deserialization](#insecure-deserialization) (1)
 - [insider threat](#insider-threat) (1)
 - [Insomnia RAT](#insomnia-rat) (1)
-- [install-script](#install-script) (6)
+- [install-script](#install-script) (7)
 - [install-time execution](#install-time-execution) (7)
 - [install-time-execution](#install-time-execution) (2)
 - [install.res.1033.dll](#installres1033dll) (1)
@@ -3308,7 +3309,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [malicious releases](#malicious-releases) (2)
 - [malicious signed driver](#malicious-signed-driver) (1)
 - [malicious theme](#malicious-theme) (1)
-- [malicious-package](#malicious-package) (23)
+- [malicious-package](#malicious-package) (24)
 - [malicious-packages-queue](#malicious-packages-queue) (1)
 - [malvertising](#malvertising) (11)
 - [malware](#malware) (69)
@@ -3732,7 +3733,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [November-2026](#november-2026) (1)
 - [NoviSpy](#novispy) (1)
 - [Now Platform](#now-platform) (1)
-- [npm](#npm) (106)
+- [npm](#npm) (107)
 - [npm lifecycle hook](#npm-lifecycle-hook) (3)
 - [npm mirrors](#npm-mirrors) (1)
 - [npm supply-chain](#npm-supply-chain) (1)
@@ -4278,6 +4279,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [proof of deletion](#proof-of-deletion) (1)
 - [Proofpoint](#proofpoint) (2)
 - [protestware](#protestware) (1)
+- [protet](#protet) (1)
 - [Protobuf](#protobuf) (1)
 - [protobuf](#protobuf) (1)
 - [Proton Mail](#proton-mail) (1)
@@ -4348,6 +4350,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [python-snap7](#python-snap7) (1)
 - [pythonanywhere C2](#pythonanywhere-c2) (1)
 - [pythonw](#pythonw) (1)
+- [qdore.top](#qdoretop) (1)
 - [QEMU](#qemu) (1)
 - [Qianxin Threat Intelligence Center](#qianxin-threat-intelligence-center) (2)
 - [QiAnXin XLab](#qianxin-xlab) (4)
@@ -4524,6 +4527,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [repository exfiltration](#repository-exfiltration) (1)
 - [repository poisoning](#repository-poisoning) (3)
 - [repository secrets](#repository-secrets) (1)
+- [republish-squat](#republish-squat) (1)
 - [reqthrottle-lineage](#reqthrottle-lineage) (1)
 - [request smuggling](#request-smuggling) (1)
 - [require-time-beacon](#require-time-beacon) (1)
@@ -5204,7 +5208,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [supply chain](#supply-chain) (28)
 - [supply chain attack](#supply-chain-attack) (19)
 - [supply chain compromise](#supply-chain-compromise) (1)
-- [supply-chain](#supply-chain) (152)
+- [supply-chain](#supply-chain) (153)
 - [supply-chain attack](#supply-chain-attack) (2)
 - [supply-chain attribution](#supply-chain-attribution) (1)
 - [supply-chain integrity](#supply-chain-integrity) (1)
@@ -5423,7 +5427,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [tool use](#tool-use) (1)
 - [tool-call logging](#tool-call-logging) (1)
 - [tooling](#tooling) (6)
-- [tools](#tools) (101)
+- [tools](#tools) (102)
 - [Tor](#tor) (5)
 - [torrent-compromise](#torrent-compromise) (1)
 - [Tortoiseshell](#tortoiseshell) (2)
@@ -12668,6 +12672,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [UNC3753](../actors/unc3753.md)
 
 ## data-exfiltration
+- [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
 - [Oman government Iranian-nexus webshell C2](../ops/oman-government-iranian-nexus-webshell-c2.md)
 - [The `@accenturecodefoundry` scope squat](../ops/accenturecodefoundry-npm-fake-scope-hex-hostname-username-exfil-azurewebsites-october-2026.md)
 
@@ -15762,6 +15767,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## Go stealer
 - [StubMaker: 16 typosquatted RubyGems packages deliver Windows stealer](../ops/stubmaker-rubygems-typosquat-windows-stealer.md)
 
+## go-binary
+- [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
+
 ## Go2Tunnel
 - [Armored Likho](../actors/armored-likho.md)
 
@@ -17106,6 +17114,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Unit 42: CL-CRI-1171 "Untracked Nightmares", a pay-per-install marketplace behind…](../ops/unit42-clcri-1171-offerloader-ppi-marketplace-september-2026.md)
 
 ## install-script
+- [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
 - [`react-dropzone-v4`](../tools/react-dropzone-v4-npm-typosquat-canarytokens-preinstall-hostname-beacon-bane1010-october-2026.md)
 - [The `@accenturecodefoundry` scope squat](../ops/accenturecodefoundry-npm-fake-scope-hex-hostname-username-exfil-azurewebsites-october-2026.md)
 - [The `algamil7x` npm cluster](../ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026.md)
@@ -18925,6 +18934,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [13 malicious Packagist themes deliver iOS spyware and crypto-wallet seed theft (Socket / FUNNULL)](../ops/packagist-themes-ios-spyware-crypto-wallet-seed-theft-socket-funnull.md)
 
 ## malicious-package
+- [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
 - [`marocolor` (PyPI), a color-palette costume that at IMPORT time spawns two daemon threads](../ops/marocolor-pypi-telegram-file-stealer-fork-bomb-dos-kam193-october-2026.md)
 - [`react-dropzone-v4`](../tools/react-dropzone-v4-npm-typosquat-canarytokens-preinstall-hostname-beacon-bane1010-october-2026.md)
@@ -20643,6 +20653,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [@zereight/mcp-gitlab CVE-2026-61560](../tools/zereight-mcp-gitlab-cve-2026-61560-unauthenticated-sse-pat-exfiltration-september-2026.md)
 - [`@veai-ru/ai-agent` (npm), a malicious-by-design terminal AI coding AGENT](../tools/veai-ru-ai-agent-npm-ai-coding-agent-session-exfil-prompt-injection-keycloak-oauth-yandex-delivery-october-2026.md)
 - [`apache-httpclient2/6/7/10` (npm): one host-profiling beacon baked into four squatted names](../tools/npm-apache-httpclient-squats-host-profiling-beacon-8-152-163-60-8058-november-2026.md)
+- [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
 - [`passwordcracker` + `passwordcrackv2`](../tools/passwordcracker-passwordcrackv2-npm-url-pinned-git-tarball-windows-stager-limbomail-replit-october-2026.md)
 - [`react-dropzone-v4`](../tools/react-dropzone-v4-npm-typosquat-canarytokens-preinstall-hostname-beacon-bane1010-october-2026.md)
 - [`robdotty` npm six-name cohort, every published version is a one-line `require()` shim whose ONLY…](../tools/robdotty-flexmr-offregistry-url-deps-creditslib-npm-october-2026.md)
@@ -23695,6 +23706,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## protestware
 - [AI-augmented adversary operations](../patterns/ai-augmented-adversary-operations.md)
 
+## protet
+- [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
+
 ## Protobuf
 - [AryStinger legacy-router recon proxy network](../ops/arystinger-legacy-router-recon-proxy-network.md)
 
@@ -23987,6 +24001,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## pythonw
 - [TerminalFix](../ops/terminalfix-clickfix-reverse-tunnel-multistage-microsoft-august-2026.md)
+
+## qdore.top
+- [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
 
 ## QEMU
 - [VMs won't contain cyber-capable agents: GPT-5.6-Cyber escapes QEMU/KVM three times](../patterns/vms-wont-contain-cyber-capable-agents-trail-of-bits.md)
@@ -24713,6 +24730,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## repository secrets
 - [Mandiant IR case study](../ops/mandiant-ai-coding-assistant-session-hijack-shai-hulud-saas-september-2026.md)
+
+## republish-squat
+- [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
 
 ## reqthrottle-lineage
 - [RubyGems 24-gem crypto-utility fleet, the `45.138.12.177` C2 RETURNS under fresh names](../ops/rubygems-crypto-utils-24-gem-fleet-c2-return-reqthrottle-grammar-45-138-12-177-october-2026.md)
@@ -27296,6 +27316,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [@copilot-mcp/apex macOS infostealer campaign](../ops/copilot-mcp-apex-macos-infostealer.md)
 - [@marketfront / @tqm-mfe dependency-confusion stealer](../ops/marketfront-tqm-mfe-dependency-confusion-stealer.md)
 - [@withgoogle/stitch-sdk scope squat](../ops/withgoogle-stitch-sdk-scope-squat.md)
+- [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
 - [actions-cool GitHub Actions tag compromise](../ops/actions-cool-github-actions-tag-compromise.md)
 - [Agent skill marketplace poisoning](../patterns/agent-skill-marketplace-poisoning.md)
@@ -28244,6 +28265,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [`@veai-ru/ai-agent` (npm), a malicious-by-design terminal AI coding AGENT](../tools/veai-ru-ai-agent-npm-ai-coding-agent-session-exfil-prompt-injection-keycloak-oauth-yandex-delivery-october-2026.md)
 - [`agentaix` + `media-manager5` (PyPI), the `2026-10-agentaix` two-name RAT pair](../tools/agentaix-media-manager5-pypi-rat-pythonanywhere-c2-kam193-october-2026.md)
 - [`apache-httpclient2/6/7/10` (npm): one host-profiling beacon baked into four squatted names](../tools/npm-apache-httpclient-squats-host-profiling-beacon-8-152-163-60-8058-november-2026.md)
+- [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
 - [`ig-gox` (PyPI), a "Gox Secure Runtime Engine for Android Termux" that is really an import-time…](../tools/ig-gox-pypi-termux-license-gated-inmemory-exec-loader-goxtools-shop-october-2026.md)
 - [`mrcl2suhail` (PyPI), a bare-socket reverse shell inside a document-integrity costume](../tools/mrcl2suhail-pypi-bare-socket-reverse-shell-pinggy-tunnel-november-2026.md)
 - [`npp-ml` (PyPI), a "Notepad++ with ML" costume that SWAPPED ITS PAYLOAD TWICE IN FOUR DAYS and is…](../tools/npp-ml-pypi-notepadpp-costume-adexplorer-bundle-payload-swap-kam193-october-2026.md)
