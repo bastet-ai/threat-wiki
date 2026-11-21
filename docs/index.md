@@ -8,15 +8,15 @@ Threat intelligence notes, group profiles, named-person records, and defensive g
 
 ## Popular this week
 <!-- popular-this-week:auto -->
-_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-11-13 UTC (24066 of ~769 on-page requests attributable; 194 of 769 path batches ok)._
-- [@7nohe/openapi-react-query-codegen npm compromise via exposed publishing workflow](/ops/7nohe-openapi-react-query-codegen-npm-compromised-august-2026/) — 200 reads
+_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-11-14 UTC (26944 of ~772 on-page requests attributable; 772 of 772 path batches ok)._
+- [NGINX HTTP/2 CVE-2026-123633 and CVE-2026-123007 unauthenticated RCE](/ops/nginx-http2-cve-2026-123633-cve-2026-123007-unauth-rce-wiz-f5-november-2026/) — 300 reads
+- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 245 reads
+- [Tag index](/notes/tag-index/) — 202 reads
+- [CISA KEV November 18, 2026 (LiteLLM, Apache Axis, REDCap, Synology)](/ops/cisa-kev-litellm-axis-redcap-synology-november-18-2026/) — 189 reads
 - [Source index](/notes/source-index/) — 157 reads
-- [TeamPCP](/actors/teampcp/) — 150 reads
-- [Tag index](/notes/tag-index/) — 147 reads
-- [Cavern Manticore](/actors/cavern-manticore/) — 140 reads
-- [Turla](/actors/turla/) — 133 reads
-- [Handala](/actors/handala/) — 131 reads
-- [Screening Serpens](/actors/screening-serpens/) — 130 reads
+- [TeamPCP](/actors/teampcp/) — 153 reads
+- [OpenAI Codex issue-labeler chain: prompt injection to npm publish keys](/ops/openai-codex-issue-labeler-prompt-injection-sandbox-escape-coreclr-memory-cache-poisoning-npm-publish-chain-depi-november-2026/) — 149 reads
+- [Handala](/actors/handala/) — 135 reads
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
