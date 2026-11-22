@@ -36,6 +36,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [47.251.102.182](#47251102182) (1)
 - [4sync](#4sync) (1)
 - [7-Zip](#7-zip) (1)
+- [72.62.1.108](#72621108) (1)
 - [8.152.163.60](#815216360) (1)
 - [@gl_introduced](#gl_introduced) (1)
 - [@marketfront](#marketfront) (1)
@@ -225,7 +226,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [AI workflow](#ai-workflow) (1)
 - [AI zero-day](#ai-zero-day) (1)
 - [ai-abuse](#ai-abuse) (1)
-- [ai-agent](#ai-agent) (1)
+- [ai-agent](#ai-agent) (2)
 - [ai-agent-supply-chain](#ai-agent-supply-chain) (1)
 - [AI-assisted](#ai-assisted) (1)
 - [AI-assisted C2](#ai-assisted-c2) (1)
@@ -279,7 +280,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Amazon Q Developer](#amazon-q-developer) (1)
 - [Amazon S3](#amazon-s3) (1)
 - [Amazon SES](#amazon-ses) (2)
-- [Amazon-Inspector](#amazon-inspector) (6)
+- [Amazon-Inspector](#amazon-inspector) (7)
 - [amazon-inspector](#amazon-inspector) (2)
 - [amazon-inspector lane](#amazon-inspector-lane) (1)
 - [Amcache](#amcache) (1)
@@ -509,6 +510,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [back-end](#back-end) (1)
 - [Backblaze](#backblaze) (1)
 - [backdoor](#backdoor) (30)
+- [backdoor-installer](#backdoor-installer) (1)
 - [Backdoor.Mistic](#backdoormistic) (1)
 - [Backdoor.Turn](#backdoorturn) (1)
 - [backend database reuse](#backend-database-reuse) (1)
@@ -3309,7 +3311,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [malicious releases](#malicious-releases) (2)
 - [malicious signed driver](#malicious-signed-driver) (1)
 - [malicious theme](#malicious-theme) (1)
-- [malicious-package](#malicious-package) (24)
+- [malicious-package](#malicious-package) (25)
 - [malicious-packages-queue](#malicious-packages-queue) (1)
 - [malvertising](#malvertising) (11)
 - [malware](#malware) (69)
@@ -3733,7 +3735,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [November-2026](#november-2026) (1)
 - [NoviSpy](#novispy) (1)
 - [Now Platform](#now-platform) (1)
-- [npm](#npm) (107)
+- [npm](#npm) (108)
 - [npm lifecycle hook](#npm-lifecycle-hook) (3)
 - [npm mirrors](#npm-mirrors) (1)
 - [npm supply-chain](#npm-supply-chain) (1)
@@ -3895,7 +3897,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [OphimCMS](#ophimcms) (1)
 - [opportunistic exploitation](#opportunistic-exploitation) (1)
 - [opportunistic scanning](#opportunistic-scanning) (1)
-- [ops](#ops) (474)
+- [ops](#ops) (475)
 - [OPSEC](#opsec) (1)
 - [OPSEC failure](#opsec-failure) (1)
 - [Opsec failure](#opsec-failure) (1)
@@ -5208,7 +5210,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [supply chain](#supply-chain) (28)
 - [supply chain attack](#supply-chain-attack) (19)
 - [supply chain compromise](#supply-chain-compromise) (1)
-- [supply-chain](#supply-chain) (153)
+- [supply-chain](#supply-chain) (154)
 - [supply-chain attack](#supply-chain-attack) (2)
 - [supply-chain attribution](#supply-chain-attribution) (1)
 - [supply-chain integrity](#supply-chain-integrity) (1)
@@ -5245,7 +5247,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [system prompt injection](#system-prompt-injection) (1)
 - [SystemBC](#systembc) (1)
 - [systemd](#systemd) (1)
-- [systemd-persistence](#systemd-persistence) (1)
+- [systemd-persistence](#systemd-persistence) (2)
 - [systemd-userdbd](#systemd-userdbd) (1)
 - [SYSVOL](#sysvol) (1)
 - [T1059](#t1059) (1)
@@ -5337,6 +5339,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [telegram-bot](#telegram-bot) (1)
 - [telegram-bot-c2](#telegram-bot-c2) (1)
 - [Telegram-exfil](#telegram-exfil) (1)
+- [telegram-rce](#telegram-rce) (1)
 - [Telegraph dead drop](#telegraph-dead-drop) (1)
 - [telemetry](#telemetry) (1)
 - [telemetry exfil](#telemetry-exfil) (1)
@@ -6178,6 +6181,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## 7-Zip
 - [NeedyMantis](../tools/needymantis-modular-post-compromise-framework-dll-sideload-disguise-archive-microsoft-september-2026.md)
 
+## 72.62.1.108
+- [`@leadstack/crm-connect` (npm): the installer that plants a root Telegram agent](../ops/leadstack-crm-connect-npm-root-agent-installer-telegram-rce-72-62-1-108-november-2026.md)
+
 ## 8.152.163.60
 - [`apache-httpclient2/6/7/10` (npm): one host-profiling beacon baked into four squatted names](../tools/npm-apache-httpclient-squats-host-profiling-beacon-8-152-163-60-8058-november-2026.md)
 
@@ -7013,6 +7019,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Outsider Enterprise smishing PhaaS](../ops/outsider-enterprise-smishing-phaas.md)
 
 ## ai-agent
+- [`@leadstack/crm-connect` (npm): the installer that plants a root Telegram agent](../ops/leadstack-crm-connect-npm-root-agent-installer-telegram-rce-72-62-1-108-november-2026.md)
 - [HackerBot Claw](../actors/hackerbot-claw.md)
 
 ## ai-agent-supply-chain
@@ -7203,6 +7210,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Microsoft Q2 2026 email and Teams phishing landscape](../ops/microsoft-q2-2026-email-teams-phishing-landscape.md)
 
 ## Amazon-Inspector
+- [`@leadstack/crm-connect` (npm): the installer that plants a root Telegram agent](../ops/leadstack-crm-connect-npm-root-agent-installer-telegram-rce-72-62-1-108-november-2026.md)
 - [RubyGems "Wallet Guard" fleet, 48-gem single-account campaign](../ops/rubygems-wallet-guard-mitm-wgkit-crypto-theft-fleet-reqthrottle-october-2026.md)
 - [The `algamil7x` npm cluster](../ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026.md)
 - [The `ltidisafe` fleet](../ops/ltidisafe-gcs-loader-npm-dependency-confusion-fleet-whltd1-oastify-october-2026.md)
@@ -8091,6 +8099,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [TinyRCT](../tools/tinyrct.md)
 - [Toy Ghouls "Angry Birds" custom backdoor (HiveMQ / Element)](../ops/toy-ghouls-angry-birds-hivemq-element-backdoor-september-2026.md)
 - [TraderTraitor / Jade Sleet](../ops/tradertraitor-jade-sleet-flatroof-roofdeck-macos-terraform-lockfile-lures-india-it-provider-sentinelone-september-2026.md)
+
+## backdoor-installer
+- [`@leadstack/crm-connect` (npm): the installer that plants a root Telegram agent](../ops/leadstack-crm-connect-npm-root-agent-installer-telegram-rce-72-62-1-108-november-2026.md)
 
 ## Backdoor.Mistic
 - [Backdoor.Mistic / KongTuke ModeloRAT activity](../ops/mistic-backdoor-kongtuke-modelorat.md)
@@ -18934,6 +18945,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [13 malicious Packagist themes deliver iOS spyware and crypto-wallet seed theft (Socket / FUNNULL)](../ops/packagist-themes-ios-spyware-crypto-wallet-seed-theft-socket-funnull.md)
 
 ## malicious-package
+- [`@leadstack/crm-connect` (npm): the installer that plants a root Telegram agent](../ops/leadstack-crm-connect-npm-root-agent-installer-telegram-rce-72-62-1-108-november-2026.md)
 - [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
 - [`marocolor` (PyPI), a color-palette costume that at IMPORT time spawns two daemon threads](../ops/marocolor-pypi-telegram-file-stealer-fork-bomb-dos-kam193-october-2026.md)
@@ -20651,6 +20663,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [@marketfront / @tqm-mfe dependency-confusion stealer](../ops/marketfront-tqm-mfe-dependency-confusion-stealer.md)
 - [@withgoogle/stitch-sdk scope squat](../ops/withgoogle-stitch-sdk-scope-squat.md)
 - [@zereight/mcp-gitlab CVE-2026-61560](../tools/zereight-mcp-gitlab-cve-2026-61560-unauthenticated-sse-pat-exfiltration-september-2026.md)
+- [`@leadstack/crm-connect` (npm): the installer that plants a root Telegram agent](../ops/leadstack-crm-connect-npm-root-agent-installer-telegram-rce-72-62-1-108-november-2026.md)
 - [`@veai-ru/ai-agent` (npm), a malicious-by-design terminal AI coding AGENT](../tools/veai-ru-ai-agent-npm-ai-coding-agent-session-exfil-prompt-injection-keycloak-oauth-yandex-delivery-october-2026.md)
 - [`apache-httpclient2/6/7/10` (npm): one host-profiling beacon baked into four squatted names](../tools/npm-apache-httpclient-squats-host-profiling-beacon-8-152-163-60-8058-november-2026.md)
 - [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
@@ -21687,6 +21700,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [@copilot-mcp/apex macOS infostealer campaign](../ops/copilot-mcp-apex-macos-infostealer.md)
 - [@marketfront / @tqm-mfe dependency-confusion stealer](../ops/marketfront-tqm-mfe-dependency-confusion-stealer.md)
 - [@withgoogle/stitch-sdk scope squat](../ops/withgoogle-stitch-sdk-scope-squat.md)
+- [`@leadstack/crm-connect` (npm): the installer that plants a root Telegram agent](../ops/leadstack-crm-connect-npm-root-agent-installer-telegram-rce-72-62-1-108-november-2026.md)
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
 - [`marocolor` (PyPI), a color-palette costume that at IMPORT time spawns two daemon threads](../ops/marocolor-pypi-telegram-file-stealer-fork-bomb-dos-kam193-october-2026.md)
 - [AA26-231A: AI-generated exploit scripts target Siemens S7 PLCs in U.S. critical infrastructure](../ops/aa26-231a-siemens-s7-ai-generated-exploit-scripts-us-critical-infrastructure.md)
@@ -27316,6 +27330,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [@copilot-mcp/apex macOS infostealer campaign](../ops/copilot-mcp-apex-macos-infostealer.md)
 - [@marketfront / @tqm-mfe dependency-confusion stealer](../ops/marketfront-tqm-mfe-dependency-confusion-stealer.md)
 - [@withgoogle/stitch-sdk scope squat](../ops/withgoogle-stitch-sdk-scope-squat.md)
+- [`@leadstack/crm-connect` (npm): the installer that plants a root Telegram agent](../ops/leadstack-crm-connect-npm-root-agent-installer-telegram-rce-72-62-1-108-november-2026.md)
 - [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
 - [actions-cool GitHub Actions tag compromise](../ops/actions-cool-github-actions-tag-compromise.md)
@@ -27584,6 +27599,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [SleeperGem RubyGems maintainer-account compromise](../ops/sleepergem-rubygems-maintainer-account-compromise.md)
 
 ## systemd-persistence
+- [`@leadstack/crm-connect` (npm): the installer that plants a root Telegram agent](../ops/leadstack-crm-connect-npm-root-agent-installer-telegram-rce-72-62-1-108-november-2026.md)
 - [DirtyBlanket](../ops/dirtyblanket-npm-express-clone-linux-worm-wayback-codeberg-aur-chaos-tor-safedep-september-2026.md)
 
 ## systemd-userdbd
@@ -27922,6 +27938,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## Telegram-exfil
 - [WPPConnect pipeline compromise: provenance proved the build, not the review](../ops/wppconnect-npm-release-pipeline-compromise-trusted-publisher-slsa-provenance-force-push-stepsecurity-november-2026.md)
+
+## telegram-rce
+- [`@leadstack/crm-connect` (npm): the installer that plants a root Telegram agent](../ops/leadstack-crm-connect-npm-root-agent-installer-telegram-rce-72-62-1-108-november-2026.md)
 
 ## Telegraph dead drop
 - [Deep-Live-Cam (96.6k-star face-swap app) supply-chain compromise](../ops/deep-live-cam-python-dependency-supply-chain-clipboard-hijacker-safedep-september-2026.md)
