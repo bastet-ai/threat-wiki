@@ -82,3 +82,7 @@ Fifth registry read `≈31 h` after upload: PyPI JSON `200`, `releases` = `['1.0
 ## <a id="november-23-382nd-hold"></a>November 23 (382nd sweep, ~10:4x UTC): SIXTH SHELF READ - STILL LIVE `≈35 h` POST-UPLOAD, STILL `releases ['1.0.0']`
 
 Sixth registry read `≈35 h` after upload: PyPI JSON `200`, `simple/` `200`, `releases` = `['1.0.0']` ONLY = quarantine + `1.0.1`+ re-arm tripwires UN-TRIPPED sixth read running (artifact digests not re-pulled; carried pair `05135312…`/`3d22fa4b…` stands). Row `MAL-2026-20333` join clock continues (carried `aliases None` state; `GHSA-gwr7` `≈10 h`+ outside at read, honest-record). The package remains fully installable and unquarantined two days after this wiki's page went live — re-dial the `200`.
+
+## <a id="november-23-383rd-hold"></a>November 23 (383rd sweep, ~12:4x UTC): SEVENTH SHELF READ - STILL LIVE `≈44 h` POST-UPLOAD, `releases ['1.0.0']`, TRIPWIRES UN-TRIPPED SEVENTH RUNNING
+
+Seventh registry read `≈44 h` after upload: PyPI JSON `200`, `releases` = `['1.0.0']` ONLY = quarantine + `1.0.1`+ re-arm tripwires UN-TRIPPED seventh read running (artifact digests not re-pulled; carried pair `05135312…`/`3d22fa4b…` stands). Row `MAL-2026-20333` join clock ages (carried `aliases None`, `modified` frozen `00:45:04Z` = `≈12 h` post-`GHSA-gwr7`) - now past every join clock on the ledger this side of a day. The package has been live and fully installable for TWO DAYS since this wiki's page went public. Re-dial the `200`; the alarm is enforcement, not age.
