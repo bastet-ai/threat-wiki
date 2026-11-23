@@ -38,3 +38,7 @@ On 2026-11-20 the queue filer `w0rmsign` filed `ossf/malicious-packages#1819` (`
 
 ## Related
 - [algamil7x stream, 346th sweep](../ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026.md#november-20-three-hundred-and-forty-sixth-sweep)
+
+## November 23 382nd sweep: TWO YEARS SIX MONTHS OF ZERO PAPER CLOSED IN ONE MORNING
+
+The oldest zero-paper name on this ledger is papered: `MAL-2026-20352 string-utils-assistant` (`1.0.0`, `published 2026-11-20T00:00:00Z` = the `#1819` FILING stamp, `modified 2026-11-23T10:45:05.231Z` = the `10:45` tick, the 78th ingest-correlation positive) landed within minutes of `#1819` CLOSING at `10:22:22Z` — the 346th's `ZERO PAPER IS A READ-STATE WITH AN EXPIRY` law resolves at `≈717 days`: the OSV factory audits graveyard names, and the expiry was a queue-close, not a clock. Registry state UNCHANGED at read: packument `200` roster `[1.0.0]`, maintainer `acd125`, `modified` frozen `2024-11-05T07:15:12Z` = **advised-but-still-installable two years on**; the raw-TCP `exec` shell design (`47.251.102.182:8057`, `FILE_START`/`FILE_END` uploads) stands as captured, `47.251.102.182:8057` NOT re-dialed this sweep (carried, honest-record — due next sweep). DURABLE CARRIED: an aged zero-paper name stays on the hunt list until papered or dropped by the queue; watch `closed_at` on its filing, rows follow in minutes. Stream: [382nd sweep](../ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026.md#november-23-three-hundred-and-eighty-second-sweep).
