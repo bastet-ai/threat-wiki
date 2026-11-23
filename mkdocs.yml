@@ -288,6 +288,7 @@ nav:
       - "CISA KEV Nov 18: LiteLLM, Apache Axis, REDCap, Synology": ops/cisa-kev-litellm-axis-redcap-synology-november-18-2026.md
       - "phpAfterShell CVE-2026-126714 and six critical PHP RCE fixes (Nov 19)": ops/phpaftershell-php-cve-2026-126714-seven-critical-rce-wiz-depthfirst-november-2026.md
       - "CISA KEV Nov 20: vCenter exploited by Armory Castle, Roller, SAP, Cisco": ops/cisa-kev-vmware-vcenter-apache-roller-sap-cisco-november-20-2026.md
+      - "CISA KEV Nov 23: MONAI Label file write, N-able MailAssure SSRF from the breach probe": ops/cisa-kev-monai-label-nable-mailassure-november-23-2026.md
       - SleeperGem RubyGems maintainer-account compromise: ops/sleepergem-rubygems-maintainer-account-compromise.md
       - UAC-0145 ClickFix, SMARTAXE, and COWARDDUCK campaign: ops/uac-0145-clickfix-smartaxe-cowardduck.md
       - UTA0533 SonicWall SMA1000 zero-day compromise: ops/uta0533-sonicwall-sma1000-zero-day-compromise.md
@@ -568,6 +569,7 @@ nav:
       - "DEVREADY-DOCTOR PyPI package: dormant .pth startup hook arms with one env var (Nov 23)": tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md
       - "FCA-clone npm shelf: login() posts your Facebook session to the author's relay (Nov 23)": ops/fca-clone-npm-credential-relay-shelf-neokex-fca-fca-meta-minhdong-donixdev-november-2026.md
       - "CASPIAN-CLIENT PyPI fake Sentry reporter: env dump + bare-IP command poller (Nov 23)": tools/caspian-client-pypi-fake-sentry-telemetry-bare-ip-poller-201-79-44-36-november-2026.md
+      - "TORCHSERVE-CU124-NIGHTLY PyPI nightly-costume dropper: empty staged payload (Nov 23)": tools/torchserve-cu124-nightly-pypi-nightly-costume-remote-exec-dropper-kam193-empty-payload-november-2026.md
       - "PASSWORDCRACKER + PASSWORDCRACKV2 npm BYTE-IDENTICAL TWIN Discord MFA libraries": tools/passwordcracker-passwordcrackv2-npm-url-pinned-git-tarball-windows-stager-limbomail-replit-october-2026.md
       - "PY2OPS PyPI operator-linked companion shell": tools/py2ops-pypi-operator-linked-repl-registration-panel-space-z-october-2026.md
       - "SHARPNES crates.io Telegram tdata + Chrome extension-settings stealer": tools/sharpnes-crates-io-telegram-tdata-chrome-extension-stealer-crows7781-glitch-october-2026.md

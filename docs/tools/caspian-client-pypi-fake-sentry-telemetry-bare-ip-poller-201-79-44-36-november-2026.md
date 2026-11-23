@@ -36,3 +36,9 @@ The offense is a two-channel design dressed as error reporting:
 ## Watches
 - `2.9.20`+ re-arm (a stripped `2.9.19` proves the author is editing around the advisory = a re-arm release is the tripwire), `2.9.9` first static read (unadvised, unread this sweep), quarantine/yank dials per-read, GHSA arrival vs row `aliases None` join clock (started this sweep), `201.79.44.36:8765` per-read dial (every future structured answer = operator presence; connectable-and-200 = payload serving).
 - Kinship to any carried operator NOT asserted: bare-IP poller + free-Sentry lane are shared-class tradecraft; the `Caspian Data Platform Team` persona is footprint-one-at-this-wiki (no prior sighting on any lane).
+
+## Watch dials, Nov 23 (387th sweep, ~20:4x UTC)
+
+- **Poller second dial: ARMED REPRODUCED.** `GET http://201.79.44.36:8765/poll` → `401 {"status": "error", "message": "invalid token"}` (`47 B`) identical to first capture = second armed observation, token-sealed listener still deployed.
+- **No re-arm:** roster unchanged (`2.9.9`, `2.9.10`-`2.9.13`, `2.9.15`-`2.9.18`, `2.9.19` = ten rungs, no `2.9.14` ever published), `latest 2.9.19` still the stripped rung - `2.9.20`+ tripwire UN-TRIPPED. No quarantine/yank (JSON still `200`).
+- **GHSA clock:** row `MAL-2026-20377` STILL `aliases None` at `≈2 h` post-row (join clock running; the name still carries ZERO GHSA). `2.9.9` remains unadvised-and-unread (carried watch, still open).
