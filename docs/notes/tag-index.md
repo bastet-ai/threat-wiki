@@ -1914,7 +1914,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [DroneLink](#dronelink) (1)
 - [Dropbear](#dropbear) (1)
 - [Dropbox](#dropbox) (3)
-- [dropper](#dropper) (1)
+- [dropper](#dropper) (2)
 - [Drupal](#drupal) (1)
 - [dsh](#dsh) (1)
 - [DSM](#dsm) (1)
@@ -2043,6 +2043,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [enterprise proxy](#enterprise-proxy) (1)
 - [enterprise security](#enterprise-security) (1)
 - [Entra ID](#entra-id) (6)
+- [env-var-trigger](#env-var-trigger) (1)
 - [Environment Management Hub](#environment-management-hub) (1)
 - [environment variable theft](#environment-variable-theft) (2)
 - [environment variables](#environment-variables) (1)
@@ -2990,7 +2991,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Kaitori](#kaitori) (1)
 - [Kali365](#kali365) (2)
 - [Kaltura](#kaltura) (1)
-- [kam193](#kam193) (5)
+- [kam193](#kam193) (6)
 - [kam193-lane](#kam193-lane) (1)
 - [Kaspersky](#kaspersky) (5)
 - [kaspersky](#kaspersky) (1)
@@ -3311,7 +3312,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [malicious releases](#malicious-releases) (2)
 - [malicious signed driver](#malicious-signed-driver) (1)
 - [malicious theme](#malicious-theme) (1)
-- [malicious-package](#malicious-package) (25)
+- [malicious-package](#malicious-package) (26)
 - [malicious-packages-queue](#malicious-packages-queue) (1)
 - [malvertising](#malvertising) (11)
 - [malware](#malware) (69)
@@ -4077,7 +4078,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [PerfectPioneer](#perfectpioneer) (1)
 - [PerfWatson2.exe](#perfwatson2exe) (1)
 - [Perplexity AI](#perplexity-ai) (1)
-- [persistence](#persistence) (41)
+- [persistence](#persistence) (42)
 - [persistent admin account](#persistent-admin-account) (1)
 - [persistent root access](#persistent-root-access) (1)
 - [persona operations](#persona-operations) (1)
@@ -4311,6 +4312,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [PteroSetup](#pterosetup) (2)
 - [PteroVDoor](#pterovdoor) (2)
 - [PTH persistence](#pth-persistence) (1)
+- [pth-hook](#pth-hook) (1)
 - [pub.dev](#pubdev) (1)
 - [public exploit](#public-exploit) (3)
 - [public file-transfer exfiltration](#public-file-transfer-exfiltration) (1)
@@ -4341,7 +4343,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [PyArmor](#pyarmor) (4)
 - [PyInstaller](#pyinstaller) (2)
 - [PyPI](#pypi) (27)
-- [pypi](#pypi) (4)
+- [pypi](#pypi) (5)
 - [pypls/requests](#pyplsrequests) (1)
 - [Python](#python) (23)
 - [Python extension modules](#python-extension-modules) (1)
@@ -5210,7 +5212,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [supply chain](#supply-chain) (28)
 - [supply chain attack](#supply-chain-attack) (19)
 - [supply chain compromise](#supply-chain-compromise) (1)
-- [supply-chain](#supply-chain) (154)
+- [supply-chain](#supply-chain) (155)
 - [supply-chain attack](#supply-chain-attack) (2)
 - [supply-chain attribution](#supply-chain-attribution) (1)
 - [supply-chain integrity](#supply-chain-integrity) (1)
@@ -5430,7 +5432,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [tool use](#tool-use) (1)
 - [tool-call logging](#tool-call-logging) (1)
 - [tooling](#tooling) (6)
-- [tools](#tools) (102)
+- [tools](#tools) (103)
 - [Tor](#tor) (5)
 - [torrent-compromise](#torrent-compromise) (1)
 - [Tortoiseshell](#tortoiseshell) (2)
@@ -13634,6 +13636,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Stock exchange executive mailbox espionage](../ops/stock-exchange-executive-mailbox-espionage.md)
 
 ## dropper
+- [`devready-doctor` (PyPI): a `.pth` startup-hook dropper that stays silent until one env var is set](../tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md)
 - [procwire / routecraft npm Windows dropper](../ops/procwire-routecraft-npm-windows-dropper.md)
 
 ## Drupal
@@ -14096,6 +14099,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Kali365 device-code phishing expansion](../ops/kali365-device-code-phishing-expansion.md)
 - [ROADtools](../tools/roadtools.md)
 - [Zimbra SNMP command injection in CISA KEV; Microsoft patches Entra ID deserialization flaw](../ops/cisa-kev-microsoft-entra-zimbra-august-21-2026.md)
+
+## env-var-trigger
+- [`devready-doctor` (PyPI): a `.pth` startup-hook dropper that stays silent until one env var is set](../tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md)
 
 ## Environment Management Hub
 - [Oracle PeopleSoft CVE-2026-35273 ShinyHunters exploitation](../ops/oracle-peoplesoft-cve-2026-35273-shinyhunters.md)
@@ -17698,6 +17704,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## kam193
 - [`agentaix` + `media-manager5` (PyPI), the `2026-10-agentaix` two-name RAT pair](../tools/agentaix-media-manager5-pypi-rat-pythonanywhere-c2-kam193-october-2026.md)
+- [`devready-doctor` (PyPI): a `.pth` startup-hook dropper that stays silent until one env var is set](../tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md)
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
 - [`npp-ml` (PyPI), a "Notepad++ with ML" costume that SWAPPED ITS PAYLOAD TWICE IN FOUR DAYS and is…](../tools/npp-ml-pypi-notepadpp-costume-adexplorer-bundle-payload-swap-kam193-october-2026.md)
 - [`webreader` + `pafer` (PyPI), the kam193 `2026-10-webreader` pickle-as-config RAT pair](../tools/webreader-pafer-pypi-pickle-config-bypit-pth-npoint-supabase-kam193-october-2026.md)
@@ -18947,6 +18954,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## malicious-package
 - [`@leadstack/crm-connect` (npm): the installer that plants a root Telegram agent](../ops/leadstack-crm-connect-npm-root-agent-installer-telegram-rce-72-62-1-108-november-2026.md)
 - [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
+- [`devready-doctor` (PyPI): a `.pth` startup-hook dropper that stays silent until one env var is set](../tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md)
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
 - [`marocolor` (PyPI), a color-palette costume that at IMPORT time spawns two daemon threads](../ops/marocolor-pypi-telegram-file-stealer-fork-bomb-dos-kam193-october-2026.md)
 - [`react-dropzone-v4`](../tools/react-dropzone-v4-npm-typosquat-canarytokens-preinstall-hostname-beacon-bane1010-october-2026.md)
@@ -22871,6 +22879,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## persistence
 - [@copilot-mcp/apex macOS infostealer campaign](../ops/copilot-mcp-apex-macos-infostealer.md)
 - [`agentaix` + `media-manager5` (PyPI), the `2026-10-agentaix` two-name RAT pair](../tools/agentaix-media-manager5-pypi-rat-pythonanywhere-c2-kam193-october-2026.md)
+- [`devready-doctor` (PyPI): a `.pth` startup-hook dropper that stays silent until one env var is set](../tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md)
 - [Bitwarden / Checkmarx Shai-Hulud Third Coming campaign](../ops/bitwarden-checkmarx-shai-hulud-third-coming.md)
 - [CanisterWorm](../tools/canisterworm.md)
 - [ChainDrop keyv / cacheable npm worm](../ops/chaindrop-keyv-cacheable-npm-worm.md)
@@ -23832,6 +23841,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## PTH persistence
 - [`webreader` + `pafer` (PyPI), the kam193 `2026-10-webreader` pickle-as-config RAT pair](../tools/webreader-pafer-pypi-pickle-config-bypit-pth-npoint-supabase-kam193-october-2026.md)
 
+## pth-hook
+- [`devready-doctor` (PyPI): a `.pth` startup-hook dropper that stays silent until one env var is set](../tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md)
+
 ## pub.dev
 - [XCSSET hides inside a pub.dev Flutter package: `universal_file_viewer` (Aikido, Sep 8, 2026)](../ops/xcsset-pub-dev-flutter-universal-file-viewer-aikido-september-2026.md)
 
@@ -23958,6 +23970,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Xinference PyPI compromise](../ops/xinference-pypi-compromise.md)
 
 ## pypi
+- [`devready-doctor` (PyPI): a `.pth` startup-hook dropper that stays silent until one env var is set](../tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md)
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
 - [`ukraine69` (PyPI)](../tools/ukraine69-pypi-telegram-vault-deletion-goygram-self-cleaning-queue-1646-october-2026.md)
 - [supplychain.local](../ops/supplychain-local-memtensor-npm-pypi-go-worm-aikido-september-2026.md)
@@ -27332,6 +27345,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [@withgoogle/stitch-sdk scope squat](../ops/withgoogle-stitch-sdk-scope-squat.md)
 - [`@leadstack/crm-connect` (npm): the installer that plants a root Telegram agent](../ops/leadstack-crm-connect-npm-root-agent-installer-telegram-rce-72-62-1-108-november-2026.md)
 - [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
+- [`devready-doctor` (PyPI): a `.pth` startup-hook dropper that stays silent until one env var is set](../tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md)
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
 - [actions-cool GitHub Actions tag compromise](../ops/actions-cool-github-actions-tag-compromise.md)
 - [Agent skill marketplace poisoning](../patterns/agent-skill-marketplace-poisoning.md)
@@ -28285,6 +28299,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [`agentaix` + `media-manager5` (PyPI), the `2026-10-agentaix` two-name RAT pair](../tools/agentaix-media-manager5-pypi-rat-pythonanywhere-c2-kam193-october-2026.md)
 - [`apache-httpclient2/6/7/10` (npm): one host-profiling beacon baked into four squatted names](../tools/npm-apache-httpclient-squats-host-profiling-beacon-8-152-163-60-8058-november-2026.md)
 - [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
+- [`devready-doctor` (PyPI): a `.pth` startup-hook dropper that stays silent until one env var is set](../tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md)
 - [`ig-gox` (PyPI), a "Gox Secure Runtime Engine for Android Termux" that is really an import-time…](../tools/ig-gox-pypi-termux-license-gated-inmemory-exec-loader-goxtools-shop-october-2026.md)
 - [`mrcl2suhail` (PyPI), a bare-socket reverse shell inside a document-integrity costume](../tools/mrcl2suhail-pypi-bare-socket-reverse-shell-pinggy-tunnel-november-2026.md)
 - [`npp-ml` (PyPI), a "Notepad++ with ML" costume that SWAPPED ITS PAYLOAD TWICE IN FOUR DAYS and is…](../tools/npp-ml-pypi-notepadpp-costume-adexplorer-bundle-payload-swap-kam193-october-2026.md)

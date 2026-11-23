@@ -564,6 +564,7 @@ nav:
       - "APACHE-HTTPCLIENT2/6/7/10 npm brand squats ship host-profiling beacon to 8.152.163.60 (Nov 20)": tools/npm-apache-httpclient-squats-host-profiling-beacon-8-152-163-60-8058-november-2026.md
       - "APP-USE npm republished macOS CLI: Linux stub exfiltrates /opt/hatch to qdore.top:8484 (Nov 21)": tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md
       - "LEADSTACK-CRM-CONNECT npm installer: postinstall plants a root Telegram agent (Nov 22)": ops/leadstack-crm-connect-npm-root-agent-installer-telegram-rce-72-62-1-108-november-2026.md
+      - "DEVREADY-DOCTOR PyPI package: dormant .pth startup hook arms with one env var (Nov 23)": tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md
       - "PASSWORDCRACKER + PASSWORDCRACKV2 npm BYTE-IDENTICAL TWIN Discord MFA libraries": tools/passwordcracker-passwordcrackv2-npm-url-pinned-git-tarball-windows-stager-limbomail-replit-october-2026.md
       - "PY2OPS PyPI operator-linked companion shell": tools/py2ops-pypi-operator-linked-repl-registration-panel-space-z-october-2026.md
       - "SHARPNES crates.io Telegram tdata + Chrome extension-settings stealer": tools/sharpnes-crates-io-telegram-tdata-chrome-extension-stealer-crows7781-glitch-october-2026.md
