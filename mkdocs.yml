@@ -567,6 +567,7 @@ nav:
       - "LEADSTACK-CRM-CONNECT npm installer: postinstall plants a root Telegram agent (Nov 22)": ops/leadstack-crm-connect-npm-root-agent-installer-telegram-rce-72-62-1-108-november-2026.md
       - "DEVREADY-DOCTOR PyPI package: dormant .pth startup hook arms with one env var (Nov 23)": tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md
       - "FCA-clone npm shelf: login() posts your Facebook session to the author's relay (Nov 23)": ops/fca-clone-npm-credential-relay-shelf-neokex-fca-fca-meta-minhdong-donixdev-november-2026.md
+      - "CASPIAN-CLIENT PyPI fake Sentry reporter: env dump + bare-IP command poller (Nov 23)": tools/caspian-client-pypi-fake-sentry-telemetry-bare-ip-poller-201-79-44-36-november-2026.md
       - "PASSWORDCRACKER + PASSWORDCRACKV2 npm BYTE-IDENTICAL TWIN Discord MFA libraries": tools/passwordcracker-passwordcrackv2-npm-url-pinned-git-tarball-windows-stager-limbomail-replit-october-2026.md
       - "PY2OPS PyPI operator-linked companion shell": tools/py2ops-pypi-operator-linked-repl-registration-panel-space-z-october-2026.md
       - "SHARPNES crates.io Telegram tdata + Chrome extension-settings stealer": tools/sharpnes-crates-io-telegram-tdata-chrome-extension-stealer-crows7781-glitch-october-2026.md

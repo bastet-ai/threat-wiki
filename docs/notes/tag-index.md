@@ -549,6 +549,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [banking malware](#banking-malware) (4)
 - [banking trojan](#banking-trojan) (4)
 - [bare socket](#bare-socket) (1)
+- [bare-ip](#bare-ip) (1)
 - [Baron Samedit](#baron-samedit) (1)
 - [Barracuda](#barracuda) (1)
 - [Base58Check](#base58check) (1)
@@ -1172,7 +1173,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [credential stuffing](#credential-stuffing) (2)
 - [credential theft](#credential-theft) (92)
 - [credential-stealer](#credential-stealer) (2)
-- [credential-theft](#credential-theft) (59)
+- [credential-theft](#credential-theft) (60)
 - [credit card theft](#credit-card-theft) (1)
 - [crimeware](#crimeware) (1)
 - [criminal infrastructure](#criminal-infrastructure) (1)
@@ -3325,7 +3326,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [malicious releases](#malicious-releases) (2)
 - [malicious signed driver](#malicious-signed-driver) (1)
 - [malicious theme](#malicious-theme) (1)
-- [malicious-package](#malicious-package) (26)
+- [malicious-package](#malicious-package) (27)
 - [malicious-packages-queue](#malicious-packages-queue) (1)
 - [malvertising](#malvertising) (11)
 - [malware](#malware) (69)
@@ -4358,7 +4359,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [PyArmor](#pyarmor) (4)
 - [PyInstaller](#pyinstaller) (2)
 - [PyPI](#pypi) (27)
-- [pypi](#pypi) (5)
+- [pypi](#pypi) (6)
 - [pypls/requests](#pyplsrequests) (1)
 - [Python](#python) (23)
 - [Python extension modules](#python-extension-modules) (1)
@@ -4823,6 +4824,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [SentinelOne](#sentinelone) (1)
 - [Sentry](#sentry) (1)
 - [Sentry abuse](#sentry-abuse) (1)
+- [sentry-abuse](#sentry-abuse) (1)
 - [SEO fraud](#seo-fraud) (3)
 - [SEO poisoning](#seo-poisoning) (10)
 - [Seqrite](#seqrite) (1)
@@ -5228,7 +5230,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [supply chain](#supply-chain) (28)
 - [supply chain attack](#supply-chain-attack) (19)
 - [supply chain compromise](#supply-chain-compromise) (1)
-- [supply-chain](#supply-chain) (155)
+- [supply-chain](#supply-chain) (156)
 - [supply-chain attack](#supply-chain-attack) (2)
 - [supply-chain attribution](#supply-chain-attribution) (1)
 - [supply-chain integrity](#supply-chain-integrity) (1)
@@ -5448,7 +5450,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [tool use](#tool-use) (1)
 - [tool-call logging](#tool-call-logging) (1)
 - [tooling](#tooling) (6)
-- [tools](#tools) (103)
+- [tools](#tools) (104)
 - [Tor](#tor) (5)
 - [torrent-compromise](#torrent-compromise) (1)
 - [Tortoiseshell](#tortoiseshell) (2)
@@ -5810,7 +5812,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Wasabi](#wasabi) (3)
 - [wastewater](#wastewater) (1)
 - [watch_queue](#watch_queue) (1)
-- [watchdog](#watchdog) (1)
+- [watchdog](#watchdog) (2)
 - [watchTowr](#watchtowr) (7)
 - [watchTowr Labs](#watchtowr-labs) (1)
 - [water](#water) (1)
@@ -8249,6 +8251,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## bare socket
 - [`mrcl2suhail` (PyPI), a bare-socket reverse shell inside a document-integrity costume](../tools/mrcl2suhail-pypi-bare-socket-reverse-shell-pinggy-tunnel-november-2026.md)
+
+## bare-ip
+- [`caspian-client` (PyPI): fake Sentry reporter exfiltrates env, polls a bare IP for commands](../tools/caspian-client-pypi-fake-sentry-telemetry-bare-ip-poller-201-79-44-36-november-2026.md)
 
 ## Baron Samedit
 - [UAT-10147: SPECTRE, BadIIS, and agentic-AI-augmented web-server intrusions](../ops/uat-10147-spectre-badiis-ai-augmented-web-server-campaign.md)
@@ -10890,6 +10895,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## credential-theft
 - [@7nohe/openapi-react-query-codegen npm compromise via exposed publishing workflow (Aug 28, 2026)](../ops/7nohe-openapi-react-query-codegen-npm-compromised-august-2026.md)
 - [@marketfront / @tqm-mfe dependency-confusion stealer](../ops/marketfront-tqm-mfe-dependency-confusion-stealer.md)
+- [`caspian-client` (PyPI): fake Sentry reporter exfiltrates env, polls a bare IP for commands](../tools/caspian-client-pypi-fake-sentry-telemetry-bare-ip-poller-201-79-44-36-november-2026.md)
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
 - [actions-cool GitHub Actions tag compromise](../ops/actions-cool-github-actions-tag-compromise.md)
 - [APT29](../actors/apt29-cozy-bear-midnight-blizzard.md)
@@ -19012,6 +19018,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## malicious-package
 - [`@leadstack/crm-connect` (npm): the installer that plants a root Telegram agent](../ops/leadstack-crm-connect-npm-root-agent-installer-telegram-rce-72-62-1-108-november-2026.md)
 - [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
+- [`caspian-client` (PyPI): fake Sentry reporter exfiltrates env, polls a bare IP for commands](../tools/caspian-client-pypi-fake-sentry-telemetry-bare-ip-poller-201-79-44-36-november-2026.md)
 - [`devready-doctor` (PyPI): a `.pth` startup-hook dropper that stays silent until one env var is set](../tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md)
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
 - [`marocolor` (PyPI), a color-palette costume that at IMPORT time spawns two daemon threads](../ops/marocolor-pypi-telegram-file-stealer-fork-bomb-dos-kam193-october-2026.md)
@@ -24036,6 +24043,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Xinference PyPI compromise](../ops/xinference-pypi-compromise.md)
 
 ## pypi
+- [`caspian-client` (PyPI): fake Sentry reporter exfiltrates env, polls a bare IP for commands](../tools/caspian-client-pypi-fake-sentry-telemetry-bare-ip-poller-201-79-44-36-november-2026.md)
 - [`devready-doctor` (PyPI): a `.pth` startup-hook dropper that stays silent until one env var is set](../tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md)
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
 - [`ukraine69` (PyPI)](../tools/ukraine69-pypi-telegram-vault-deletion-goygram-self-cleaning-queue-1646-october-2026.md)
@@ -25871,6 +25879,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## Sentry abuse
 - [Sicoob.Sdk NuGet banking certificate stealer](../ops/sicoob-sdk-nuget-banking-certificate-stealer.md)
 
+## sentry-abuse
+- [`caspian-client` (PyPI): fake Sentry reporter exfiltrates env, polls a bare IP for commands](../tools/caspian-client-pypi-fake-sentry-telemetry-bare-ip-poller-201-79-44-36-november-2026.md)
+
 ## SEO fraud
 - [SPECTRE (cross-platform C backdoor) and the Specter Linux rootkit](../tools/spectre-cross-platform-backdoor-specter-rootkit.md)
 - [UAT-10147](../actors/uat-10147.md)
@@ -27414,6 +27425,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [@withgoogle/stitch-sdk scope squat](../ops/withgoogle-stitch-sdk-scope-squat.md)
 - [`@leadstack/crm-connect` (npm): the installer that plants a root Telegram agent](../ops/leadstack-crm-connect-npm-root-agent-installer-telegram-rce-72-62-1-108-november-2026.md)
 - [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
+- [`caspian-client` (PyPI): fake Sentry reporter exfiltrates env, polls a bare IP for commands](../tools/caspian-client-pypi-fake-sentry-telemetry-bare-ip-poller-201-79-44-36-november-2026.md)
 - [`devready-doctor` (PyPI): a `.pth` startup-hook dropper that stays silent until one env var is set](../tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md)
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
 - [actions-cool GitHub Actions tag compromise](../ops/actions-cool-github-actions-tag-compromise.md)
@@ -28368,6 +28380,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [`agentaix` + `media-manager5` (PyPI), the `2026-10-agentaix` two-name RAT pair](../tools/agentaix-media-manager5-pypi-rat-pythonanywhere-c2-kam193-october-2026.md)
 - [`apache-httpclient2/6/7/10` (npm): one host-profiling beacon baked into four squatted names](../tools/npm-apache-httpclient-squats-host-profiling-beacon-8-152-163-60-8058-november-2026.md)
 - [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
+- [`caspian-client` (PyPI): fake Sentry reporter exfiltrates env, polls a bare IP for commands](../tools/caspian-client-pypi-fake-sentry-telemetry-bare-ip-poller-201-79-44-36-november-2026.md)
 - [`devready-doctor` (PyPI): a `.pth` startup-hook dropper that stays silent until one env var is set](../tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md)
 - [`ig-gox` (PyPI), a "Gox Secure Runtime Engine for Android Termux" that is really an import-time…](../tools/ig-gox-pypi-termux-license-gated-inmemory-exec-loader-goxtools-shop-october-2026.md)
 - [`mrcl2suhail` (PyPI), a bare-socket reverse shell inside a document-integrity costume](../tools/mrcl2suhail-pypi-bare-socket-reverse-shell-pinggy-tunnel-november-2026.md)
@@ -29885,6 +29898,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CISA KEV August 26, 2026 additions](../ops/cisa-kev-citrix-sql-server-august-26-2026.md)
 
 ## watchdog
+- [`caspian-client` (PyPI): fake Sentry reporter exfiltrates env, polls a bare IP for commands](../tools/caspian-client-pypi-fake-sentry-telemetry-bare-ip-poller-201-79-44-36-november-2026.md)
 - [Pirated media SilentCryptoMiner RAT campaign](../ops/pirated-media-silentcryptominer-rat-campaign.md)
 
 ## watchTowr
