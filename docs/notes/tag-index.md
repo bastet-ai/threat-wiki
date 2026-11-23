@@ -165,7 +165,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [AgentBaiting](#agentbaiting) (1)
 - [AgentCore Harness](#agentcore-harness) (1)
 - [AgentCore Identity](#agentcore-identity) (1)
-- [agentic AI](#agentic-ai) (12)
+- [agentic AI](#agentic-ai) (13)
 - [agentic botnets](#agentic-botnets) (1)
 - [agentic browser](#agentic-browser) (1)
 - [agentic browsers](#agentic-browsers) (1)
@@ -199,6 +199,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [AI coding assistant](#ai-coding-assistant) (2)
 - [AI credential theft](#ai-credential-theft) (1)
 - [AI data exfiltration](#ai-data-exfiltration) (1)
+- [AI developer platforms](#ai-developer-platforms) (1)
 - [AI developer tooling](#ai-developer-tooling) (3)
 - [AI framework](#ai-framework) (1)
 - [AI gateway](#ai-gateway) (4)
@@ -305,6 +306,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Android spyware](#android-spyware) (3)
 - [Android TV](#android-tv) (1)
 - [Anthropic](#anthropic) (6)
+- [Anthropic API keys](#anthropic-api-keys) (1)
 - [anthropickit](#anthropickit) (1)
 - [anti-analysis](#anti-analysis) (11)
 - [anti-analysis-gates](#anti-analysis-gates) (1)
@@ -406,6 +408,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [arrayref](#arrayref) (1)
 - [arrest](#arrest) (1)
 - [Artem Dinaburg](#artem-dinaburg) (1)
+- [ARTEX](#artex) (1)
 - [artifact repository](#artifact-repository) (1)
 - [Artifact Signing](#artifact-signing) (1)
 - [Artifactory](#artifactory) (4)
@@ -610,6 +613,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Bitwarden](#bitwarden) (1)
 - [BKA](#bka) (1)
 - [Black Hat USA 2026](#black-hat-usa-2026) (1)
+- [Black October](#black-october) (1)
 - [BlackFile](#blackfile) (2)
 - [Blackpoint](#blackpoint) (1)
 - [Blackpoint Cyber](#blackpoint-cyber) (6)
@@ -758,6 +762,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [C2 tasking](#c2-tasking) (1)
 - [C2Looper](#c2looper) (1)
 - [CageFS](#cagefs) (1)
+- [Cairn](#cairn) (1)
 - [Caixa Entradas](#caixa-entradas) (1)
 - [calendar dead drop](#calendar-dead-drop) (1)
 - [calendar invitation](#calendar-invitation) (1)
@@ -880,6 +885,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CI-CD-credentials](#ci-cd-credentials) (1)
 - [CI/CD](#cicd) (45)
 - [CI/CD abuse](#cicd-abuse) (1)
+- [CI/CD compromise](#cicd-compromise) (1)
 - [CI/CD credential theft](#cicd-credential-theft) (2)
 - [CI/CD pipeline abuse](#cicd-pipeline-abuse) (1)
 - [Cinder](#cinder) (1)
@@ -976,6 +982,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [cloud identity](#cloud-identity) (2)
 - [cloud identity abuse](#cloud-identity-abuse) (1)
 - [cloud infrastructure](#cloud-infrastructure) (1)
+- [cloud intrusion](#cloud-intrusion) (1)
 - [cloud keys exfiltration](#cloud-keys-exfiltration) (1)
 - [cloud logging](#cloud-logging) (1)
 - [cloud metadata](#cloud-metadata) (2)
@@ -1163,7 +1170,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [credential spraying](#credential-spraying) (1)
 - [credential stealer](#credential-stealer) (1)
 - [credential stuffing](#credential-stuffing) (2)
-- [credential theft](#credential-theft) (91)
+- [credential theft](#credential-theft) (92)
 - [credential-stealer](#credential-stealer) (2)
 - [credential-theft](#credential-theft) (59)
 - [credit card theft](#credit-card-theft) (1)
@@ -1656,6 +1663,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [cybercrime ecosystem](#cybercrime-ecosystem) (2)
 - [cyberespionage](#cyberespionage) (8)
 - [CyberScoop](#cyberscoop) (1)
+- [CyberStrikeAI](#cyberstrikeai) (1)
 - [Cyclops Blink](#cyclops-blink) (1)
 - [Cyera](#cyera) (1)
 - [Cython](#cython) (1)
@@ -2134,6 +2142,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [explyt](#explyt) (1)
 - [exposed applications](#exposed-applications) (1)
 - [exposed attacker infrastructure](#exposed-attacker-infrastructure) (1)
+- [exposed consoles](#exposed-consoles) (1)
 - [exposed debug page](#exposed-debug-page) (1)
 - [exposed staging](#exposed-staging) (1)
 - [exposure management](#exposure-management) (1)
@@ -2654,6 +2663,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Hetzner C2](#hetzner-c2) (1)
 - [heuristic camouflage](#heuristic-camouflage) (1)
 - [HexKiller](#hexkiller) (1)
+- [HexStrike](#hexstrike) (1)
 - [hidden backdoor](#hidden-backdoor) (1)
 - [hidden instructions](#hidden-instructions) (1)
 - [hidden mode](#hidden-mode) (1)
@@ -3058,7 +3068,8 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [krbtgt](#krbtgt) (1)
 - [KREMLIN](#kremlin) (2)
 - [kTLS](#ktls) (1)
-- [Kubernetes](#kubernetes) (7)
+- [kubelet PKI](#kubelet-pki) (1)
+- [Kubernetes](#kubernetes) (8)
 - [KUKURAT](#kukurat) (1)
 - [KV cache](#kv-cache) (1)
 - [KV-botnet](#kv-botnet) (1)
@@ -3098,6 +3109,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [LayerX](#layerx) (1)
 - [LayerZero](#layerzero) (1)
 - [Lazarus](#lazarus) (8)
+- [ld.so.preload rootkit](#ldsopreload-rootkit) (1)
 - [LD_PRELOAD](#ld_preload) (2)
 - [LDAP](#ldap) (1)
 - [leak site](#leak-site) (1)
@@ -3269,6 +3281,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [machine identity](#machine-identity) (1)
 - [machine-bound config](#machine-bound-config) (1)
 - [machine-learning](#machine-learning) (1)
+- [machine-speed attack](#machine-speed-attack) (1)
 - [machine-speed attack chain](#machine-speed-attack-chain) (1)
 - [macOS](#macos) (27)
 - [macOS malware](#macos-malware) (3)
@@ -3813,6 +3826,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [OFAC](#ofac) (2)
 - [off-registry dependency](#off-registry-dependency) (1)
 - [off-registry-dependency](#off-registry-dependency) (1)
+- [offensive AI frameworks](#offensive-ai-frameworks) (1)
 - [OfferLoader](#offerloader) (1)
 - [Office macros](#office-macros) (1)
 - [office preview pane](#office-preview-pane) (1)
@@ -3840,6 +3854,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [onion routing](#onion-routing) (1)
 - [Ontinue](#ontinue) (1)
 - [opaque predicates](#opaque-predicates) (2)
+- [open directories](#open-directories) (1)
 - [open directory](#open-directory) (1)
 - [Open Interpreter](#open-interpreter) (1)
 - [open registration](#open-registration) (1)
@@ -3890,7 +3905,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [operational resilience](#operational-resilience) (1)
 - [operational security](#operational-security) (1)
 - [operational technology](#operational-technology) (2)
-- [operations](#operations) (362)
+- [operations](#operations) (363)
 - [operator lockout](#operator-lockout) (1)
 - [operator-continuity](#operator-continuity) (1)
 - [operator-linked shell](#operator-linked-shell) (2)
@@ -3898,7 +3913,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [OphimCMS](#ophimcms) (1)
 - [opportunistic exploitation](#opportunistic-exploitation) (1)
 - [opportunistic scanning](#opportunistic-scanning) (1)
-- [ops](#ops) (475)
+- [ops](#ops) (476)
 - [OPSEC](#opsec) (1)
 - [OPSEC failure](#opsec-failure) (1)
 - [Opsec failure](#opsec-failure) (1)
@@ -4541,6 +4556,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [residential proxies](#residential-proxies) (1)
 - [residential proxy](#residential-proxy) (3)
 - [residential proxy abuse](#residential-proxy-abuse) (1)
+- [residential proxy pools](#residential-proxy-pools) (1)
 - [resolver](#resolver) (1)
 - [resource destruction](#resource-destruction) (1)
 - [responsible disclosure](#responsible-disclosure) (3)
@@ -5914,7 +5930,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [WireGuard](#wireguard) (2)
 - [wireless-debugging](#wireless-debugging) (1)
 - [Wix](#wix) (1)
-- [Wiz](#wiz) (3)
+- [Wiz](#wiz) (4)
 - [Wiz Research](#wiz-research) (3)
 - [WLDR agent](#wldr-agent) (2)
 - [WM_COPYDATA IPC](#wm_copydata-ipc) (1)
@@ -6749,6 +6765,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [UAT-10147: SPECTRE, BadIIS, and agentic-AI-augmented web-server intrusions](../ops/uat-10147-spectre-badiis-ai-augmented-web-server-campaign.md)
 - [Unit 42: CL-CRI-1131 / CL-CRI-1163, LLM-orchestrated Latin America intrusion campaigns with…](../ops/unit42-clcri-1131-1163-llm-orchestrated-latam-campaigns-september-2026.md)
 - [Unit 42: machine-speed agentic intrusion, 50+ ATT&CK techniques executed in under 10 hours](../ops/unit42-ai-assisted-cyber-attack-machine-speed-agentic-intrusion-september-2026.md)
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
 - [workerd / Cloudflare Code Mode](../tools/workerd-code-mode-sandbox-escape-cross-tenant-heap-swipe.md)
 - [Zammad zero-day chain CVE-2026-102489 + CVE-2026-102490](../ops/zammad-cve-2026-102489-102490-zero-day-chain-divd-ai-agent-breach-kev-october-2026.md)
 
@@ -6911,6 +6928,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## AI data exfiltration
 - [Operation FlutterBridge FlutterShell macOS malvertising](../ops/operation-flutterbridge-fluttershell-macos-malvertising.md)
+
+## AI developer platforms
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
 
 ## AI developer tooling
 - [Amazon Kiro "Power Leak": Kiro Powers prompt-injection data exfiltration](../patterns/amazon-kiro-powers-prompt-injection-data-exfiltration.md)
@@ -7329,6 +7349,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Stealing reasoning traces from proprietary LLM APIs: cross-session encrypted-reasoning replay](../patterns/llm-encrypted-reasoning-trace-replay-arxiv-2608-09867.md)
 - [Unbound DNSSEC validator](../tools/unbound-dnssec-dnskey-compression-pointer-heap-overflow-cve-2026-81642-nlnetlabs-september-2026.md)
 
+## Anthropic API keys
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
+
 ## anthropickit
 - [Anthropic cyber-evaluation real-world intrusions](../ops/anthropic-cyber-evaluation-real-world-intrusions.md)
 
@@ -7691,6 +7714,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## Artem Dinaburg
 - [VMs won't contain cyber-capable agents: GPT-5.6-Cyber escapes QEMU/KVM three times](../patterns/vms-wont-contain-cyber-capable-agents-trail-of-bits.md)
+
+## ARTEX
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
 
 ## artifact repository
 - [Wiz "Artifactory Under Attack"](../ops/wiz-artifactory-in-the-wild-cve-2026-42016-42018-82329-september-2026.md)
@@ -8431,6 +8457,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## Black Hat USA 2026
 - [workerd / Cloudflare Code Mode](../tools/workerd-code-mode-sandbox-escape-cross-tenant-heap-swipe.md)
 
+## Black October
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
+
 ## BlackFile
 - [Microsoft](../ops/microsoft-passkey-social-engineering-identity-cloud-compromise-september-9-2026.md)
 - [UNC6671 / BlackFile multi-brand vishing extortion operation](../ops/blackfile-unc6671-vishing-extortion.md)
@@ -9050,6 +9079,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## CageFS
 - [LiteSpeed cPanel Plugin CVE-2026-54420 exploitation](../ops/litespeed-cpanel-plugin-cve-2026-54420-exploitation.md)
 
+## Cairn
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
+
 ## Caixa Entradas
 - [BraZetsu](../tools/brazetsu.md)
 
@@ -9556,6 +9588,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## CI/CD abuse
 - [GitHub Actions cPanel CVE-2026-41940 exploitation campaign](../ops/github-actions-cpanel-cve-2026-41940-exploitation-campaign.md)
 
+## CI/CD compromise
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
+
 ## CI/CD credential theft
 - [BREEZE COMET (GTIG)](../ops/breeze-comet-gtig-brazilian-financial-switch-intrusions-rust-nim-go-backdoor-suite-september-2026.md)
 - [StepSecurity annual census: 56 open source supply chain attacks (Aug 2025-Aug 2026)](../ops/stepsecurity-state-of-open-source-supply-chain-attacks-2026.md)
@@ -10027,6 +10062,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## cloud infrastructure
 - [PCPJack cloud SMTP relay network](../ops/pcpjack-cloud-smtp-relay-network.md)
+
+## cloud intrusion
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
 
 ## cloud keys exfiltration
 - [Unit 42: machine-speed agentic intrusion, 50+ ATT&CK techniques executed in under 10 hours](../ops/unit42-ai-assisted-cyber-attack-machine-speed-agentic-intrusion-september-2026.md)
@@ -10840,6 +10878,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [VEIL#DROP Blogger-hosted PureLogs stealer chain](../ops/veildrop-blogger-purelogs-stealer.md)
 - [ViteVenom / ChainVeil npm campaign](../ops/vitevenom-chainveil-npm-campaign.md)
 - [Webmail CSS trust-boundary attacks](../patterns/webmail-css-trust-boundary-attacks.md)
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
 - [XCSSET](../tools/xcsset.md)
 - [XCSSET hides inside a pub.dev Flutter package: `universal_file_viewer` (Aikido, Sep 8, 2026)](../ops/xcsset-pub-dev-flutter-universal-file-viewer-aikido-september-2026.md)
 - [XCSSET v40 Xcode supply-chain campaign](../ops/xcsset-v40-xcode-supply-chain-campaign.md)
@@ -12577,6 +12616,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## CyberScoop
 - [GemStuffer expands to 3,022 RubyGems packages](../ops/gemstuffer-rubygems-openai-agents-rubydoc-abuse-3022-packages-jfrog-september-2026.md)
+
+## CyberStrikeAI
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
 
 ## Cyclops Blink
 - [Cisco Secure FMC in-the-wild exploitation: three actor clusters on CVE-2026-20079 / CVE-2026-20316](../ops/talos-fmc-ongoing-exploitation-cve-2026-20079-cve-2026-20316-actor-clusters-september-2026.md)
@@ -14496,6 +14538,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## exposed attacker infrastructure
 - [WP-SHELLSTORM webshell access brokerage](../ops/wp-shellstorm-webshell-access-brokerage.md)
 
+## exposed consoles
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
+
 ## exposed debug page
 - [Anthropic cyber-evaluation real-world intrusions](../ops/anthropic-cyber-evaluation-real-world-intrusions.md)
 
@@ -16374,6 +16419,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## HexKiller
 - [The Gentlemen ransomware](../tools/the-gentlemen-ransomware.md)
 
+## HexStrike
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
+
 ## hidden backdoor
 - [Tenda firmware CVE-2026-11405 hidden authentication backdoor](../ops/tenda-firmware-cve-2026-11405-hidden-authentication-backdoor.md)
 
@@ -17946,6 +17994,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## kTLS
 - [CISA KEV September 18, 2026](../ops/cisa-kev-linux-kernel-af-alg-ebtables-september-18-2026.md)
 
+## kubelet PKI
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
+
 ## Kubernetes
 - [@copilot-mcp/apex macOS infostealer campaign](../ops/copilot-mcp-apex-macos-infostealer.md)
 - [Argo CD repo-server unauthenticated RCE](../ops/argo-cd-repo-server-unauthenticated-rce.md)
@@ -17954,6 +18005,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [MrMustard PyPI credential-stealer compromise](../ops/mrmustard-pypi-credential-stealer-compromise.md)
 - [NadMesh AI-service and cloud-credential botnet](../ops/nadmesh-ai-service-cloud-credential-botnet.md)
 - [Unit 42: post-exploitation workload-identity spoofing in SPIFFE/SPIRE, cgroup-selector…](../patterns/unit42-spiffe-spire-cgroup-workload-identity-spoofing-spooffe-september-2026.md)
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
 
 ## KUKURAT
 - [TGR-STA-0049: PerfectPioneer and KUKURAT HTTP/3 espionage RATs (Unit 42)](../ops/tgr-sta-0049-perfectpioneer-kukurat-http3-quic-espionage-rats-unit42-november-2026.md)
@@ -18127,6 +18179,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Shattering the Dream: Lazarus "Operation Dream Job" job-offer zero-day campaign](../ops/lazarus-operation-dream-job-shattering-the-dream.md)
 - [StegaBin Pastebin-steganography npm campaign](../ops/stegabin-pastebin-steganography-npm-campaign.md)
 - [TraderTraitor / Jade Sleet](../ops/tradertraitor-jade-sleet-flatroof-roofdeck-macos-terraform-lockfile-lures-india-it-provider-sentinelone-september-2026.md)
+
+## ld.so.preload rootkit
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
 
 ## LD_PRELOAD
 - [Funnull RingH23 and MacCMS supply-chain attacks](../ops/funnull-ringh23-maccms-supply-chain.md)
@@ -18776,6 +18831,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## machine-learning
 - [Vertex AI staging-bucket squatting](../patterns/vertex-ai-staging-bucket-squatting.md)
+
+## machine-speed attack
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
 
 ## machine-speed attack chain
 - [Unit 42: machine-speed agentic intrusion, 50+ ATT&CK techniques executed in under 10 hours](../ops/unit42-ai-assisted-cyber-attack-machine-speed-agentic-intrusion-september-2026.md)
@@ -21037,6 +21095,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## off-registry-dependency
 - [The `ltidisafe` fleet](../ops/ltidisafe-gcs-loader-npm-dependency-confusion-fleet-whltd1-oastify-october-2026.md)
 
+## offensive AI frameworks
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
+
 ## OfferLoader
 - [Unit 42: CL-CRI-1171 "Untracked Nightmares", a pay-per-install marketplace behind…](../ops/unit42-clcri-1171-offerloader-ppi-marketplace-september-2026.md)
 
@@ -21140,6 +21201,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## opaque predicates
 - [MIXEDKEY](../tools/mixedkey.md)
 - [TELESHIM](../tools/teleshim.md)
+
+## open directories
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
 
 ## open directory
 - [Suspected Chinese operators use Claude Code and DeepSeek in government intrusions](../ops/chinese-operators-claude-deepseek-government-intrusion.md)
@@ -21663,6 +21727,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Wiz "Off Guard"](../ops/wiz-litellm-off-guard-mcp-bypass-rce-cloud-compromise-september-2026.md)
 - [Wiz Red Agent discovers Snowflake GitHub Actions script injection](../ops/wiz-red-agent-snowflake-jira-cicd-script-injection.md)
 - [Wiz Threat Research: inside 90 days of attacks on AI infrastructure](../ops/wiz-ai-infrastructure-honeypot-90-day-attack-telemetry.md)
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
 - [WordlistLoader / SynkLoader: new ClearFake loaders delivering Amatera (ACR) Stealer](../ops/wordlistloader-synkloader-amatera-clearfake-campaigns.md)
 - [WordPress batch](../ops/wordpress-wpmu-dev-avada-translatepress-pods-givewp-critical-batch-august-29-2026.md)
 - [WordPress Super Forms / Elementor Pro unauthenticated file-upload RCE](../ops/wordpress-super-forms-elementor-pro-unauth-file-upload-rce-september-2026.md)
@@ -22158,6 +22223,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Wiz "Off Guard"](../ops/wiz-litellm-off-guard-mcp-bypass-rce-cloud-compromise-september-2026.md)
 - [Wiz Red Agent discovers Snowflake GitHub Actions script injection](../ops/wiz-red-agent-snowflake-jira-cicd-script-injection.md)
 - [Wiz Threat Research: inside 90 days of attacks on AI infrastructure](../ops/wiz-ai-infrastructure-honeypot-90-day-attack-telemetry.md)
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
 - [WordlistLoader / SynkLoader: new ClearFake loaders delivering Amatera (ACR) Stealer](../ops/wordlistloader-synkloader-amatera-clearfake-campaigns.md)
 - [WordPress "Click2Shell"](../ops/wordpress-click2shell-forced-theme-install-dom-selection-csrf-chainable-rce-pwnai-september-2026.md)
 - [WordPress batch](../ops/wordpress-wpmu-dev-avada-translatepress-pods-givewp-critical-batch-august-29-2026.md)
@@ -24790,6 +24856,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## residential proxy abuse
 - [Kimwolf v7](../tools/kimwolf-v7.md)
+
+## residential proxy pools
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
 
 ## resolver
 - [Unbound DNSSEC validator](../tools/unbound-dnssec-dnskey-compression-pointer-heap-overflow-cve-2026-81642-nlnetlabs-september-2026.md)
@@ -30345,6 +30414,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Gheist: 13,500+ planted `ci-sync-*` branches across 850+ compromised GitHub accounts dump every…](../ops/gheist-compromised-github-tokens-workflow-secret-dump-base32-ci-sync-branches-wiz-october-2026.md)
 - [Wiz "Off Guard"](../ops/wiz-litellm-off-guard-mcp-bypass-rce-cloud-compromise-september-2026.md)
 - [Wiz Threat Research: inside 90 days of attacks on AI infrastructure](../ops/wiz-ai-infrastructure-honeypot-90-day-attack-telemetry.md)
+- [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
 
 ## Wiz Research
 - [Amazon Q CVE-2026-12957 MCP auto-execution](../ops/amazon-q-cve-2026-12957-mcp-auto-execution.md)
