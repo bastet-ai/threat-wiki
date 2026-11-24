@@ -355,6 +355,13 @@ The npm and GitHub endpoints are legitimate. Alert on unusual process ancestry, 
 - **Scope notes:** the block is the proxy lane - the GitHub source repo lane is separate and per-read (do not quote repo absence without a dial). Cached copies inside private Go proxies (`GOPROXY` mirrors, vendor trees, `go mod download` caches) are OUTSIDE this enforcement: the hunt strings STAND - repo-local `.claude/settings.json` `SessionStart` hooks + `.vscode/tasks.json` `runOn: folderOpen` in fetched trees, digests `9fc2570b…`/`fd3ca400…`/`14eb4ce0…`/`927387d0…`, and a Go checkout that downloads Bun.
 - **Watches:** whether the sibling `evilgodfahim/kal` / `adieuu-llc/adieuu-2026` proxy dispositions change; `#1835`/`#1836` `closed_at`; any NEW Go name in Wiz's CSV.
 
+
+## <a id="november-24-399th-eviction-hold"></a>November 24 (399th sweep): THE PROXY BLOCK HOLDS LANE-WIDE ON SECOND READ - AND THE CANONICAL OSV QUERY CONFIRMS THE ROW VOID
+
+- **SECOND CONSECUTIVE EVICTION READ, EVERY OBJECT:** `GET proxy.golang.org/github.com/juxtaposition1/v.a.p.e/@latest`, `@v/list`, AND the earliest cited zip `@v/v0.0.0-20260805081246-648cd8543c4f.zip` ALL answer `403` `SECURITY ERROR: The module proxy considers this module to be malicious and will not serve it` = the block is lane-wide, not endpoint-specific, `≈16.5 weeks` after the wave. (Read-shape note: the module dials under the CANONICAL `github.com/` prefix - the un-prefixed `juxtaposition1/v.a.p.e` form answers `404 bad request: missing dot in first path element` = a query-shape artifact, not lane weather.)
+- **ROW VOID CONFIRMED ON THE CORRECT QUERY SHAPE:** `POST api.osv.dev/v1/query {package:{name:"github.com/juxtaposition1/v.a.p.e", ecosystem:"Go"}}` = `{}` = zero rows even as the proxy refuses every object = the `A PROXY CAN BE THE ENFORCEMENT POINT NO ROW WAS` law re-attested at the canonical path; `#1835` remains unmerged `≈9 h 15 m` = the human lane has still not filed its paper for the kit the machine already blocked.
+- **Watches:** proxy per-read (CONNECTABLE `200` on any object = re-block reversal alarm); GitHub source repo lane per-read (separate system); sibling `evilgodfahim/kal`/`adieuu-llc/adieuu-2026` dispositions; `#1835`/`#1836` `closed_at`.
+
 ## Open questions
 - Final affected package/version and download scope after npm containment; SafeDep's later August 4 snapshot is 444 packages and 2,234 versions across 12 organizations, while Unit 42's August 9 response list contains 483 package names and 1,675 package-version pairs.
 - Initial access and whether the `Jaredwray` account, endpoint, token, GitHub session, or another upstream identity was first compromised.

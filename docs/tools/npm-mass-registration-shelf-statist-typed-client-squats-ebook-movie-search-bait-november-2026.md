@@ -36,3 +36,9 @@ Sixty `MAL-2026-20438`-`20497` rows landed in a single OSV flush on November 24 
 - **DEFENSE:** the 397th's watch list said census the grammar EVERY sweep, not once - the sixty were not the campaign's size, they were one flush. Hunt `^statist-browser-typed-client-` and diff the tenant tree sweep-over-sweep: each new slug = newly mapped territory.
 - **Same flush's nine (not statist):** `@apexfdn/copilot-mcp` + `@apexscore/cli` = AI-tooling costumes (`copilot` in a package name is lure vocabulary), husked, `npm-support`; `tailwind-studio`, `whoami-notifier`, `xf450`, `sdfhbkjcvncvxb`, `drivevitiloncheck` = husked under `npm`, alias-at-birth; `@pixelworkshub/postcss-motionfx` = created `2026-11-19`, papered `≈5 d` late (the vant law), roster keeps `1.0.6` while its tarball serves `404`/`21 B` = rung eaten under a surviving roster entry, only the `0.0.1-security` husk serves bytes (`d674892b…` security-holder template).
 - **KEV greps `0`** for all sixteen new names (incl. `statist`, `insurance`, `peoplehub` slugs, `apexfdn`, `apexscore`, `tailwind-studio`, `whoami-notifier`, `xf450`).
+
+
+## <a id="november-24-399th-hold"></a>November 24 (399th sweep): RESUMPTION ROWS RE-READ - ALIASES SETTLED, NO NEW NAMES IN THE FLUSH
+
+- **The seven resumption rows hold their paper:** `20507` (`hra.peoplehub.administration`) and `20513` (`insurance.web.policydetails`) re-read `modified 18:30:09Z` with `aliases` POPULATED (`GHSA-w85r-3f32-fjcp`, `GHSA-93m5-7j62-mq3q`) = the aliased-at-birth law re-attested at the follow-up read; `iocs` still EMPTY.
+- **No new statist names** in the `20514`-`20515` flush (the flush's two rows are a single-name husk-seize and a legit-name hijack, neither in this grammar) = the resumption batch stands at SEVEN as of this read. Keep the sweep-over-sweep `^statist-browser-typed-client-` census: the 398th proved the operator relaunches after quiet hours.

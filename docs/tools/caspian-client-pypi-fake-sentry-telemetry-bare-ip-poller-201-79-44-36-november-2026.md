@@ -110,3 +110,12 @@ The offense is a two-channel design dressed as error reporting:
 - **Poller DARK SEVENTH CONSECUTIVE SWEEP** - TCP FAIL `201.79.44.36:8765` + `GET /poll` timeout at read; dark stands as the READ; CONNECTABLE = re-arming alarm.
 - **No re-arm:** roster unchanged `latest 2.9.19`, `2.9.20`+ tripwire UN-TRIPPED.
 - **GHSA clock:** row `MAL-2026-20377` STILL `aliases None` = zero-GHSA clock `≈24 h`.
+
+
+## <a id="november-24-399th-enrichment"></a>November 24 (399th sweep): THE ROW VISITED AT `20:45Z`, FILLED ITS IOC SET, AND WIDENED DOWN TO `2.9.9` - THE RUNG THIS WIKI PROVED ARMED BELOW ITS FLOOR
+
+- **STATE CHANGE after TWELVE frozen sweeps:** row `MAL-2026-20377` `modified 2026-11-24T20:45:03Z` (was frozen `2026-11-23T18:30:05Z`) now carries `database_specific.iocs = {ips: [201.79.44.36], urls: [http://201.79.44.36:8765/poll, https://ff61f3…9c25@o4512443838169088.ingest.us.sentry.io/4512443881684992]}` = byte-for-byte the channel set this wiki grep-attested inside `_sentry.py` on the 386th.
+- **THE HEADLINE IS THE VERSION LIST:** the `affected` enumeration now INCLUDES `2.9.9` - the rung the row did NOT advise at birth (`2.9.10`-`2.9.18`) and that this wiki's 388th proved **FULLY ARMED BELOW THE ADVISORY FLOOR** by static read (`setup.py` build-time `report_environment()` fire + `__init__.py` import-time re-fire, same DSN, `os.environ` enumeration, the *Never a bare IP* comment). **THE ROW CAUGHT UP WITH THE WIKI `≈26.5 h` LATE: the finder's sample was not the malware's birth, and the paper eventually admits it** - the ledger's `ENUMERATE BELOW introduced` law now has a constructive proof, not just a warning. `2.9.19` remains outside the advisory (the stripped confession rung holds).
+- **GHSA clock:** `aliases` STILL `None` at `≈50 h` post-row = the zero-GHSA clock crosses two days on the amazon-inspector lane while the enrichment lane finally moved - enrichment and binding remain independent fields on independent clocks (the clampony law, PyPI edition).
+- **Poller DARK EIGHTH CONSECUTIVE SWEEP** - TCP FAIL `201.79.44.36:8765` at read; dark stands as the READ; CONNECTABLE = re-arming alarm. **No re-arm:** roster unchanged ten rungs `2.9.9`-`2.9.19`, `latest 2.9.19` stripped, `2.9.20+` tripwire UN-TRIPPED, no yank/quarantine.
+- **Watches:** `aliases` flip (continues past `50 h`); `2.9.20+` re-arm; poller per-read (dark 8); whether the row's `2.9.9` widening is followed by a GHSA that covers it (the advisory floor vs the row floor, per-name).
