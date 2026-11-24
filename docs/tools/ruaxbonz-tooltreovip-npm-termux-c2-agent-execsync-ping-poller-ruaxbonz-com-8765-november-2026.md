@@ -89,3 +89,9 @@ The 389th's "family `total 3`" was the `ruaxbonz`-STRING search. The correct key
 
 - `ruaxbonz.com:8765` **DARK SEVENTH CONSECUTIVE** (TCP fail at read; per-read arming tripwire un-tripped; ANY `/ping?id=` answer = agent live).
 - Row `MAL-2026-20412` `aliases None` `≈11.5 h` post-`GHSA-9gx6` = estate paper-does-not-visit continues; estate nine names zero-GHSA.
+
+## <a id="november-24-396th-per-read"></a>November 24 (396th sweep) per-read
+
+- `ruaxbonz.com:8765` **DARK EIGHTH CONSECUTIVE** (TCP fail at read; per-read arming tripwire un-tripped; ANY `/ping?id=` answer = agent live).
+- Pinned `1.0.1` re-pulled `200` = installable FIFTH read under the `0.0.0-stage` dist-tag shield; roster unchanged.
+- Row `MAL-2026-20412` `aliases None` `≈14 h` post-`GHSA-9gx6` = estate paper-does-not-visit continues.

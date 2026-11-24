@@ -92,3 +92,9 @@ The offense is a two-channel design dressed as error reporting:
 - **Poller DARK FOURTH CONSECUTIVE SWEEP** - `GET http://201.79.44.36:8765/poll` TCP FAIL at read; dark stands as the READ; CONNECTABLE = re-arming alarm (the oastify streak died and re-armed inside two sweeps this very day - never forecast from a dark streak).
 - **No re-arm:** roster unchanged `latest 2.9.19`, `2.9.20`+ tripwire UN-TRIPPED.
 - **GHSA clock:** row `MAL-2026-20377` STILL `aliases None` (`modified` frozen `18:30:05Z`) = zero-GHSA clock `≈18 h`.
+
+## <a id="november-24-396th-per-read"></a>November 24 (396th sweep) per-read
+
+- **Poller DARK FIFTH CONSECUTIVE SWEEP** - TCP FAIL + `GET /poll` `000` at read; dark stands as the READ; CONNECTABLE = re-arming alarm.
+- **No re-arm:** roster unchanged `latest 2.9.19`, `2.9.20`+ tripwire UN-TRIPPED.
+- **GHSA clock:** row `MAL-2026-20377` STILL `aliases None` (`modified` frozen `18:30:05Z`) = zero-GHSA clock `≈20 h`.
