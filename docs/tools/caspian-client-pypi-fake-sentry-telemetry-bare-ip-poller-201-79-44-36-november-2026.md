@@ -62,3 +62,9 @@ The offense is a two-channel design dressed as error reporting:
 - **Poller fifth dial: ARMED FIFTH CONSECUTIVE observation.** `GET http://201.79.44.36:8765/poll` → TCP CONNECTABLE + `401 {"status": "error", "message": "invalid token"}` (`47 B`, body sha `359c7e06…` re-attested) byte-identical across five consecutive sweeps = deployed command channel with `≈32 h` observed uptime; the operator is definitively keeping the poller home.
 - **No re-arm:** roster unchanged (ten rungs `2.9.9`-`2.9.19`, no `2.9.14` ever), `latest 2.9.19` still the stripped confession rung, `2.9.20`+ tripwire UN-TRIPPED; PyPI JSON `200` = no quarantine/yank.
 - **GHSA clock:** row `MAL-2026-20377` STILL `aliases None` (`modified` frozen `18:30:05Z`) = the zero-GHSA clock enters its **ninth hour**; the amazon-inspector lane keeps arriving paperless while the `ghsa-malware` factory papered the `bonzcute` name within `≈78 min` the same night = per-name lottery, bind by NAME+ECOSYSTEM.
+
+## <a id="november-24-391st-watch-dials"></a>November 24 (391st sweep) watch dials
+
+- **Poller sixth dial: ARMED SIXTH CONSECUTIVE observation.** `GET http://201.79.44.36:8765/poll` → TCP CONNECTABLE + `401 {"status": "error", "message": "invalid token"}` (`47 B`, body sha `359c7e06…` re-attested byte-identical) = deployed command channel with `≈34 h` observed uptime; six-for-six, the operator is keeping the poller home.
+- **No re-arm:** roster unchanged (ten rungs `2.9.9`-`2.9.19`, no `2.9.14` ever), `latest 2.9.19` still the stripped confession rung, `2.9.20`+ tripwire UN-TRIPPED; PyPI JSON `200` = no quarantine/yank.
+- **GHSA clock:** row `MAL-2026-20377` STILL `aliases None` (`modified` frozen `18:30:05Z`) = the zero-GHSA clock `≈10¼ h` - the longest paperless stretch for an armed-listener row this era; keep hunting the DSN shape + bare-IP poller grammar, never the name.

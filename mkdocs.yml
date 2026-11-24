@@ -571,6 +571,7 @@ nav:
       - "CASPIAN-CLIENT PyPI fake Sentry reporter: env dump + bare-IP command poller (Nov 23)": tools/caspian-client-pypi-fake-sentry-telemetry-bare-ip-poller-201-79-44-36-november-2026.md
       - "TORCHSERVE-CU124-NIGHTLY PyPI nightly-costume dropper: empty staged payload (Nov 23)": tools/torchserve-cu124-nightly-pypi-nightly-costume-remote-exec-dropper-kam193-empty-payload-november-2026.md
       - "RUAXBONZ TOOLTREOVIP npm Termux agent: execSync RCE via /ping poller (Nov 24)": tools/ruaxbonz-tooltreovip-npm-termux-c2-agent-execsync-ping-poller-ruaxbonz-com-8765-november-2026.md
+      - "CLAMPONY npm preinstall stealer loader: pastebin plus calcal.ru staging, live PE (Nov 24)": tools/clampony-npm-preinstall-stealer-loader-pastebin-calcal-ru-enterotoxin-195-123-6-29-november-2026.md
       - "Databricks 5,400 malicious npm measurement: downloads, trusted publishing, takedown lag": ops/databricks-5400-malicious-npm-measurement-compromised-packages-download-dominance-takedown-lag-november-2026.md
       - "PASSWORDCRACKER + PASSWORDCRACKV2 npm BYTE-IDENTICAL TWIN Discord MFA libraries": tools/passwordcracker-passwordcrackv2-npm-url-pinned-git-tarball-windows-stager-limbomail-replit-october-2026.md
       - "PY2OPS PyPI operator-linked companion shell": tools/py2ops-pypi-operator-linked-repl-registration-panel-space-z-october-2026.md
