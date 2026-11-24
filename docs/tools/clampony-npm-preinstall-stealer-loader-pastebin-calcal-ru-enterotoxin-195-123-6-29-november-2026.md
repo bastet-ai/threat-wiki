@@ -55,3 +55,11 @@
 - Both JS fronts + `195.123.6.29:443` per-read dials (quote code/length/digest each read; fronts go dark per-read on this lane).
 - `tinafo6772` maintainer census (any sibling names) + any re-registration under a new account with the `13579` tell.
 - KEV grep stays `0` (stealer lane rarely KEV'd; quote anyway).
+
+## <a id="november-24-393rd-row-minted"></a>November 24 (393rd sweep): the row MINTED `≈5 min` after `#1830` closed - event horizon resolved, chain still live
+
+- **Event horizon hit on schedule:** `#1830` `closed_at`/`merged_at` `2026-11-24T07:10:23Z` → `MAL-2026-20433` at the `07:15:08Z` tick = `≈5 min`, the fastest close→row chain on the ledger and the fourth 4-for-4 attestation of the row-mint event-horizon law this morning (with `#1827`→`20429` `≈11 min`, `#1828`→`20430` `≈8 min`, `#1829`→`20431`/`20432` `≈9 min`).
+- **The row inherited the intelligence, triangle closed:** `20433` `database_specific.iocs` = `ips [195.123.6.29]`, `urls [pastebin.com/raw/z6K1Rg8J, calcal.ru/p/t5edjvR/raw, https://195.123.6.29:443/enterotoxin.exe]`, per-rung `package.json`/`setup.js` digests (`0f8ef929…`, `16d5b66b…`, `b1e53a25…`, `c778b785…`, `831ad680…`, `10a47e65…`) - the `0f8ef929…`/`16d5b66b…`/`b1e53a25…` are BYTE-EXACT to what THIS WIKI independently re-hashed on the 391st = filer/row/wiki agreement on the specimen. Advises `1.0.9`-`1.0.11`, `severity None`, `aliases None` (GHSA lane empty at row birth = paper-does-not-visit clock armed).
+- **Second dial, whole chain STILL LIVE `≈5.5 h` after the row:** both JS fronts `200`/`49,280 B` sha `ca2b7ece…` (byte-identical second consecutive read), `GET /enterotoxin.exe` `200`/`352,256 B` sha `48cf1456…` = the PE is being served to anyone `≈6 h` after OSV papered it. **A row is paper, not enforcement - the takedown clock is its own lane (Databricks median `7 d`).**
+- **Roster unchanged** `[0.0.0-stage,1.0.1,1.0.6,1.0.7,1.0.9,1.0.10,1.0.11]`, `latest 1.0.11` installable = `1.0.12+`/non-empty-`run()` arming tripwire UN-TRIPPED; `run()` still empty through `1.0.11` = installs today still fire only the two census GETs.
+- **Watches re-armed:** `1.0.12+` arming tripwire (ledger top priority), `20433` GHSA-join clock, per-read front/PE dials (quote code/length/digest), `tinafo6772` census, latest-rollback = takedown clock.
