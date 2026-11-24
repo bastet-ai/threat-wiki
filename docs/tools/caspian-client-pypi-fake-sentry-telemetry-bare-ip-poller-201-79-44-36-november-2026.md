@@ -68,3 +68,9 @@ The offense is a two-channel design dressed as error reporting:
 - **Poller sixth dial: ARMED SIXTH CONSECUTIVE observation.** `GET http://201.79.44.36:8765/poll` → TCP CONNECTABLE + `401 {"status": "error", "message": "invalid token"}` (`47 B`, body sha `359c7e06…` re-attested byte-identical) = deployed command channel with `≈34 h` observed uptime; six-for-six, the operator is keeping the poller home.
 - **No re-arm:** roster unchanged (ten rungs `2.9.9`-`2.9.19`, no `2.9.14` ever), `latest 2.9.19` still the stripped confession rung, `2.9.20`+ tripwire UN-TRIPPED; PyPI JSON `200` = no quarantine/yank.
 - **GHSA clock:** row `MAL-2026-20377` STILL `aliases None` (`modified` frozen `18:30:05Z`) = the zero-GHSA clock `≈10¼ h` - the longest paperless stretch for an armed-listener row this era; keep hunting the DSN shape + bare-IP poller grammar, never the name.
+
+## <a id="november-24-392nd-watch-dials"></a>November 24 (392nd sweep) watch dials
+
+- **Poller seventh dial: DARK. `GET http://201.79.44.36:8765/poll` TCP FAIL on TWO dials** (`curl` timeout rc-28 + raw `/dev/tcp` refused) = the SIX-consecutive-armed / `≈34 h` streak ENDED at read. Per the listener law: DARK is a READ not a takedown (no enforcement accompanied it; row/registry untouched); **every future CONNECTABLE read is a RE-ARMING ALARM**, two dark dials make dark a claim (second dial same sweep, law satisfied).
+- **No re-arm:** roster unchanged (ten rungs `2.9.9`-`2.9.19`, no `2.9.14` ever), `latest 2.9.19` still the stripped confession rung, `2.9.20`+ tripwire UN-TRIPPED; PyPI JSON `200` = no quarantine/yank.
+- **GHSA clock:** row `MAL-2026-20377` STILL `aliases None` (`modified` frozen `18:30:05Z`) = zero-GHSA clock `≈12 h`; the armory (DSN + poller + `Telemetry Task:`) stays the hunt set regardless of listener state.
