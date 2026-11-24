@@ -99,3 +99,7 @@ The 389th's "family `total 3`" was the `ruaxbonz`-STRING search. The correct key
 ## <a id="november-24-397th-per-read"></a>November 24 (397th sweep) per-read
 
 - `ruaxbonz.com:8765` **DARK NINTH CONSECUTIVE** (TCP fail at read; per-read arming tripwire un-tripped; ANY `/ping?id=` answer = agent live).
+
+## <a id="november-24-398th-per-read"></a>November 24 (398th sweep) per-read
+
+- `ruaxbonz.com:8765` **DARK TENTH CONSECUTIVE** (network unreachable at read; per-read arming tripwire un-tripped; ANY `/ping?id=` answer = agent live).

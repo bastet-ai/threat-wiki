@@ -104,3 +104,9 @@ The offense is a two-channel design dressed as error reporting:
 - **Poller DARK SIXTH CONSECUTIVE SWEEP** - TCP FAIL + `GET /poll` `000` at read; dark stands as the READ; CONNECTABLE = re-arming alarm.
 - **No re-arm:** roster unchanged `latest 2.9.19`, `2.9.20`+ tripwire UN-TRIPPED.
 - **GHSA clock:** row `MAL-2026-20377` STILL `aliases None` (`modified` frozen `18:30:05Z`) = zero-GHSA clock `≈22 h`.
+
+## <a id="november-24-398th-dials"></a>November 24 (398th sweep) dials
+
+- **Poller DARK SEVENTH CONSECUTIVE SWEEP** - TCP FAIL `201.79.44.36:8765` + `GET /poll` timeout at read; dark stands as the READ; CONNECTABLE = re-arming alarm.
+- **No re-arm:** roster unchanged `latest 2.9.19`, `2.9.20`+ tripwire UN-TRIPPED.
+- **GHSA clock:** row `MAL-2026-20377` STILL `aliases None` = zero-GHSA clock `≈24 h`.
