@@ -8,15 +8,15 @@ Threat intelligence notes, group profiles, named-person records, and defensive g
 
 ## Popular this week
 <!-- popular-this-week:auto -->
-_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-11-16 UTC (27317 of ~776 on-page requests attributable; 776 of 776 path batches ok)._
-- [NGINX HTTP/2 CVE-2026-123633 and CVE-2026-123007 unauthenticated RCE](/ops/nginx-http2-cve-2026-123633-cve-2026-123007-unauth-rce-wiz-f5-november-2026/) — 315 reads
-- [Tag index](/notes/tag-index/) — 239 reads
-- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 234 reads
-- [CISA KEV November 18, 2026 (LiteLLM, Apache Axis, REDCap, Synology)](/ops/cisa-kev-litellm-axis-redcap-synology-november-18-2026/) — 219 reads
-- [ROADtools](/tools/roadtools/) — 210 reads
-- [SHADOW-AETHER AI-augmented Latin America intrusions](/ops/shadow-aether-ai-augmented-latam-intrusions/) — 200 reads
-- [FortiClient EMS CVE-2026-35616 EKZ Infostealer campaign](/ops/forticlient-ems-cve-2026-35616-ekz-infostealer/) — 200 reads
-- [Cisco Secure Email Gateway CVE-2026-76461](/ops/cisco-secure-email-gateway-cve-2026-76461-sql-injection-root-kev-september-2026/) — 170 reads
+_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-11-17 UTC (31930 of ~784 on-page requests attributable; 784 of 784 path batches ok)._
+- [NGINX HTTP/2 CVE-2026-123633 and CVE-2026-123007 unauthenticated RCE](/ops/nginx-http2-cve-2026-123633-cve-2026-123007-unauth-rce-wiz-f5-november-2026/) — 331 reads
+- [FishMonger](/actors/fishmonger/) — 300 reads
+- [Tag index](/notes/tag-index/) — 240 reads
+- [CISA KEV November 18, 2026 (LiteLLM, Apache Axis, REDCap, Synology)](/ops/cisa-kev-litellm-axis-redcap-synology-november-18-2026/) — 238 reads
+- [3CX desktop app compromise](/ops/3cx-desktop-app-compromise/) — 200 reads
+- [Gamaredon](/actors/gamaredon/) — 200 reads
+- [Source index](/notes/source-index/) — 178 reads
+- [OPTIMJACK: Optimizely-hosted scripts served a crypto clipper and card skimmer to 186 sites](/ops/optimjack-optimizely-cdn-script-tampering-crypto-clipper-card-skimmer-stepsecurity-november-2026/) — 153 reads
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
