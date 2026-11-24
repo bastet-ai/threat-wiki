@@ -49,3 +49,10 @@ The offense is a two-channel design dressed as error reporting:
 - **Poller third dial: ARMED REPRODUCED (third consecutive observation).** `GET http://201.79.44.36:8765/poll` → TCP CONNECTABLE + `401 {"status": "error", "message": "invalid token"}` (`47 B`) byte-identical to the 386th/387th captures = token-sealed listener still deployed ~`≈28 h` after first home-visit.
 - **No re-arm:** roster unchanged (ten rungs `2.9.9`-`2.9.19`, no `2.9.14` ever), `latest 2.9.19` still the stripped confession rung, `2.9.20`+ tripwire UN-TRIPPED; PyPI JSON `200` = no quarantine/yank.
 - **GHSA clock:** row `MAL-2026-20377` STILL `aliases None` (`modified` frozen `18:30:05Z`, `≈4 h` at read) - zero-GHSA clock enters its fifth hour; watch whether the `ghsa-malware` factory ever papers this name the way it papered the `statist` twenty-three within the minute.
+
+## <a id="november-24-389th-watch-dials"></a>November 24 (389th sweep) watch dials
+
+- **Poller fourth dial: ARMED FOURTH CONSECUTIVE observation.** `GET http://201.79.44.36:8765/poll` → TCP CONNECTABLE + `401 {"status": "error", "message": "invalid token"}` (`47 B`) byte-identical across four consecutive sweeps. **Four-for-four on a token-sealed listener is deployed infrastructure with uptime, not lane weather** - the per-read quote stands, but the streak itself now testifies: the operator is keeping the poller home.
+- **No re-arm:** roster unchanged (ten rungs `2.9.9`-`2.9.19`, no `2.9.14` ever), `latest 2.9.19` still the stripped confession rung, `2.9.20`+ tripwire UN-TRIPPED.
+- **GHSA clock:** row `MAL-2026-20377` STILL `aliases None` (`modified` frozen `18:30:05Z`, `≈6.5 h` at read) = the zero-GHSA clock enters its seventh hour; the amazon-inspector lane keeps arriving paperless.
+- **`2.9.9` armed-below-floor reading (388th) carried; no new rung reads due.**
