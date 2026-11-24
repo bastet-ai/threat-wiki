@@ -79,3 +79,8 @@ The 389th's "family `total 3`" was the `ruaxbonz`-STRING search. The correct key
 **Per-read state at the 392nd (~06:4x UTC):** `tooltreovip` packument re-pull `200` - roster STILL `[0.0.0-stage, 1.0.1]`, `dist-tags.latest` STILL `0.0.0-stage` (dist-tag shield holding), `modified` frozen `2026-10-31T13:38:26Z`, no `1.0.2`; `ruaxbonz.com:8765` **DARK fourth consecutive sweep** (curl rc-28); estate join dials: `remote-device-hub`/`remote-device-client`/`rbzz-backup` `POST /v1/query` STILL `{}` (third dial); **row `20412` STILL `aliases None`** (`modified` frozen `2026-11-23T23:45:04Z`, `≈6½ h` post-`GHSA-9gx6`) = nine names, paper on exactly one.
 
 **Per-read state at the 393rd (~08:4x UTC):** `tooltreovip` roster STILL `[0.0.0-stage, 1.0.1]`, `dist-tags.latest` STILL `0.0.0-stage` (dist-tag shield holding), no `1.0.2`; `ruaxbonz.com:8765` **DARK FIFTH CONSECUTIVE SWEEP** (TCP FAIL, second dial refused = two-dial law); row `20412` `aliases None` `modified` frozen `23:45:04Z` = `≈8.5 h` post-`GHSA-9gx6`, estate nine names still papered on exactly one while the queue lane works its closes same-morning (contrast: the `w0rmsign` set waited `≈22 h` then got rows in `≤11 min`).
+
+## <a id="november-24-394th-per-read"></a>November 24 (394th sweep) per-read
+
+- `ruaxbonz.com:8765` **DARK SIXTH CONSECUTIVE** (TCP fail at read; per-read arming tripwire un-tripped; ANY `/ping?id=` answer = agent live).
+- Row `MAL-2026-20412` `aliases None` `≈10 h` post-`GHSA-9gx6` = estate paper-does-not-visit continues; estate nine names zero-GHSA.

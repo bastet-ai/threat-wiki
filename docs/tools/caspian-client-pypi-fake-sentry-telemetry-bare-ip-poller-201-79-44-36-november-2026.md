@@ -80,3 +80,9 @@ The offense is a two-channel design dressed as error reporting:
 - **Poller DARK SECOND CONSECUTIVE SWEEP - two dials, both TCP FAIL** (`/dev/tcp` refused + `curl` rc-28) = the two-dial law satisfied across two sweeps: **DARK IS NOW THE CLAIM, not the exception.** The `≈34 h`-uptime armed streak (six byte-identical `401 invalid token` reads) ended at the 392nd; every future CONNECTABLE read = RE-ARMING ALARM.
 - **No re-arm:** roster unchanged `latest 2.9.19` (ten rungs `2.9.9`-`2.9.19`), `2.9.20`+ tripwire UN-TRIPPED, PyPI JSON `200`, no yank/quarantine.
 - **GHSA clock:** row `MAL-2026-20377` STILL `aliases None` (`modified` frozen `18:30:05Z`) = zero-GHSA clock `≈14 h`.
+
+## <a id="november-24-394th-watch-dials"></a>November 24 (394th sweep) watch dials
+
+- **Poller DARK THIRD CONSECUTIVE SWEEP** - `GET http://201.79.44.36:8765/poll` TCP FAIL on two dials (rc-28 / refused) for the third sweep running = dark stands as the READ; the armed lane last answered six-for-six at the 391st. Per the oastify lesson banked this sweep: claim the read, arm the alarm - every CONNECTABLE is a re-arming alarm, and dark streaks have died in one sweep this very day.
+- **No re-arm:** roster unchanged `latest 2.9.19` (ten rungs `2.9.9`-`2.9.19`), `2.9.20`+ tripwire UN-TRIPPED, no yank/quarantine.
+- **GHSA clock:** row `MAL-2026-20377` STILL `aliases None` (`modified` frozen `18:30:05Z`) = zero-GHSA clock `≈16 h`.
