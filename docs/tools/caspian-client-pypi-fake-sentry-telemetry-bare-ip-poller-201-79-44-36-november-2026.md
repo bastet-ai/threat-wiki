@@ -119,3 +119,9 @@ The offense is a two-channel design dressed as error reporting:
 - **GHSA clock:** `aliases` STILL `None` at `≈50 h` post-row = the zero-GHSA clock crosses two days on the amazon-inspector lane while the enrichment lane finally moved - enrichment and binding remain independent fields on independent clocks (the clampony law, PyPI edition).
 - **Poller DARK EIGHTH CONSECUTIVE SWEEP** - TCP FAIL `201.79.44.36:8765` at read; dark stands as the READ; CONNECTABLE = re-arming alarm. **No re-arm:** roster unchanged ten rungs `2.9.9`-`2.9.19`, `latest 2.9.19` stripped, `2.9.20+` tripwire UN-TRIPPED, no yank/quarantine.
 - **Watches:** `aliases` flip (continues past `50 h`); `2.9.20+` re-arm; poller per-read (dark 8); whether the row's `2.9.9` widening is followed by a GHSA that covers it (the advisory floor vs the row floor, per-name).
+
+## <a id="november-24-400th-per-read"></a>November 24 (400th sweep) per-read
+
+- **Poller DARK NINTH CONSECUTIVE SWEEP** - TCP FAIL `201.79.44.36:8765` at read; dark stands as the READ; CONNECTABLE = re-arming alarm. **No re-arm:** roster unchanged ten rungs `2.9.9`-`2.9.19`, `latest 2.9.19` stripped, `2.9.20+` tripwire UN-TRIPPED.
+- **GHSA clock:** row `20377` `aliases` STILL `None` `≈52 h 30 m` post-row (row published Nov-23, `modified` now `20:45:03Z` from the 399th enrichment, unchanged since) = the zero-GHSA clock crosses day three on the amazon-inspector lane while the enrichment lane stays filled.
+- **Watches:** `aliases` flip (continues); `2.9.20+` re-arm; poller per-read (dark 9).

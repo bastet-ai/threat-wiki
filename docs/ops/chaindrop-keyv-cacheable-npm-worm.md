@@ -362,6 +362,12 @@ The npm and GitHub endpoints are legitimate. Alert on unusual process ancestry, 
 - **ROW VOID CONFIRMED ON THE CORRECT QUERY SHAPE:** `POST api.osv.dev/v1/query {package:{name:"github.com/juxtaposition1/v.a.p.e", ecosystem:"Go"}}` = `{}` = zero rows even as the proxy refuses every object = the `A PROXY CAN BE THE ENFORCEMENT POINT NO ROW WAS` law re-attested at the canonical path; `#1835` remains unmerged `≈9 h 15 m` = the human lane has still not filed its paper for the kit the machine already blocked.
 - **Watches:** proxy per-read (CONNECTABLE `200` on any object = re-block reversal alarm); GitHub source repo lane per-read (separate system); sibling `evilgodfahim/kal`/`adieuu-llc/adieuu-2026` dispositions; `#1835`/`#1836` `closed_at`.
 
+## <a id="november-24-400th-proxy-third-read"></a>November 24 (400th sweep): THE PROXY BLOCK HOLDS THIRD READ - AND THE obfuscation-detector HIJACK HOLDS ITS SHAPE
+
+- **THIRD CONSECUTIVE EVICTION READ:** `GET proxy.golang.org/github.com/juxtaposition1/v.a.p.e/@latest` = `403 SECURITY ERROR` (`≈16.6 weeks` post-wave). CANONICAL `POST api.osv.dev/v1/query {package:{name:"github.com/juxtaposition1/v.a.p.e",ecosystem:"Go"}}` re-confirmed `{}` = the row void stands; `#1835` unmerged `≈12 h`.
+- **`obfuscation-detector` second read (the 399th's hijacked-legit name):** roster still `23` rungs, `latest 3.1.1` (registry `modified 18:45:28Z` unchanged); advised `3.0.1`/`3.1.0` tarballs re-dialled `404`/`21 B`; `3.1.1` still `200`/`24,955 B` installable; NO `3.1.2+` = re-arm un-tripped. Maintainer census unchanged: `ctrl_esc` <ben.baryo+npm@gmail.com> + `ben-baryo-px` <ben.baryo@humansecurity.com> (the Human Security affiliation is what the registry serves - the hijack claim rides the row/GHSA, NOT re-litigated here).
+- **Watches:** proxy per-read (a `200` = re-block reversal alarm); `3.1.2+`/`3.0.1`/`3.1.0` re-registration dials; `@softixer` sibling census; `#1835`/`#1836` `closed_at`.
+
 ## Open questions
 - Final affected package/version and download scope after npm containment; SafeDep's later August 4 snapshot is 444 packages and 2,234 versions across 12 organizations, while Unit 42's August 9 response list contains 483 package names and 1,675 package-version pairs.
 - Initial access and whether the `Jaredwray` account, endpoint, token, GitHub session, or another upstream identity was first compromised.
