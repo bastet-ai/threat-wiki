@@ -402,3 +402,9 @@ The npm and GitHub endpoints are legitimate. Alert on unusual process ancestry, 
 - Unit 42 GitHub: [List of packages affected by the ChainDrop worm](https://github.com/PaloAltoNetworks/Unit42-Threat-Intelligence-Article-Information/blob/main/List-of-packages-affected-by-the-ChainDrop-worm.txt)
 - OX Security: [Shai-Hulud Outbreak Debrief: The Worm Evolves into MCP](https://www.ox.security/blog/shai-hulud-outbreak-debrief-the-worm-evolves-into-mcp/)
 - Unit 42: [Connecting the Dots: Securing the Overlooked Corners of the Software Development Lifecycle (SDLC) Supply Chain](https://unit42.paloaltonetworks.com/connecting-the-dots-securing-the-overlooked-corners-of-the-software-development-lifecycle-sdlc-supply-chain/) (August 21, 2026)
+
+## <a id="november-24-401st-proxy-fourth-read"></a>November 24 (401st sweep): FOURTH PROXY READ - CANONICAL PATH `403 SECURITY ERROR` HOLDS; THE QUERY-SHAPE ARTIFACT RE-FIRES AND IS RE-CAPTURED
+
+- `GET proxy.golang.org/github.com/juxtaposition1/v.a.p.e/@latest` = `403` `SECURITY ERROR: considers this module to be malicious` = **FOURTH consecutive read** on the canonical path (`≈16.7 wks` post-wave); the Go-lane eviction watch stays concluded-on-eviction, quote per-read.
+- **Per-read capture:** a first-pass dial on the UN-prefixed form `juxtaposition1/v.a.p.e` answered the proxy's own `bad request: invalid escaped module path ... missing dot in first path element` = the 399th's query-shape artifact re-fires: the Go module path needs its full domain prefix; quote the REQUEST with every proxy read, a `bad request` is my dial, not the lane's verdict.
+- `obfuscation-detector` THIRD read holds shape: roster `23` rungs, `latest 3.1.1`, registry `modified` frozen `18:45:28Z`, advised `3.0.1`/`3.1.0` ABSENT from roster (their tarballs `404` since the 399th), NO `3.1.2+` = hijack settled into rung-precise takedown, re-arm un-tripped.

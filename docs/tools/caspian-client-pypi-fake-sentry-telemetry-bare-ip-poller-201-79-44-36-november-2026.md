@@ -125,3 +125,11 @@ The offense is a two-channel design dressed as error reporting:
 - **Poller DARK NINTH CONSECUTIVE SWEEP** - TCP FAIL `201.79.44.36:8765` at read; dark stands as the READ; CONNECTABLE = re-arming alarm. **No re-arm:** roster unchanged ten rungs `2.9.9`-`2.9.19`, `latest 2.9.19` stripped, `2.9.20+` tripwire UN-TRIPPED.
 - **GHSA clock:** row `20377` `aliases` STILL `None` `≈52 h 30 m` post-row (row published Nov-23, `modified` now `20:45:03Z` from the 399th enrichment, unchanged since) = the zero-GHSA clock crosses day three on the amazon-inspector lane while the enrichment lane stays filled.
 - **Watches:** `aliases` flip (continues); `2.9.20+` re-arm; poller per-read (dark 9).
+
+## <a id="november-24-401st-quarantine"></a>November 24 (401st sweep): THE NAME WENT DARK ON PyPI - BOTH LANES `404` `≈30 h` AFTER THE ROW ENRICHED
+
+- **STATE CHANGE:** `GET pypi.org/pypi/caspian-client/json` = `404` and `GET /simple/caspian-client/` = `404` = **QUARANTINED** - the ten-rung ladder `2.9.9`-`2.9.19` this wiki read live (and the `2.9.19` stripped confession rung) is GONE from both lanes, `≈30 h` after the row's `20:45Z` enrichment and WITHOUT any GHSA ever printing. Enforcement reached the package while the binding lane stayed asleep = the oh-my-zelenka row-only/quarantine law, full-lifecycle edition (this wiki watched the whole arc: armed reads -> row enrichment -> quarantine, zero GHSA throughout).
+- **GHSA clock:** row `20377` `modified` STILL `20:45:03Z` (unchanged since the 399th enrichment), `aliases` STILL `None` `≈54 h 30 m` post-row = the zero-GHSA clock crosses its third day on the amazon-inspector lane.
+- **Poller DARK TENTH CONSECUTIVE SWEEP** - TCP FAIL + `GET /poll` timeout at read; dark stands as the READ; CONNECTABLE = re-arming alarm.
+- **Hunt strings unchanged and still mandatory** (the quarantine removes the shelf, not the code from anyone's venvs/wheels): `201.79.44.36:8765` + `/poll`, `Telemetry Task: `, `Never a bare IP`, `contexts.telemetry.diagnostic_debug`, the DSN pair `o4512443838169088.ingest.us.sentry.io` + `4512443881684992`, `report_environment()` in `setup.py`/`backend.py`. A quarantined name's victims keep beaconing.
+- **Watches:** re-registration (PyPI name recycle = the arming tripwire), quarantine reversal per-read, `aliases` flip (continues), `201.79.44.36:8765` per-read (dark 10; CONNECTABLE = re-arm).

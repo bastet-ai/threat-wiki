@@ -1007,6 +1007,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Cloudflare Turnstile](#cloudflare-turnstile) (1)
 - [Cloudflare WARP](#cloudflare-warp) (1)
 - [Cloudflare Workers](#cloudflare-workers) (10)
+- [cloudflare-workers](#cloudflare-workers) (1)
 - [cloudflared](#cloudflared) (2)
 - [CloudLinux](#cloudlinux) (1)
 - [CloudSEK](#cloudsek) (2)
@@ -1819,6 +1820,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [diplomatic](#diplomatic) (1)
 - [diplomatic targeting](#diplomatic-targeting) (3)
 - [direct-to-IP](#direct-to-ip) (1)
+- [direct-url-dependency](#direct-url-dependency) (1)
 - [directory traversal](#directory-traversal) (1)
 - [Dirty Pipe](#dirty-pipe) (1)
 - [DirtyClone](#dirtyclone) (1)
@@ -3326,7 +3328,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [malicious releases](#malicious-releases) (2)
 - [malicious signed driver](#malicious-signed-driver) (1)
 - [malicious theme](#malicious-theme) (1)
-- [malicious-package](#malicious-package) (27)
+- [malicious-package](#malicious-package) (28)
 - [malicious-packages-queue](#malicious-packages-queue) (1)
 - [malvertising](#malvertising) (11)
 - [malware](#malware) (69)
@@ -3750,7 +3752,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [November-2026](#november-2026) (1)
 - [NoviSpy](#novispy) (1)
 - [Now Platform](#now-platform) (1)
-- [npm](#npm) (108)
+- [npm](#npm) (109)
 - [npm lifecycle hook](#npm-lifecycle-hook) (3)
 - [npm mirrors](#npm-mirrors) (1)
 - [npm supply-chain](#npm-supply-chain) (1)
@@ -3825,6 +3827,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [october-2026](#october-2026) (2)
 - [Octopi365](#octopi365) (1)
 - [OFAC](#ofac) (2)
+- [off-registry](#off-registry) (1)
 - [off-registry dependency](#off-registry-dependency) (1)
 - [off-registry-dependency](#off-registry-dependency) (1)
 - [offensive AI frameworks](#offensive-ai-frameworks) (1)
@@ -5230,7 +5233,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [supply chain](#supply-chain) (28)
 - [supply chain attack](#supply-chain-attack) (19)
 - [supply chain compromise](#supply-chain-compromise) (1)
-- [supply-chain](#supply-chain) (156)
+- [supply-chain](#supply-chain) (157)
 - [supply-chain attack](#supply-chain-attack) (2)
 - [supply-chain attribution](#supply-chain-attribution) (1)
 - [supply-chain integrity](#supply-chain-integrity) (1)
@@ -5450,7 +5453,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [tool use](#tool-use) (1)
 - [tool-call logging](#tool-call-logging) (1)
 - [tooling](#tooling) (6)
-- [tools](#tools) (104)
+- [tools](#tools) (105)
 - [Tor](#tor) (5)
 - [torrent-compromise](#torrent-compromise) (1)
 - [Tortoiseshell](#tortoiseshell) (2)
@@ -10169,6 +10172,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [StegoAd Edge extension steganography campaign](../ops/stegoad-edge-extension-steganography-campaign.md)
 - [workerd / Cloudflare Code Mode](../tools/workerd-code-mode-sandbox-escape-cross-tenant-heap-swipe.md)
 
+## cloudflare-workers
+- [`ticket-symbol-stream-native` (npm): the manifest URL is the payload, served by a Workers receiver](../tools/ticket-symbol-stream-native-npm-direct-url-dependency-cloudflare-workers-receiver-depx-research-november-2026.md)
+
 ## cloudflared
 - [Anubis ransomware CitrixBleed 2 / RMM / cloudflared intrusions](../ops/anubis-ransomware-citrixbleed2-rmm-cloudflared.md)
 - [N-able N-central CVE-2026-18556 / CVE-2026-18577 exploitation](../ops/n-able-n-central-cve-2026-18556-18577-exploitation.md)
@@ -13286,6 +13292,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## direct-to-IP
 - [Direct-to-IP malware communications](../patterns/direct-to-ip-malware-communications.md)
+
+## direct-url-dependency
+- [`ticket-symbol-stream-native` (npm): the manifest URL is the payload, served by a Workers receiver](../tools/ticket-symbol-stream-native-npm-direct-url-dependency-cloudflare-workers-receiver-depx-research-november-2026.md)
 
 ## directory traversal
 - [VMware VMSA-2026-0006 vCenter and ESX critical flaws](../ops/vmware-vmsa-2026-0006-vcenter-esx-critical-flaws.md)
@@ -19024,6 +19033,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [`marocolor` (PyPI), a color-palette costume that at IMPORT time spawns two daemon threads](../ops/marocolor-pypi-telegram-file-stealer-fork-bomb-dos-kam193-october-2026.md)
 - [`react-dropzone-v4`](../tools/react-dropzone-v4-npm-typosquat-canarytokens-preinstall-hostname-beacon-bane1010-october-2026.md)
 - [`robdotty` npm six-name cohort, every published version is a one-line `require()` shim whose ONLY…](../tools/robdotty-flexmr-offregistry-url-deps-creditslib-npm-october-2026.md)
+- [`ticket-symbol-stream-native` (npm): the manifest URL is the payload, served by a Workers receiver](../tools/ticket-symbol-stream-native-npm-direct-url-dependency-cloudflare-workers-receiver-depx-research-november-2026.md)
 - [DirtyBlanket](../ops/dirtyblanket-npm-express-clone-linux-worm-wayback-codeberg-aur-chaos-tor-safedep-september-2026.md)
 - [dsh-native / @keer1024/dsh-native, the seizure took the bare name; the maintainer's scoped twin…](../ops/dsh-native-keer1024-npm-seizure-scoped-twin-survival-rollback-to-stage-rust-worker-exe-october-2026.md)
 - [MALFEX: one Portuguese-language npm operator, twelve packages, two delivery arms, three years of…](../ops/malfex-npm-single-operator-two-arms-function-flag-14-month-unadvised-postinstall-cloudsek-september-2026.md)
@@ -20744,6 +20754,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [`react-dropzone-v4`](../tools/react-dropzone-v4-npm-typosquat-canarytokens-preinstall-hostname-beacon-bane1010-october-2026.md)
 - [`robdotty` npm six-name cohort, every published version is a one-line `require()` shim whose ONLY…](../tools/robdotty-flexmr-offregistry-url-deps-creditslib-npm-october-2026.md)
 - [`string-utils-assistant` (npm), a two-year-old string helper with a raw-TCP reverse shell](../tools/string-utils-assistant-npm-two-year-old-name-raw-tcp-reverse-shell-47-251-102-182-w0rmsign-november-2026.md)
+- [`ticket-symbol-stream-native` (npm): the manifest URL is the payload, served by a Workers receiver](../tools/ticket-symbol-stream-native-npm-direct-url-dependency-cloudflare-workers-receiver-depx-research-november-2026.md)
 - [AI scanner anti-analysis](../patterns/ai-scanner-anti-analysis.md)
 - [AI token-jacking transfer-station abuse](../ops/ai-token-jacking-transfer-station-abuse.md)
 - [Alibaba developer-targeted distributed npm RAT campaign](../ops/alibaba-developer-targeted-distributed-npm-rat.md)
@@ -21095,6 +21106,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## OFAC
 - [Funnull RingH23 and MacCMS supply-chain attacks](../ops/funnull-ringh23-maccms-supply-chain.md)
 - [Operation Economic Outcast](../ops/operation-economic-outcast-mois-cyber-designations-august-2026.md)
+
+## off-registry
+- [`ticket-symbol-stream-native` (npm): the manifest URL is the payload, served by a Workers receiver](../tools/ticket-symbol-stream-native-npm-direct-url-dependency-cloudflare-workers-receiver-depx-research-november-2026.md)
 
 ## off-registry dependency
 - [`robdotty` npm six-name cohort, every published version is a one-line `require()` shim whose ONLY…](../tools/robdotty-flexmr-offregistry-url-deps-creditslib-npm-october-2026.md)
@@ -27428,6 +27442,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [`caspian-client` (PyPI): fake Sentry reporter exfiltrates env, polls a bare IP for commands](../tools/caspian-client-pypi-fake-sentry-telemetry-bare-ip-poller-201-79-44-36-november-2026.md)
 - [`devready-doctor` (PyPI): a `.pth` startup-hook dropper that stays silent until one env var is set](../tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md)
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
+- [`ticket-symbol-stream-native` (npm): the manifest URL is the payload, served by a Workers receiver](../tools/ticket-symbol-stream-native-npm-direct-url-dependency-cloudflare-workers-receiver-depx-research-november-2026.md)
 - [actions-cool GitHub Actions tag compromise](../ops/actions-cool-github-actions-tag-compromise.md)
 - [Agent skill marketplace poisoning](../patterns/agent-skill-marketplace-poisoning.md)
 - [AI scanner anti-analysis](../patterns/ai-scanner-anti-analysis.md)
@@ -28391,6 +28406,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [`react-dropzone-v4`](../tools/react-dropzone-v4-npm-typosquat-canarytokens-preinstall-hostname-beacon-bane1010-october-2026.md)
 - [`robdotty` npm six-name cohort, every published version is a one-line `require()` shim whose ONLY…](../tools/robdotty-flexmr-offregistry-url-deps-creditslib-npm-october-2026.md)
 - [`string-utils-assistant` (npm), a two-year-old string helper with a raw-TCP reverse shell](../tools/string-utils-assistant-npm-two-year-old-name-raw-tcp-reverse-shell-47-251-102-182-w0rmsign-november-2026.md)
+- [`ticket-symbol-stream-native` (npm): the manifest URL is the payload, served by a Workers receiver](../tools/ticket-symbol-stream-native-npm-direct-url-dependency-cloudflare-workers-receiver-depx-research-november-2026.md)
 - [`ukraine69` (PyPI)](../tools/ukraine69-pypi-telegram-vault-deletion-goygram-self-cleaning-queue-1646-october-2026.md)
 - [`webreader` + `pafer` (PyPI), the kam193 `2026-10-webreader` pickle-as-config RAT pair](../tools/webreader-pafer-pypi-pickle-config-bypit-pth-npoint-supabase-kam193-october-2026.md)
 - [ACR Stealer](../tools/acr-stealer.md)
