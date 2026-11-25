@@ -92,6 +92,17 @@ Also compare resolved gem releases with source tags and commits. A registry vers
 - Review outbound access to the specific Forgejo account/path and correlate it with Ruby process ancestry. Do not assume all `git.disroot.org` use is malicious.
 - Review dormant maintainer accounts, enforce phishing-resistant MFA, use narrowly scoped publishing credentials, and alert on publication after long inactivity or without a matching source tag.
 
+## November 25 (404th sweep): the OSV queue papers SleeperGem ~4 months after the July lives, and the second-stage host still answers
+
+`ossf/malicious-packages` **PR #1843** (filed `2026-11-25T04:12:20Z`, `open` at read) adds three `MAL-0000-*-sleepergem` stub files - `git_credential_manager` (`2.8.0`-`2.8.3`), `Dendreo` (`1.1.3`/`1.1.4`), `fastlane-plugin-run_tests_firebase_testlab` (`0.3.2`) - the queue's first paper for a campaign the vendors printed in July. THIS WIKI pulled the filing JSONs (head `87fc348f`, read-only) and the filing adds precision the vendor posts did not carry in the row lane: **the loader exits if ANY of about 30 CI environment variables is set** (sandbox/CI evasion written into the arm path), **TLS verification is DISABLED for the second-stage fetch** from `https://git.disroot.org/git-ecosystem/`, and the second stage's persistence set is named exactly: daemon at `$HOME/.local/share/gcm/git-credential-manager`, systemd user service + cron, sudo/wheel probe, and **when run as root a setuid-root shell dropped at `/usr/local/sbin/ping6`**. The `2.8.2+` rung detail matters: from `2.8.2` the code runs at LIBRARY REQUIRE time, not only install = a `Gemfile` entry arms on boot of any tool that loads it.
+
+Live dials at read:
+- `git_credential_manager` registry API `404` = removal holds (filing says removed; row lane still pre-mint).
+- `Dendreo` registry API `200` serving **`1.1.2`, `version_created 2020-10-24`** = the legitimate 2020 rung intact, the July hijack rungs yanked clean = the yank was rung-precise (contrast the ledger's wholesale-eaten names); `1.1.2`-and-earlier is the safe floor the filing states.
+- **`git.disroot.org/git-ecosystem` user page `200` AT READ** - the public Forgejo (Gitea fork) instance still serves the second-stage ACCOUNT PAGE five months after the campaign, while the API repo listing returns EMPTY = staging account present, repositories gone (or private). Per the standing staging-outlives-the-package law: the paste/host account is the durable identity, the gems were the consumables; monitor the account page for repo re-appearance = the operator re-arming on infrastructure no name-keyed blocklist covers.
+
+Registry spot dials for the StubMaker/rubyhack sibling filings on the same tick: `activesupmport`/`aaaresultfetchx`/`zzsouthrunner` `404`. KEV greps `0` incl `sleepergem`/`git_credential_manager`/`Dendreo`/`disroot`. **DURABLE: a `git.disroot.org`-style public Forgejo/Gitea/GitLab instance hosting a "git-ecosystem" impersonation account is the impersonation lane - the Microsoft Git Credential Manager name stolen as a GEM is a costume play: GCM is not distributed via RubyGems at all; any gem claiming to BE a vendor binary tool deserves manifest-first scrutiny.**
+
 ## Attribution notes
 Public reporting names the campaign **SleeperGem** but does not attribute it to a known actor. Keep it separate from TeamPCP, Shai-Hulud, Mini Shai-Hulud, and other RubyGems campaigns unless later reporting establishes shared account control, infrastructure, code lineage, or operational overlap.
 

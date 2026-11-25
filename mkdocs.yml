@@ -575,6 +575,8 @@ nav:
       - "EP_NXS npm Etherpad plugin shelf: hidden unauth recon routes serve host fingerprints (Nov 24)": tools/ep-nxs-npm-etherpad-plugin-shelf-hidden-recon-route-nxploited-november-2026.md
       - "npm mass-registration shelf: sixty husk-only rows, statist squats plus ebook/movie bait (Nov 24)": tools/npm-mass-registration-shelf-statist-typed-client-squats-ebook-movie-search-bait-november-2026.md
       - "PRIME0 npm typosquat scope: one shared RAT digest across 27 rows, sink dark (Nov 25)": tools/prime0-npm-typosquat-scope-shared-rat-digest-69-48-229-140-november-2026.md
+      - "Queue-only npm exfil trio: env curl beacon, five-cloud IMDS harvest (Nov 25)": tools/npm-queue-only-env-exfil-trio-imds-harvest-evial-pubmatic-hunterpl4nk-november-2026.md
+      - "RubyGems API key CDN cache leak and .yardopts RubyDoc worker execution (Nov 25)": ops/rubygems-api-key-cdn-cache-leak-yardopts-rubydoc-worker-execution-rubyhack.md
       - "ticket-symbol-stream-native: manifest URL dependency served by a Workers receiver (Nov 25)": tools/ticket-symbol-stream-native-npm-direct-url-dependency-cloudflare-workers-receiver-depx-research-november-2026.md
       - "oh-my-zelenka PyPI import-time recon exfil: self-labeled exteraGram PoC, row-only (Nov 24)": tools/oh-my-zelenka-pypi-import-time-recon-exfil-quarantined-row-only-exteragram-poc-november-2026.md
       - "Databricks 5,400 malicious npm measurement: downloads, trusted publishing, takedown lag": ops/databricks-5400-malicious-npm-measurement-compromised-packages-download-dominance-takedown-lag-november-2026.md

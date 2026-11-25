@@ -996,6 +996,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [cloud transcoding](#cloud-transcoding) (1)
 - [cloud-credential-abuse](#cloud-credential-abuse) (1)
 - [cloud-managed](#cloud-managed) (1)
+- [cloud-metadata](#cloud-metadata) (1)
 - [cloud-native](#cloud-native) (1)
 - [Cloudflare](#cloudflare) (6)
 - [Cloudflare account compromise](#cloudflare-account-compromise) (1)
@@ -1173,6 +1174,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [credential stealer](#credential-stealer) (1)
 - [credential stuffing](#credential-stuffing) (2)
 - [credential theft](#credential-theft) (92)
+- [credential-leak](#credential-leak) (1)
 - [credential-stealer](#credential-stealer) (2)
 - [credential-theft](#credential-theft) (60)
 - [credit card theft](#credit-card-theft) (1)
@@ -1758,7 +1760,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Denys Pakizh](#denys-pakizh) (1)
 - [Dependabot](#dependabot) (1)
 - [dependency confusion](#dependency-confusion) (7)
-- [dependency-confusion](#dependency-confusion) (7)
+- [dependency-confusion](#dependency-confusion) (8)
 - [dependency-confusion shaped](#dependency-confusion-shaped) (1)
 - [dependency-confusion-adjacent](#dependency-confusion-adjacent) (1)
 - [deployment_status](#deployment_status) (1)
@@ -1887,6 +1889,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [document theft](#document-theft) (4)
 - [document-share lure](#document-share-lure) (1)
 - [documentation workers](#documentation-workers) (1)
+- [documentation-build-abuse](#documentation-build-abuse) (1)
 - [Docusign](#docusign) (1)
 - [DOE](#doe) (1)
 - [DoFun](#dofun) (1)
@@ -2058,7 +2061,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Environment Management Hub](#environment-management-hub) (1)
 - [environment variable theft](#environment-variable-theft) (2)
 - [environment variables](#environment-variables) (1)
-- [environment-exfiltration](#environment-exfiltration) (1)
+- [environment-exfiltration](#environment-exfiltration) (2)
 - [environmental keying](#environmental-keying) (9)
 - [EPA](#epa) (1)
 - [EPFL](#epfl) (1)
@@ -3328,7 +3331,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [malicious releases](#malicious-releases) (2)
 - [malicious signed driver](#malicious-signed-driver) (1)
 - [malicious theme](#malicious-theme) (1)
-- [malicious-package](#malicious-package) (29)
+- [malicious-package](#malicious-package) (30)
 - [malicious-packages-queue](#malicious-packages-queue) (1)
 - [malvertising](#malvertising) (11)
 - [malware](#malware) (69)
@@ -3752,7 +3755,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [November-2026](#november-2026) (1)
 - [NoviSpy](#novispy) (1)
 - [Now Platform](#now-platform) (1)
-- [npm](#npm) (110)
+- [npm](#npm) (111)
 - [npm lifecycle hook](#npm-lifecycle-hook) (3)
 - [npm mirrors](#npm-mirrors) (1)
 - [npm supply-chain](#npm-supply-chain) (1)
@@ -3917,7 +3920,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [OphimCMS](#ophimcms) (1)
 - [opportunistic exploitation](#opportunistic-exploitation) (1)
 - [opportunistic scanning](#opportunistic-scanning) (1)
-- [ops](#ops) (476)
+- [ops](#ops) (477)
 - [OPSEC](#opsec) (1)
 - [OPSEC failure](#opsec-failure) (1)
 - [Opsec failure](#opsec-failure) (1)
@@ -4395,6 +4398,8 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Quest KACE SMA](#quest-kace-sma) (1)
 - [queue independent](#queue-independent) (1)
 - [queue-1646](#queue-1646) (1)
+- [queue-filing](#queue-filing) (1)
+- [queue-only](#queue-only) (1)
 - [QUIC](#quic) (2)
 - [QUICAgent](#quicagent) (1)
 - [Quick Assist](#quick-assist) (1)
@@ -4509,6 +4514,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [registry storage](#registry-storage) (1)
 - [registry-controls](#registry-controls) (1)
 - [registry-differential](#registry-differential) (1)
+- [registry-platform](#registry-platform) (1)
 - [RelayShell](#relayshell) (1)
 - [release automation](#release-automation) (1)
 - [release tampering](#release-tampering) (1)
@@ -4650,7 +4656,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Ruby](#ruby) (4)
 - [RubyDoc](#rubydoc) (1)
 - [RubyGems](#rubygems) (11)
-- [rubygems](#rubygems) (1)
+- [rubygems](#rubygems) (2)
 - [rubygems.org](#rubygemsorg) (1)
 - [RubyHack](#rubyhack) (1)
 - [Ruckus routers](#ruckus-routers) (1)
@@ -5233,7 +5239,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [supply chain](#supply-chain) (28)
 - [supply chain attack](#supply-chain-attack) (19)
 - [supply chain compromise](#supply-chain-compromise) (1)
-- [supply-chain](#supply-chain) (158)
+- [supply-chain](#supply-chain) (160)
 - [supply-chain attack](#supply-chain-attack) (2)
 - [supply-chain attribution](#supply-chain-attribution) (1)
 - [supply-chain integrity](#supply-chain-integrity) (1)
@@ -5453,7 +5459,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [tool use](#tool-use) (1)
 - [tool-call logging](#tool-call-logging) (1)
 - [tooling](#tooling) (6)
-- [tools](#tools) (106)
+- [tools](#tools) (107)
 - [Tor](#tor) (5)
 - [torrent-compromise](#torrent-compromise) (1)
 - [Tortoiseshell](#tortoiseshell) (2)
@@ -10120,6 +10126,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## cloud-managed
 - [Azure AI Foundry CVSS 10.0 missing-auth privilege escalation](../ops/azure-ai-foundry-cve-2026-85889-cvss10-missing-auth-privilege-escalation-september-2026.md)
 
+## cloud-metadata
+- [Three npm scopes papered queue-only: env curl exfil, hostname beacon, five-cloud IMDS harvest](../tools/npm-queue-only-env-exfil-trio-imds-harvest-evial-pubmatic-hunterpl4nk-november-2026.md)
+
 ## cloud-native
 - [Unit 42: post-exploitation workload-identity spoofing in SPIFFE/SPIRE, cgroup-selector…](../patterns/unit42-spiffe-spire-cgroup-workload-identity-spoofing-spooffe-september-2026.md)
 
@@ -10893,6 +10902,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [XCSSET](../tools/xcsset.md)
 - [XCSSET hides inside a pub.dev Flutter package: `universal_file_viewer` (Aikido, Sep 8, 2026)](../ops/xcsset-pub-dev-flutter-universal-file-viewer-aikido-september-2026.md)
 - [XCSSET v40 Xcode supply-chain campaign](../ops/xcsset-v40-xcode-supply-chain-campaign.md)
+
+## credential-leak
+- [RubyGems API key CDN cache leak and .yardopts RubyDoc worker execution](../ops/rubygems-api-key-cdn-cache-leak-yardopts-rubydoc-worker-execution-rubyhack.md)
 
 ## credential-stealer
 - [The `*-testmetest` npm wave](../ops/testmetest-npm-binding-gyp-worm-test-wave-hostage-wipe-october-2026.md)
@@ -13013,6 +13025,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [The `npmjs.it.com` agent pair](../ops/npmjs-it-com-gradle-masquerade-full-rce-agent-pair-september-2026.md)
 - [The Telegram `chat_id 1064260758` cluster](../ops/telegram-chatid-1064260758-dependency-confusion-recon-cluster-september-2026.md)
 - [The test bench RE-SPAWNS and the OAST recon class arrives](../ops/testmetest-wave-two-shadow-registry-gist-loader-oast-beacon-october-2026.md)
+- [Three npm scopes papered queue-only: env curl exfil, hostname beacon, five-cloud IMDS harvest](../tools/npm-queue-only-env-exfil-trio-imds-harvest-evial-pubmatic-hunterpl4nk-november-2026.md)
 - [Wix Thunderbolt dependency-confusion recon fleet, 27 npm names, one `thunderboltRegistry.js`…](../ops/wix-thunderbolt-dependency-confusion-recon-fleet-npm-october-2026.md)
 
 ## dependency-confusion shaped
@@ -13560,6 +13573,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## documentation workers
 - [GemStuffer expands to 3,022 RubyGems packages](../ops/gemstuffer-rubygems-openai-agents-rubydoc-abuse-3022-packages-jfrog-september-2026.md)
+
+## documentation-build-abuse
+- [RubyGems API key CDN cache leak and .yardopts RubyDoc worker execution](../ops/rubygems-api-key-cdn-cache-leak-yardopts-rubydoc-worker-execution-rubyhack.md)
 
 ## Docusign
 - [NovaCookies](../ops/novacookies-docusign-aitm-phaas-m365-session-theft.md)
@@ -14172,6 +14188,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## environment-exfiltration
 - [RubyGems rechargeapps: double-hook environment stealer with a public victim dashboard](../tools/rubygems-rechargeapps-double-hook-env-stealer-live-webhook-site-victim-census-november-2026.md)
+- [Three npm scopes papered queue-only: env curl exfil, hostname beacon, five-cloud IMDS harvest](../tools/npm-queue-only-env-exfil-trio-imds-harvest-evial-pubmatic-hunterpl4nk-november-2026.md)
 
 ## environmental keying
 - [BINDCLOAK](../tools/bindcloak.md)
@@ -19052,6 +19069,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [The `opencode2` nine-name platform-binary impersonation fleet](../ops/opencode2-npm-platform-binary-impersonation-fleet-seizure-october-2026.md)
 - [The Telegram `chat_id 1064260758` cluster](../ops/telegram-chatid-1064260758-dependency-confusion-recon-cluster-september-2026.md)
 - [The test bench RE-SPAWNS and the OAST recon class arrives](../ops/testmetest-wave-two-shadow-registry-gist-loader-oast-beacon-october-2026.md)
+- [Three npm scopes papered queue-only: env curl exfil, hostname beacon, five-cloud IMDS harvest](../tools/npm-queue-only-env-exfil-trio-imds-harvest-evial-pubmatic-hunterpl4nk-november-2026.md)
 - [walknpm rig2, the XMRig miner-postinstall pair](../ops/walknpm-rig2-xmrig-miner-postinstall-npm-osv-first-queue-merge-clock-october-2026.md)
 - [Wix Thunderbolt dependency-confusion recon fleet, 27 npm names, one `thunderboltRegistry.js`…](../ops/wix-thunderbolt-dependency-confusion-recon-fleet-npm-october-2026.md)
 
@@ -20842,6 +20860,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [The `opencode2` nine-name platform-binary impersonation fleet](../ops/opencode2-npm-platform-binary-impersonation-fleet-seizure-october-2026.md)
 - [The Telegram `chat_id 1064260758` cluster](../ops/telegram-chatid-1064260758-dependency-confusion-recon-cluster-september-2026.md)
 - [The test bench RE-SPAWNS and the OAST recon class arrives](../ops/testmetest-wave-two-shadow-registry-gist-loader-oast-beacon-october-2026.md)
+- [Three npm scopes papered queue-only: env curl exfil, hostname beacon, five-cloud IMDS harvest](../tools/npm-queue-only-env-exfil-trio-imds-harvest-evial-pubmatic-hunterpl4nk-november-2026.md)
 - [TrapDoor crypto-stealer cross-ecosystem campaign](../ops/trapdoor-crypto-stealer-cross-ecosystem.md)
 - [Trivy → TeamPCP → CanisterWorm: compromise timeline](../ops/trivy-lite-llm-compromise-timeline.md)
 - [ulid-xyz transitive delivery chain](../ops/ulid-xyz-transitive-delivery-chain-microsoftsystem64-dprk-september-2026.md)
@@ -22134,6 +22153,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Rogue ScreenConnect installations: worm-like VBS propagation across unrelated hosts (Huntress)](../ops/screenconnect-rogue-install-worm-like-vbs-propagation-huntress-september-2026.md)
 - [RubyGems "Wallet Guard" fleet, 48-gem single-account campaign](../ops/rubygems-wallet-guard-mitm-wgkit-crypto-theft-fleet-reqthrottle-october-2026.md)
 - [RubyGems 24-gem crypto-utility fleet, the `45.138.12.177` C2 RETURNS under fresh names](../ops/rubygems-crypto-utils-24-gem-fleet-c2-return-reqthrottle-grammar-45-138-12-177-october-2026.md)
+- [RubyGems API key CDN cache leak and .yardopts RubyDoc worker execution](../ops/rubygems-api-key-cdn-cache-leak-yardopts-rubydoc-worker-execution-rubyhack.md)
 - [RubyGems solana-keypair: extconf.rb credential stealer at gem install](../ops/rubygems-solana-keypair-extconf-build-time-credential-stealer-webhook-site-november-2026.md)
 - [Ruflo CVE-2026-59726 unauthenticated MCP bridge RCE](../ops/ruflo-cve-2026-59726-unauthenticated-mcp-rce.md)
 - [Russian auth-focused espionage: Google OAuth and WhatsApp device-link hijacking](../ops/russian-oauth-whatsapp-device-link-account-hijacking-gtig.md)
@@ -24194,6 +24214,12 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## queue-1646
 - [`ukraine69` (PyPI)](../tools/ukraine69-pypi-telegram-vault-deletion-goygram-self-cleaning-queue-1646-october-2026.md)
 
+## queue-filing
+- [RubyGems API key CDN cache leak and .yardopts RubyDoc worker execution](../ops/rubygems-api-key-cdn-cache-leak-yardopts-rubydoc-worker-execution-rubyhack.md)
+
+## queue-only
+- [Three npm scopes papered queue-only: env curl exfil, hostname beacon, five-cloud IMDS harvest](../tools/npm-queue-only-env-exfil-trio-imds-harvest-evial-pubmatic-hunterpl4nk-november-2026.md)
+
 ## QUIC
 - [Operation QUICSILVER: VHD-delivered Go backdoor targets Myanmar diplomats](../ops/operation-quicsilver-vhd-delivered-go-backdoor-myanmar.md)
 - [TGR-STA-0049: PerfectPioneer and KUKURAT HTTP/3 espionage RATs (Unit 42)](../ops/tgr-sta-0049-perfectpioneer-kukurat-http3-quic-espionage-rats-unit42-november-2026.md)
@@ -24662,6 +24688,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## registry-differential
 - [RubyGems 24-gem crypto-utility fleet, the `45.138.12.177` C2 RETURNS under fresh names](../ops/rubygems-crypto-utils-24-gem-fleet-c2-return-reqthrottle-grammar-45-138-12-177-october-2026.md)
+
+## registry-platform
+- [RubyGems API key CDN cache leak and .yardopts RubyDoc worker execution](../ops/rubygems-api-key-cdn-cache-leak-yardopts-rubydoc-worker-execution-rubyhack.md)
 
 ## RelayShell
 - [Shattering the Dream: Lazarus "Operation Dream Job" job-offer zero-day campaign](../ops/lazarus-operation-dream-job-shattering-the-dream.md)
@@ -25217,6 +25246,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## rubygems
 - [RubyGems "Wallet Guard" fleet, 48-gem single-account campaign](../ops/rubygems-wallet-guard-mitm-wgkit-crypto-theft-fleet-reqthrottle-october-2026.md)
+- [RubyGems API key CDN cache leak and .yardopts RubyDoc worker execution](../ops/rubygems-api-key-cdn-cache-leak-yardopts-rubydoc-worker-execution-rubyhack.md)
 
 ## rubygems.org
 - [GemStuffer expands to 3,022 RubyGems packages](../ops/gemstuffer-rubygems-openai-agents-rubydoc-abuse-3022-packages-jfrog-september-2026.md)
@@ -27545,6 +27575,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [publish-poc cohort, the self-publishing publishing-PoC trio](../ops/publish-poc-cohort-npm-self-publishing-poc-plaintext-authtoken-unpublished-wipe-osv-first-october-2026.md)
 - [QuickFox FDMTP software supply-chain compromise](../ops/quickfox-fdmtp-supply-chain-compromise.md)
 - [RubyGems "Wallet Guard" fleet, 48-gem single-account campaign](../ops/rubygems-wallet-guard-mitm-wgkit-crypto-theft-fleet-reqthrottle-october-2026.md)
+- [RubyGems API key CDN cache leak and .yardopts RubyDoc worker execution](../ops/rubygems-api-key-cdn-cache-leak-yardopts-rubydoc-worker-execution-rubyhack.md)
 - [RubyGems pocake trio: payment-name gems stealing AWS IAM creds via IMDS at install and require](../tools/rubygems-pocake-imds-credential-stealer-gmo-family-november-2026.md)
 - [RubyGems rechargeapps: double-hook environment stealer with a public victim dashboard](../tools/rubygems-rechargeapps-double-hook-env-stealer-live-webhook-site-victim-census-november-2026.md)
 - [RubyGems solana-keypair: extconf.rb credential stealer at gem install](../ops/rubygems-solana-keypair-extconf-build-time-credential-stealer-webhook-site-november-2026.md)
@@ -27570,6 +27601,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [The `opencode2` nine-name platform-binary impersonation fleet](../ops/opencode2-npm-platform-binary-impersonation-fleet-seizure-october-2026.md)
 - [The Telegram `chat_id 1064260758` cluster](../ops/telegram-chatid-1064260758-dependency-confusion-recon-cluster-september-2026.md)
 - [The test bench RE-SPAWNS and the OAST recon class arrives](../ops/testmetest-wave-two-shadow-registry-gist-loader-oast-beacon-october-2026.md)
+- [Three npm scopes papered queue-only: env curl exfil, hostname beacon, five-cloud IMDS harvest](../tools/npm-queue-only-env-exfil-trio-imds-harvest-evial-pubmatic-hunterpl4nk-november-2026.md)
 - [tj-actions and reviewdog compromise](../ops/tj-actions-reviewdog-compromise.md)
 - [TraderTraitor / Jade Sleet](../ops/tradertraitor-jade-sleet-flatroof-roofdeck-macos-terraform-lockfile-lures-india-it-provider-sentinelone-september-2026.md)
 - [TrapDoor crypto-stealer cross-ecosystem campaign](../ops/trapdoor-crypto-stealer-cross-ecosystem.md)
@@ -28490,6 +28522,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [TELESHIM](../tools/teleshim.md)
 - [The `@pkgship` frp binary-mirror scope](../tools/pkgship-frp-binary-mirror-scope-frpc-linux-arm64-osv-17922-ghsa-753f-october-2026.md)
 - [The Gentlemen ransomware](../tools/the-gentlemen-ransomware.md)
+- [Three npm scopes papered queue-only: env curl exfil, hostname beacon, five-cloud IMDS harvest](../tools/npm-queue-only-env-exfil-trio-imds-harvest-evial-pubmatic-hunterpl4nk-november-2026.md)
 - [TinyRCT](../tools/tinyrct.md)
 - [Ulej / Flowerbed](../tools/ulej-flowerbed.md)
 - [Umbrij](../tools/umbrij.md)

@@ -56,6 +56,17 @@ All are clumsy typos of popular gems (per McCarty, unlike the SEO-clever typosqu
 - **Isolate gem install steps** (network egress controls during `bundle install`) where feasible, and review the two reclaim names `brumdler`/`brundlef` specifically.
 - Note the disclosure coincided with a separate cluster of **21 npm typosquats of Google-scoped CLI binary names** (same-day THN reporting); check both ecosystems if you build Ruby and Node.js tooling.
 
+## November 25 (404th sweep): the OSV queue finally papers the campaign ~3.5 months late
+
+`ossf/malicious-packages` **PR #1842** (filed `2026-11-25T04:09:15Z`, `open` at read) adds **FIFTEEN `MAL-0000-*-stubmaker` stub files** (rows not minted until merge) for the StubMaker shelf: `activesupmport`, `brumdler`, `i18om`, `i1l8n`, `iai8n`, `ie18u`, `ioe18n`, `ise18n`, `joxn`, `orakw`, `rakier`, `reaker`, `ri18nr`, `ubnlder`, `ubnuler` - the typosquat targets (`activesupport`, `bundler`, `i18n`, `rake`, `json`, `builder`-class) under one publisher, `mod8rz41mje` ("Riley Miller"), all published `2026-08-15`. THIS WIKI pulled the filing JSONs from the PR head (`87fc348f`, read-only; nothing installed): the filer's `details` text writes down the **full delivery chain with IOCs this wiki had never carried**:
+
+- OS-family census POST to `http://193.70.34.101:20099/vote` (new to the ledger; TCP FAIL at this wiki's read).
+- Windows Rust loader `main.exe` from `https://github.com/bebraz1/qPzM50V1AKG0rVlH/releases/download/null/main.exe` (repo API `Not Found` at read = release lane gone, consistent with the Aug-18 "since gone" quote).
+- Embedded Go infostealer (`wincfg`) + browser-injection DLL (`abe_payload.dll`) - Chromium passwords/cookies/session tokens/cards/history, crypto wallets + seed phrases, Telegram Desktop data; zip-with-password → **Gofile upload**, link POSTed to `http://dresslee.com:20027/xf39jMJ9P1` (new to the ledger).
+- The fake-build concealment spelled out: `extconf.rb` loads `lib/install_core/runner` then writes a Makefile with EMPTY targets + stub scripts so `gem install` prints success = the native-extension hook is both the execution door and the cover story.
+
+Registry spot dial `activesupmport` = `404` (removal holds). KEV greps `0` for `stubmaker`/`activesupmport`/`mod8rz41mje`/`193.70.34.101`/`dresslee`. **DURABLE: the August reporting named the loader host but not the census or exfil endpoints - the QUEUE FILING is where those IOCs became public record, 3.5 months after the campaign and after every yank. Filing text is an IOC harvest surface: read `details` bodies, not just names.** The `193.70.34.101:20099` + `dresslee.com:20027` pair + `abe_payload.dll` + `install_core/runner` are the durable hunt set now that bytes are gone.
+
 ## Confidence and limits
 - Packages are yanked and the loader host is gone; the campaign was disrupted early, which is why the durable lessons are the platform behavior (name reclaiming, unvalidated Author field) and the `extconf.rb` abuse pattern rather than active IOCs.
 - No attribution to a named actor; "StubMaker" is OpenSourceMalware's moniker for the threat (named for the fake-build-toolchain move).
@@ -67,5 +78,6 @@ All are clumsy typos of popular gems (per McCarty, unlike the SEO-clever typosqu
 - [npm install explicit-trust controls](../patterns/npm-install-explicit-trust-controls.md)
 
 ## Sources
+- `ossf/malicious-packages` PR #1842 (filed `2026-11-25T04:09:15Z`, fifteen `MAL-0000-*-stubmaker` files), filing JSONs pulled from head `87fc348f` by this wiki
 - OpenSourceMalware: [StubMaker, RubyGems Windows infostealer](https://opensourcemalware.com/blog/stubmaker-rubygems-windows-infostealer)
 - The Hacker News: [16 Typosquatted RubyGems Packages Steal Browser Credentials and Crypto Wallets](https://thehackernews.com/2026/08/16-typosquatted-rubygems-packages-steal.html), August 18, 2026
