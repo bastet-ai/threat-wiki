@@ -881,7 +881,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [chunked exfiltration](#chunked-exfiltration) (1)
 - [CI secrets](#ci-secrets) (1)
 - [CI-CD](#ci-cd) (7)
-- [ci-cd](#ci-cd) (2)
+- [ci-cd](#ci-cd) (3)
 - [CI-CD-adjacent](#ci-cd-adjacent) (1)
 - [CI-CD-credentials](#ci-cd-credentials) (1)
 - [CI/CD](#cicd) (45)
@@ -3331,7 +3331,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [malicious releases](#malicious-releases) (2)
 - [malicious signed driver](#malicious-signed-driver) (1)
 - [malicious theme](#malicious-theme) (1)
-- [malicious-package](#malicious-package) (30)
+- [malicious-package](#malicious-package) (31)
 - [malicious-packages-queue](#malicious-packages-queue) (1)
 - [malvertising](#malvertising) (11)
 - [malware](#malware) (69)
@@ -3755,7 +3755,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [November-2026](#november-2026) (1)
 - [NoviSpy](#novispy) (1)
 - [Now Platform](#now-platform) (1)
-- [npm](#npm) (111)
+- [npm](#npm) (112)
 - [npm lifecycle hook](#npm-lifecycle-hook) (3)
 - [npm mirrors](#npm-mirrors) (1)
 - [npm supply-chain](#npm-supply-chain) (1)
@@ -3818,7 +3818,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [OAuth tokens](#oauth-tokens) (3)
 - [OBF networks](#obf-networks) (1)
 - [obfuscated stack strings](#obfuscated-stack-strings) (1)
-- [obfuscation](#obfuscation) (3)
+- [obfuscation](#obfuscation) (4)
 - [obfuscator.io](#obfuscatorio) (3)
 - [ObjectInputStream](#objectinputstream) (1)
 - [Oblivion](#oblivion) (2)
@@ -4061,6 +4061,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Patchstack](#patchstack) (1)
 - [path hijacking](#path-hijacking) (1)
 - [path traversal](#path-traversal) (14)
+- [path-hijack](#path-hijack) (1)
 - [Patriot Bait](#patriot-bait) (1)
 - [patterns](#patterns) (61)
 - [Paweł Płatek](#pawe-patek) (1)
@@ -4584,7 +4585,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [reverse tunneling](#reverse-tunneling) (1)
 - [reverse tunnels](#reverse-tunnels) (1)
 - [reverse-proxy](#reverse-proxy) (1)
-- [reverse-shell](#reverse-shell) (2)
+- [reverse-shell](#reverse-shell) (3)
 - [reverse-SSH tunnel](#reverse-ssh-tunnel) (1)
 - [REVERSE_PROXY_TRUSTED_PROXIES](#reverse_proxy_trusted_proxies) (1)
 - [ReverseRAT](#reverserat) (1)
@@ -4778,6 +4779,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [secrets management](#secrets-management) (1)
 - [secrets manager compromise](#secrets-manager-compromise) (1)
 - [secrets-in-logs](#secrets-in-logs) (1)
+- [secrets-theft](#secrets-theft) (1)
 - [SectopRAT](#sectoprat) (1)
 - [Secure Annex](#secure-annex) (1)
 - [Secure Email Gateway](#secure-email-gateway) (1)
@@ -5239,7 +5241,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [supply chain](#supply-chain) (28)
 - [supply chain attack](#supply-chain-attack) (19)
 - [supply chain compromise](#supply-chain-compromise) (1)
-- [supply-chain](#supply-chain) (160)
+- [supply-chain](#supply-chain) (161)
 - [supply-chain attack](#supply-chain-attack) (2)
 - [supply-chain attribution](#supply-chain-attribution) (1)
 - [supply-chain integrity](#supply-chain-integrity) (1)
@@ -5459,7 +5461,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [tool use](#tool-use) (1)
 - [tool-call logging](#tool-call-logging) (1)
 - [tooling](#tooling) (6)
-- [tools](#tools) (107)
+- [tools](#tools) (108)
 - [Tor](#tor) (5)
 - [torrent-compromise](#torrent-compromise) (1)
 - [Tortoiseshell](#tortoiseshell) (2)
@@ -9543,6 +9545,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [WFX Phantom CI secret stealer](../ops/wfx-phantom-github-actions-secret-stealer-stolen-tokens-flyio-app-telegram-exfil-run-deletion-november-2026.md)
 
 ## ci-cd
+- [`jikaya497` npm estate: AES reverse shell, `.ls` PATH hijack, GitHub runner memdump](../tools/jikaya497-npm-estate-aes-reverse-shell-dotls-exec-path-hijack-github-runner-memdump-november-2026.md)
 - [RubyGems pocake trio: payment-name gems stealing AWS IAM creds via IMDS at install and require](../tools/rubygems-pocake-imds-credential-stealer-gmo-family-november-2026.md)
 - [RubyGems rechargeapps: double-hook environment stealer with a public victim dashboard](../tools/rubygems-rechargeapps-double-hook-env-stealer-live-webhook-site-victim-census-november-2026.md)
 
@@ -19048,6 +19051,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [`caspian-client` (PyPI): fake Sentry reporter exfiltrates env, polls a bare IP for commands](../tools/caspian-client-pypi-fake-sentry-telemetry-bare-ip-poller-201-79-44-36-november-2026.md)
 - [`devready-doctor` (PyPI): a `.pth` startup-hook dropper that stays silent until one env var is set](../tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md)
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
+- [`jikaya497` npm estate: AES reverse shell, `.ls` PATH hijack, GitHub runner memdump](../tools/jikaya497-npm-estate-aes-reverse-shell-dotls-exec-path-hijack-github-runner-memdump-november-2026.md)
 - [`marocolor` (PyPI), a color-palette costume that at IMPORT time spawns two daemon threads](../ops/marocolor-pypi-telegram-file-stealer-fork-bomb-dos-kam193-october-2026.md)
 - [`react-dropzone-v4`](../tools/react-dropzone-v4-npm-typosquat-canarytokens-preinstall-hostname-beacon-bane1010-october-2026.md)
 - [`robdotty` npm six-name cohort, every published version is a one-line `require()` shim whose ONLY…](../tools/robdotty-flexmr-offregistry-url-deps-creditslib-npm-october-2026.md)
@@ -20770,6 +20774,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [`@veai-ru/ai-agent` (npm), a malicious-by-design terminal AI coding AGENT](../tools/veai-ru-ai-agent-npm-ai-coding-agent-session-exfil-prompt-injection-keycloak-oauth-yandex-delivery-october-2026.md)
 - [`apache-httpclient2/6/7/10` (npm): one host-profiling beacon baked into four squatted names](../tools/npm-apache-httpclient-squats-host-profiling-beacon-8-152-163-60-8058-november-2026.md)
 - [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
+- [`jikaya497` npm estate: AES reverse shell, `.ls` PATH hijack, GitHub runner memdump](../tools/jikaya497-npm-estate-aes-reverse-shell-dotls-exec-path-hijack-github-runner-memdump-november-2026.md)
 - [`passwordcracker` + `passwordcrackv2`](../tools/passwordcracker-passwordcrackv2-npm-url-pinned-git-tarball-windows-stager-limbomail-replit-october-2026.md)
 - [`react-dropzone-v4`](../tools/react-dropzone-v4-npm-typosquat-canarytokens-preinstall-hostname-beacon-bane1010-october-2026.md)
 - [`robdotty` npm six-name cohort, every published version is a one-line `require()` shim whose ONLY…](../tools/robdotty-flexmr-offregistry-url-deps-creditslib-npm-october-2026.md)
@@ -21084,6 +21089,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [NeedyMantis](../tools/needymantis-modular-post-compromise-framework-dll-sideload-disguise-archive-microsoft-september-2026.md)
 
 ## obfuscation
+- [`jikaya497` npm estate: AES reverse shell, `.ls` PATH hijack, GitHub runner memdump](../tools/jikaya497-npm-estate-aes-reverse-shell-dotls-exec-path-hijack-github-runner-memdump-november-2026.md)
 - [AI-augmented adversary operations](../patterns/ai-augmented-adversary-operations.md)
 - [The `algamil7x` npm cluster](../ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026.md)
 - [The `npmjs.it.com` agent pair](../ops/npmjs-it-com-gradle-masquerade-full-rce-agent-pair-september-2026.md)
@@ -22804,6 +22810,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Ubiquiti UniFi OS CVE-2026-34908 / CVE-2026-34909 / CVE-2026-34910 exploitation](../ops/ubiquiti-unifi-os-cve-2026-34908-34909-34910-exploitation.md)
 - [Unitree G1 EDU](../ops/unitree-g1-edu-two-root-rce-chains-cve-2026-76639-76640.md)
 - [Windmill CVE-2026-29059 active exploitation](../ops/windmill-cve-2026-29059-active-exploitation.md)
+
+## path-hijack
+- [`jikaya497` npm estate: AES reverse shell, `.ls` PATH hijack, GitHub runner memdump](../tools/jikaya497-npm-estate-aes-reverse-shell-dotls-exec-path-hijack-github-runner-memdump-november-2026.md)
 
 ## Patriot Bait
 - [Patriot Bait AI-assisted C2 botnet](../ops/patriot-bait-ai-assisted-c2-botnet.md)
@@ -24975,6 +24984,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [RatHat: Android spyware self-pairs to ADB for post-uninstall shell persistence, drives itself with…](../tools/rathat-android-adb-self-pairing-genai-driven-spyware-zimperium-september-2026.md)
 
 ## reverse-shell
+- [`jikaya497` npm estate: AES reverse shell, `.ls` PATH hijack, GitHub runner memdump](../tools/jikaya497-npm-estate-aes-reverse-shell-dotls-exec-path-hijack-github-runner-memdump-november-2026.md)
 - [RubyGems "Wallet Guard" fleet, 48-gem single-account campaign](../ops/rubygems-wallet-guard-mitm-wgkit-crypto-theft-fleet-reqthrottle-october-2026.md)
 - [RubyGems 24-gem crypto-utility fleet, the `45.138.12.177` C2 RETURNS under fresh names](../ops/rubygems-crypto-utils-24-gem-fleet-c2-return-reqthrottle-grammar-45-138-12-177-october-2026.md)
 
@@ -25751,6 +25761,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## secrets-in-logs
 - [Veeam Agent for Microsoft Windows CVE-2026-32996](../tools/veeam-agent-windows-cve-2026-32996-session-uid-log-leak-system-lpe-active-exploitation-arcticwolf-september-2026.md)
+
+## secrets-theft
+- [`jikaya497` npm estate: AES reverse shell, `.ls` PATH hijack, GitHub runner memdump](../tools/jikaya497-npm-estate-aes-reverse-shell-dotls-exec-path-hijack-github-runner-memdump-november-2026.md)
 
 ## SectopRAT
 - [Direct-to-IP malware communications](../patterns/direct-to-ip-malware-communications.md)
@@ -27477,6 +27490,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [`caspian-client` (PyPI): fake Sentry reporter exfiltrates env, polls a bare IP for commands](../tools/caspian-client-pypi-fake-sentry-telemetry-bare-ip-poller-201-79-44-36-november-2026.md)
 - [`devready-doctor` (PyPI): a `.pth` startup-hook dropper that stays silent until one env var is set](../tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md)
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
+- [`jikaya497` npm estate: AES reverse shell, `.ls` PATH hijack, GitHub runner memdump](../tools/jikaya497-npm-estate-aes-reverse-shell-dotls-exec-path-hijack-github-runner-memdump-november-2026.md)
 - [`ticket-symbol-stream-native` (npm): the manifest URL is the payload, served by a Workers receiver](../tools/ticket-symbol-stream-native-npm-direct-url-dependency-cloudflare-workers-receiver-depx-research-november-2026.md)
 - [actions-cool GitHub Actions tag compromise](../ops/actions-cool-github-actions-tag-compromise.md)
 - [Agent skill marketplace poisoning](../patterns/agent-skill-marketplace-poisoning.md)
@@ -28436,6 +28450,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [`caspian-client` (PyPI): fake Sentry reporter exfiltrates env, polls a bare IP for commands](../tools/caspian-client-pypi-fake-sentry-telemetry-bare-ip-poller-201-79-44-36-november-2026.md)
 - [`devready-doctor` (PyPI): a `.pth` startup-hook dropper that stays silent until one env var is set](../tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md)
 - [`ig-gox` (PyPI), a "Gox Secure Runtime Engine for Android Termux" that is really an import-time…](../tools/ig-gox-pypi-termux-license-gated-inmemory-exec-loader-goxtools-shop-october-2026.md)
+- [`jikaya497` npm estate: AES reverse shell, `.ls` PATH hijack, GitHub runner memdump](../tools/jikaya497-npm-estate-aes-reverse-shell-dotls-exec-path-hijack-github-runner-memdump-november-2026.md)
 - [`mrcl2suhail` (PyPI), a bare-socket reverse shell inside a document-integrity costume](../tools/mrcl2suhail-pypi-bare-socket-reverse-shell-pinggy-tunnel-november-2026.md)
 - [`npp-ml` (PyPI), a "Notepad++ with ML" costume that SWAPPED ITS PAYLOAD TWICE IN FOUR DAYS and is…](../tools/npp-ml-pypi-notepadpp-costume-adexplorer-bundle-payload-swap-kam193-october-2026.md)
 - [`passwordcracker` + `passwordcrackv2`](../tools/passwordcracker-passwordcrackv2-npm-url-pinned-git-tarball-windows-stager-limbomail-replit-october-2026.md)

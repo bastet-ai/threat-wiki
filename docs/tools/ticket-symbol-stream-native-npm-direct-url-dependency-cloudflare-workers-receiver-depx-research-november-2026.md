@@ -26,7 +26,7 @@
 4. **Hunt strings:** `package-registry-receiver-stg.depx-research-bf0.workers.dev`, `"Generated package"` + `author: "Package Registry"` + `github.com/example/` costume triple, any `"dependencies": { "<name>": "https://` in a manifest, `module.exports = require('<sole-dep>')` one-liner `index.js`.
 
 ## Watches
-- The receiver URL per-read (served body digest moving = the arming tripwire this whole page exists for), `1.0.1`+ re-arm, name re-registration after any takedown, `aliases` flip binding `GHSA-2hhc` (clock started at read), sibling names under maintainer `jikaya497`, sibling Workers-receiver packages on the `*.workers.dev/npm/` grammar (row-lane census is the authority).
+- The receiver URL per-read (served body digest moving = the arming tripwire this whole page exists for), `1.0.1`+ re-arm, name re-registration after any takedown, `aliases` flip binding `GHSA-2hhc` (clock started at read), sibling names under maintainer `jikaya497` **(the 405th swept the FULL estate: `total 13`, three weapon classes incl. an AES-hidden reverse shell + `.ls` PATH-hijack exec pair + zero-paper GitHub-Actions memdump playbook → [jikaya497 estate page](jikaya497-npm-estate-aes-reverse-shell-dotls-exec-path-hijack-github-runner-memdump-november-2026.md))**, sibling Workers-receiver packages on the `*.workers.dev/npm/` grammar (row-lane census is the authority).
 
 ## Sources
 - OSV row: <https://osv.dev/MAL-2026-20520> (source `amazon-inspector`, origin `IN-MAL-2026-023090`)
