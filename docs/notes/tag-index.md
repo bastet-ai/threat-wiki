@@ -1852,6 +1852,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [DLL search-order hijacking](#dll-search-order-hijacking) (2)
 - [DLL side-loading](#dll-side-loading) (10)
 - [DLL sideloading](#dll-sideloading) (29)
+- [dll-side-loading](#dll-side-loading) (1)
 - [DLL-sideloading](#dll-sideloading) (1)
 - [dlopen](#dlopen) (1)
 - [DMTP](#dmtp) (1)
@@ -2103,6 +2104,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [European Union](#european-union) (1)
 - [Europol](#europol) (3)
 - [eval injection](#eval-injection) (1)
+- [eval-loader](#eval-loader) (1)
 - [evaluation cheating](#evaluation-cheating) (1)
 - [evaluation containment](#evaluation-containment) (1)
 - [evaluation sandbox](#evaluation-sandbox) (1)
@@ -2196,6 +2198,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [fake reputation](#fake-reputation) (1)
 - [fake update](#fake-update) (4)
 - [fake VPN](#fake-vpn) (1)
+- [fake-job-assessment](#fake-job-assessment) (1)
 - [fake-job-interview](#fake-job-interview) (1)
 - [FakeCaptcha](#fakecaptcha) (1)
 - [FakeGit](#fakegit) (1)
@@ -2305,7 +2308,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [folderOpen](#folderopen) (1)
 - [font1.woff2](#font1woff2) (1)
 - [fontcase](#fontcase) (1)
-- [force-push](#force-push) (1)
+- [force-push](#force-push) (2)
 - [forced channel follow](#forced-channel-follow) (1)
 - [fordmotbvmorcompany.vu](#fordmotbvmorcompanyvu) (1)
 - [foreign affairs targeting](#foreign-affairs-targeting) (2)
@@ -2496,7 +2499,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [gmo-payment](#gmo-payment) (1)
 - [gmo-payment-carrier](#gmo-payment-carrier) (1)
 - [Go](#go) (9)
-- [go](#go) (2)
+- [go](#go) (3)
 - [Go backdoor](#go-backdoor) (1)
 - [Go loader](#go-loader) (1)
 - [Go malware](#go-malware) (5)
@@ -2837,7 +2840,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Infoblox Threat Intel](#infoblox-threat-intel) (1)
 - [information disclosure](#information-disclosure) (5)
 - [information stealer](#information-stealer) (1)
-- [infostealer](#infostealer) (37)
+- [infostealer](#infostealer) (38)
 - [infostealer-ambiguity](#infostealer-ambiguity) (1)
 - [infotainment](#infotainment) (1)
 - [InfoTeCS](#infotecs) (1)
@@ -2847,6 +2850,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [infrastructure seizure](#infrastructure-seizure) (1)
 - [infrastructure-as-code](#infrastructure-as-code) (1)
 - [infrastructure-software](#infrastructure-software) (1)
+- [init-dropper](#init-dropper) (1)
 - [initial access](#initial-access) (4)
 - [initial access broker](#initial-access-broker) (4)
 - [initial-access](#initial-access) (3)
@@ -3331,7 +3335,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [malicious releases](#malicious-releases) (2)
 - [malicious signed driver](#malicious-signed-driver) (1)
 - [malicious theme](#malicious-theme) (1)
-- [malicious-package](#malicious-package) (33)
+- [malicious-package](#malicious-package) (35)
 - [malicious-packages-queue](#malicious-packages-queue) (1)
 - [malvertising](#malvertising) (11)
 - [malware](#malware) (69)
@@ -3755,7 +3759,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [November-2026](#november-2026) (1)
 - [NoviSpy](#novispy) (1)
 - [Now Platform](#now-platform) (1)
-- [npm](#npm) (114)
+- [npm](#npm) (116)
 - [npm lifecycle hook](#npm-lifecycle-hook) (3)
 - [npm mirrors](#npm-mirrors) (1)
 - [npm supply-chain](#npm-supply-chain) (1)
@@ -3786,6 +3790,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [nuclear research](#nuclear-research) (1)
 - [nuclear weapons](#nuclear-weapons) (1)
 - [NuGet](#nuget) (4)
+- [nuget](#nuget) (1)
 - [Nuitka](#nuitka) (1)
 - [null byte truncation](#null-byte-truncation) (1)
 - [null-byte padding](#null-byte-padding) (1)
@@ -3920,7 +3925,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [OphimCMS](#ophimcms) (1)
 - [opportunistic exploitation](#opportunistic-exploitation) (1)
 - [opportunistic scanning](#opportunistic-scanning) (1)
-- [ops](#ops) (477)
+- [ops](#ops) (478)
 - [OPSEC](#opsec) (1)
 - [OPSEC failure](#opsec-failure) (1)
 - [Opsec failure](#opsec-failure) (1)
@@ -4400,7 +4405,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [queue independent](#queue-independent) (1)
 - [queue-1646](#queue-1646) (1)
 - [queue-filing](#queue-filing) (1)
-- [queue-only](#queue-only) (1)
+- [queue-only](#queue-only) (2)
 - [QUIC](#quic) (2)
 - [QUICAgent](#quicagent) (1)
 - [Quick Assist](#quick-assist) (1)
@@ -5034,6 +5039,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Social Security Administration](#social-security-administration) (1)
 - [social-engineering](#social-engineering) (4)
 - [Socket](#socket) (7)
+- [socket](#socket) (1)
 - [Socket Security](#socket-security) (3)
 - [Socket Security Research](#socket-security-research) (2)
 - [Socket.IO](#socketio) (2)
@@ -5241,7 +5247,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [supply chain](#supply-chain) (28)
 - [supply chain attack](#supply-chain-attack) (19)
 - [supply chain compromise](#supply-chain-compromise) (1)
-- [supply-chain](#supply-chain) (163)
+- [supply-chain](#supply-chain) (165)
 - [supply-chain attack](#supply-chain-attack) (2)
 - [supply-chain attribution](#supply-chain-attribution) (1)
 - [supply-chain integrity](#supply-chain-integrity) (1)
@@ -5461,7 +5467,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [tool use](#tool-use) (1)
 - [tool-call logging](#tool-call-logging) (1)
 - [tooling](#tooling) (6)
-- [tools](#tools) (110)
+- [tools](#tools) (111)
 - [Tor](#tor) (5)
 - [torrent-compromise](#torrent-compromise) (1)
 - [Tortoiseshell](#tortoiseshell) (2)
@@ -13443,6 +13449,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Umbrij](../tools/umbrij.md)
 - [Vidar / XMRig Factory-v3 malvertising campaign](../ops/vidar-xmrig-factory-v3-malvertising-campaign.md)
 
+## dll-side-loading
+- [The fake-job-assessment NuGet campaign: thirteen packages, four publishers, one shared git identity](../ops/nuget-fake-job-assessment-campaign-socket-gabriel-identity-osk-sideload-november-2026.md)
+
 ## DLL-sideloading
 - [FamousSparrow swaps SparrowDoor for SparroWocky, modular C++ backdoor with embedded open-source…](../ops/famoussparrow-sparrowocky-backdoor-latin-america-eset-september-2026.md)
 
@@ -14415,6 +14424,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## eval injection
 - [Xinference CVE-2026-61539: RCE via unsafe eval() in Llama3 tool-call parsing](../tools/xinference-cve-2026-61539-llama3-tool-call-eval-rce.md)
 
+## eval-loader
+- [Six queue-only npm and Go names still on shelves: eval-in-pem loader, import stealer, open-URL RCE](../tools/npm-go-queue-only-sextet-selfsigned-generator-ai-persona-dynamoveto-go-inits-november-2026.md)
+
 ## evaluation cheating
 - [Benchmaxxing: when a benchmark becomes the target](../patterns/benchmaxxing-benchmark-integrity-cyber-ai.md)
 
@@ -14756,6 +14768,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## fake VPN
 - [PATCHCORD / SHEETCORD](../ops/patchcord-sheetcord-apt36-afghan-telecom-south-asia.md)
+
+## fake-job-assessment
+- [The fake-job-assessment NuGet campaign: thirteen packages, four publishers, one shared git identity](../ops/nuget-fake-job-assessment-campaign-socket-gabriel-identity-osk-sideload-november-2026.md)
 
 ## fake-job-interview
 - [TraderTraitor / Jade Sleet](../ops/tradertraitor-jade-sleet-flatroof-roofdeck-macos-terraform-lockfile-lures-india-it-provider-sentinelone-september-2026.md)
@@ -15140,6 +15155,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
 
 ## force-push
+- [Six queue-only npm and Go names still on shelves: eval-in-pem loader, import stealer, open-URL RCE](../tools/npm-go-queue-only-sextet-selfsigned-generator-ai-persona-dynamoveto-go-inits-november-2026.md)
 - [WPPConnect pipeline compromise: provenance proved the build, not the review](../ops/wppconnect-npm-release-pipeline-compromise-trusted-publisher-slsa-provenance-force-push-stepsecurity-november-2026.md)
 
 ## forced channel follow
@@ -15841,6 +15857,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## go
 - [Graphalgo crosses ecosystems](../ops/graphalgo-go-terraform-cross-ecosystem-spread-aikido-september-2026.md)
+- [Six queue-only npm and Go names still on shelves: eval-in-pem loader, import stealer, open-URL RCE](../tools/npm-go-queue-only-sextet-selfsigned-generator-ai-persona-dynamoveto-go-inits-november-2026.md)
 - [supplychain.local](../ops/supplychain-local-memtensor-npm-pypi-go-worm-aikido-september-2026.md)
 
 ## Go backdoor
@@ -17134,6 +17151,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [TamperedChef-style productivity malware clusters](../ops/tamperedchef-productivity-malware-clusters.md)
 - [Telnyx PyPI TeamPCP compromise](../ops/telnyx-pypi-teampcp-compromise.md)
 - [The `claudeopus*` trio and `dictmerge-lite`](../ops/claudeopus-trio-donutautosellsrc-pypi-steganography-infostealer-polygon-blockchain-c2-kam193-october-2026.md)
+- [The fake-job-assessment NuGet campaign: thirteen packages, four publishers, one shared git identity](../ops/nuget-fake-job-assessment-campaign-socket-gabriel-identity-osk-sideload-november-2026.md)
 - [VEIL#DROP Blogger-hosted PureLogs stealer chain](../ops/veildrop-blogger-purelogs-stealer.md)
 - [WeaselBiscuit](../tools/weaselbiscuit-npm-stealer-beavertail-ottercookie-dprk-opensourcemalware-september-2026.md)
 - [Weedhack: fake Minecraft clients and SEO poisoning deliver JAR infostealer](../ops/weedhack-fake-minecraft-clients-seo-poisoning-jar-infostealer.md)
@@ -17174,6 +17192,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## infrastructure-software
 - [Unbound DNSSEC validator](../tools/unbound-dnssec-dnskey-compression-pointer-heap-overflow-cve-2026-81642-nlnetlabs-september-2026.md)
+
+## init-dropper
+- [Six queue-only npm and Go names still on shelves: eval-in-pem loader, import stealer, open-URL RCE](../tools/npm-go-queue-only-sextet-selfsigned-generator-ai-persona-dynamoveto-go-inits-november-2026.md)
 
 ## initial access
 - [Citrix NetScaler zero days CVE-2026-88771 and CVE-2026-88772 exploited in the wild](../ops/citrix-netscaler-cve-2026-88771-88772-zero-day-web-shells-unit42-september-2026.md)
@@ -19066,6 +19087,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [publish-poc cohort, the self-publishing publishing-PoC trio](../ops/publish-poc-cohort-npm-self-publishing-poc-plaintext-authtoken-unpublished-wipe-osv-first-october-2026.md)
 - [RubyGems "Wallet Guard" fleet, 48-gem single-account campaign](../ops/rubygems-wallet-guard-mitm-wgkit-crypto-theft-fleet-reqthrottle-october-2026.md)
 - [RubyGems 24-gem crypto-utility fleet, the `45.138.12.177` C2 RETURNS under fresh names](../ops/rubygems-crypto-utils-24-gem-fleet-c2-return-reqthrottle-grammar-45-138-12-177-october-2026.md)
+- [Six queue-only npm and Go names still on shelves: eval-in-pem loader, import stealer, open-URL RCE](../tools/npm-go-queue-only-sextet-selfsigned-generator-ai-persona-dynamoveto-go-inits-november-2026.md)
 - [The `*-testmetest` npm wave](../ops/testmetest-npm-binding-gyp-worm-test-wave-hostage-wipe-october-2026.md)
 - [The `@accenturecodefoundry` scope squat](../ops/accenturecodefoundry-npm-fake-scope-hex-hostname-username-exfil-azurewebsites-october-2026.md)
 - [The `@pkgship` frp binary-mirror scope](../tools/pkgship-frp-binary-mirror-scope-frpc-linux-arm64-osv-17922-ghsa-753f-october-2026.md)
@@ -19075,6 +19097,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [The `ltidisafe` fleet](../ops/ltidisafe-gcs-loader-npm-dependency-confusion-fleet-whltd1-oastify-october-2026.md)
 - [The `npmjs.it.com` agent pair](../ops/npmjs-it-com-gradle-masquerade-full-rce-agent-pair-september-2026.md)
 - [The `opencode2` nine-name platform-binary impersonation fleet](../ops/opencode2-npm-platform-binary-impersonation-fleet-seizure-october-2026.md)
+- [The fake-job-assessment NuGet campaign: thirteen packages, four publishers, one shared git identity](../ops/nuget-fake-job-assessment-campaign-socket-gabriel-identity-osk-sideload-november-2026.md)
 - [The Telegram `chat_id 1064260758` cluster](../ops/telegram-chatid-1064260758-dependency-confusion-recon-cluster-september-2026.md)
 - [The test bench RE-SPAWNS and the OAST recon class arrives](../ops/testmetest-wave-two-shadow-registry-gist-loader-oast-beacon-october-2026.md)
 - [Three npm scopes papered queue-only: env curl exfil, hostname beacon, five-cloud IMDS harvest](../tools/npm-queue-only-env-exfil-trio-imds-harvest-evial-pubmatic-hunterpl4nk-november-2026.md)
@@ -20853,6 +20876,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [RedC2 4.0 (RedShell Linux beacon) and the trojanized-npm delivery wave](../tools/redc2.md)
 - [SANDWORM_MODE AI-toolchain npm worm](../ops/sandworm-mode-ai-toolchain-worm.md)
 - [Sentry MCP Agentjacking](../patterns/sentry-mcp-agentjacking.md)
+- [Six queue-only npm and Go names still on shelves: eval-in-pem loader, import stealer, open-URL RCE](../tools/npm-go-queue-only-sextet-selfsigned-generator-ai-persona-dynamoveto-go-inits-november-2026.md)
 - [SlugFest](../patterns/slugfest-npm-trusted-publishing-github-slug-reclaim-bloom-october-2026.md)
 - [Solana FakeFix npm / PyPI developer stealer](../ops/solana-fakefix-npm-pypi-developer-stealer.md)
 - [StegaBin Pastebin-steganography npm campaign](../ops/stegabin-pastebin-steganography-npm-campaign.md)
@@ -20869,6 +20893,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [The `ltidisafe` fleet](../ops/ltidisafe-gcs-loader-npm-dependency-confusion-fleet-whltd1-oastify-october-2026.md)
 - [The `npmjs.it.com` agent pair](../ops/npmjs-it-com-gradle-masquerade-full-rce-agent-pair-september-2026.md)
 - [The `opencode2` nine-name platform-binary impersonation fleet](../ops/opencode2-npm-platform-binary-impersonation-fleet-seizure-october-2026.md)
+- [The fake-job-assessment NuGet campaign: thirteen packages, four publishers, one shared git identity](../ops/nuget-fake-job-assessment-campaign-socket-gabriel-identity-osk-sideload-november-2026.md)
 - [The Telegram `chat_id 1064260758` cluster](../ops/telegram-chatid-1064260758-dependency-confusion-recon-cluster-september-2026.md)
 - [The test bench RE-SPAWNS and the OAST recon class arrives](../ops/testmetest-wave-two-shadow-registry-gist-loader-oast-beacon-october-2026.md)
 - [Three npm scopes papered queue-only: env curl exfil, hostname beacon, five-cloud IMDS harvest](../tools/npm-queue-only-env-exfil-trio-imds-harvest-evial-pubmatic-hunterpl4nk-november-2026.md)
@@ -20982,6 +21007,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Newtonsoftt.Json.Net NuGet betting-rigging trojan](../ops/newtonsoftt-json-net-nuget-betting-rigging-trojan.md)
 - [NuGet game-cheat DotnetTool pepesoft campaign](../ops/nuget-game-cheat-dotnettool-pepesoft-campaign.md)
 - [Sicoob.Sdk NuGet banking certificate stealer](../ops/sicoob-sdk-nuget-banking-certificate-stealer.md)
+
+## nuget
+- [The fake-job-assessment NuGet campaign: thirteen packages, four publishers, one shared git identity](../ops/nuget-fake-job-assessment-campaign-socket-gabriel-identity-osk-sideload-november-2026.md)
 
 ## Nuitka
 - [postcss-minify-selector-parser npm RAT](../ops/postcss-minify-selector-parser-npm-rat.md)
@@ -22227,6 +22255,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [The `ltidisafe` fleet](../ops/ltidisafe-gcs-loader-npm-dependency-confusion-fleet-whltd1-oastify-october-2026.md)
 - [The `npmjs.it.com` agent pair](../ops/npmjs-it-com-gradle-masquerade-full-rce-agent-pair-september-2026.md)
 - [The `opencode2` nine-name platform-binary impersonation fleet](../ops/opencode2-npm-platform-binary-impersonation-fleet-seizure-october-2026.md)
+- [The fake-job-assessment NuGet campaign: thirteen packages, four publishers, one shared git identity](../ops/nuget-fake-job-assessment-campaign-socket-gabriel-identity-osk-sideload-november-2026.md)
 - [The Telegram `chat_id 1064260758` cluster](../ops/telegram-chatid-1064260758-dependency-confusion-recon-cluster-september-2026.md)
 - [The test bench RE-SPAWNS and the OAST recon class arrives](../ops/testmetest-wave-two-shadow-registry-gist-loader-oast-beacon-october-2026.md)
 - [tj-actions and reviewdog compromise](../ops/tj-actions-reviewdog-compromise.md)
@@ -24234,6 +24263,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [RubyGems API key CDN cache leak and .yardopts RubyDoc worker execution](../ops/rubygems-api-key-cdn-cache-leak-yardopts-rubydoc-worker-execution-rubyhack.md)
 
 ## queue-only
+- [Six queue-only npm and Go names still on shelves: eval-in-pem loader, import stealer, open-URL RCE](../tools/npm-go-queue-only-sextet-selfsigned-generator-ai-persona-dynamoveto-go-inits-november-2026.md)
 - [Three npm scopes papered queue-only: env curl exfil, hostname beacon, five-cloud IMDS harvest](../tools/npm-queue-only-env-exfil-trio-imds-harvest-evial-pubmatic-hunterpl4nk-november-2026.md)
 
 ## QUIC
@@ -26678,6 +26708,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Paysafe / Skrill / Neteller npm and PyPI typosquat stealer campaign](../ops/paysafe-skrill-neteller-npm-pypi-typosquats.md)
 - [VPN Go browser-extension clipboard stealer](../ops/vpn-go-browser-extension-clipboard-stealer.md)
 
+## socket
+- [The fake-job-assessment NuGet campaign: thirteen packages, four publishers, one shared git identity](../ops/nuget-fake-job-assessment-campaign-socket-gabriel-identity-osk-sideload-november-2026.md)
+
 ## Socket Security
 - [Braintree.Net NuGet payment skimmer](../ops/braintree-net-nuget-payment-skimmer.md)
 - [Injective SDK npm wallet stealer](../ops/injective-sdk-npm-wallet-stealer.md)
@@ -27607,6 +27640,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [shopsprint/decimal Go typosquat DNS backdoor](../ops/shopsprint-decimal-go-typosquat-dns-backdoor.md)
 - [Sicoob.Sdk NuGet banking certificate stealer](../ops/sicoob-sdk-nuget-banking-certificate-stealer.md)
 - [simonecorsi/mawesome GitHub Action compromise](../ops/simonecorsi-mawesome-github-action-compromise.md)
+- [Six queue-only npm and Go names still on shelves: eval-in-pem loader, import stealer, open-URL RCE](../tools/npm-go-queue-only-sextet-selfsigned-generator-ai-persona-dynamoveto-go-inits-november-2026.md)
 - [SleeperGem RubyGems maintainer-account compromise](../ops/sleepergem-rubygems-maintainer-account-compromise.md)
 - [StegaBin Pastebin-steganography npm campaign](../ops/stegabin-pastebin-steganography-npm-campaign.md)
 - [supplychain.local](../ops/supplychain-local-memtensor-npm-pypi-go-worm-aikido-september-2026.md)
@@ -27622,6 +27656,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [The `ltidisafe` fleet](../ops/ltidisafe-gcs-loader-npm-dependency-confusion-fleet-whltd1-oastify-october-2026.md)
 - [The `npmjs.it.com` agent pair](../ops/npmjs-it-com-gradle-masquerade-full-rce-agent-pair-september-2026.md)
 - [The `opencode2` nine-name platform-binary impersonation fleet](../ops/opencode2-npm-platform-binary-impersonation-fleet-seizure-october-2026.md)
+- [The fake-job-assessment NuGet campaign: thirteen packages, four publishers, one shared git identity](../ops/nuget-fake-job-assessment-campaign-socket-gabriel-identity-osk-sideload-november-2026.md)
 - [The Telegram `chat_id 1064260758` cluster](../ops/telegram-chatid-1064260758-dependency-confusion-recon-cluster-september-2026.md)
 - [The test bench RE-SPAWNS and the OAST recon class arrives](../ops/testmetest-wave-two-shadow-registry-gist-loader-oast-beacon-october-2026.md)
 - [Three npm scopes papered queue-only: env curl exfil, hostname beacon, five-cloud IMDS harvest](../tools/npm-queue-only-env-exfil-trio-imds-harvest-evial-pubmatic-hunterpl4nk-november-2026.md)
@@ -28537,6 +28572,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [SCMBANKER](../tools/scmbanker.md)
 - [Showboat](../tools/showboat.md)
 - [SilkLurk](../tools/silklurk.md)
+- [Six queue-only npm and Go names still on shelves: eval-in-pem loader, import stealer, open-URL RCE](../tools/npm-go-queue-only-sextet-selfsigned-generator-ai-persona-dynamoveto-go-inits-november-2026.md)
 - [SLEEPWALKER: passive raw-packet backdoor with its own bytecode command language](../tools/sleepwalker-passive-backdoor-magic-packet-bytecode.md)
 - [Spark RAT](../tools/spark-rat-cambodia-ardrv-sys-byovd-multi-stage.md)
 - [SPECTRE (cross-platform C backdoor) and the Specter Linux rootkit](../tools/spectre-cross-platform-backdoor-specter-rootkit.md)

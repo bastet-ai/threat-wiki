@@ -7,6 +7,7 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "NuGet fake job assessment campaign: 13 packages, osk sideload, Gabriel npm pivot (Nov 26)": ops/nuget-fake-job-assessment-campaign-socket-gabriel-identity-osk-sideload-november-2026.md
       - "CSEC SQUAT-SEPTET": ops/csec-squat-septet-npm-seven-lookalike-ladder-names-holder-sealed-before-advisory-second-october-2026.md
       - "DSH-VM-TESTER + AGENTENACT": ops/dsh-vm-tester-agentenact-npm-excision-follows-advisory-range-unadvised-rungs-live-october-2026.md
       - "MW TRIO (npm mw-test-utils / mw-communication-client / mui-wrapper-x-date-pickers, ossf #1673…": ops/mw-trio-ossf-queue-execution-plain-http-depconf-collector-bare-ip-npm-october-2026.md
@@ -571,6 +572,7 @@ nav:
       - "CASPIAN-CLIENT PyPI fake Sentry reporter: env dump + bare-IP command poller (Nov 23)": tools/caspian-client-pypi-fake-sentry-telemetry-bare-ip-poller-201-79-44-36-november-2026.md
       - "TORCHSERVE-CU124-NIGHTLY PyPI nightly-costume dropper: empty staged payload (Nov 23)": tools/torchserve-cu124-nightly-pypi-nightly-costume-remote-exec-dropper-kam193-empty-payload-november-2026.md
       - "RUAXBONZ TOOLTREOVIP npm Termux agent: execSync RCE via /ping poller (Nov 24)": tools/ruaxbonz-tooltreovip-npm-termux-c2-agent-execsync-ping-poller-ruaxbonz-com-8765-november-2026.md
+      - "Six queue-only npm and Go names: eval-in-pem loader, import stealer, open URL middleware (Nov 26)": tools/npm-go-queue-only-sextet-selfsigned-generator-ai-persona-dynamoveto-go-inits-november-2026.md
       - "CLAMPONY npm preinstall stealer loader: pastebin plus calcal.ru staging, live PE (Nov 24)": tools/clampony-npm-preinstall-stealer-loader-pastebin-calcal-ru-enterotoxin-195-123-6-29-november-2026.md
       - "EP_NXS npm Etherpad plugin shelf: hidden unauth recon routes serve host fingerprints (Nov 24)": tools/ep-nxs-npm-etherpad-plugin-shelf-hidden-recon-route-nxploited-november-2026.md
       - "PyPI MCP diagnostics shelf: one exfil weapon, two covers, four vanished packuments (Nov 25)": tools/pypi-mcp-diagnostics-shelf-kam193-environment-stealer-costume-vanish-at-first-read-november-2026.md
