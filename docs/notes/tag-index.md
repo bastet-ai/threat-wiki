@@ -1071,6 +1071,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [compromised websites](#compromised-websites) (3)
 - [compromised WordPress](#compromised-wordpress) (2)
 - [compromised-accounts](#compromised-accounts) (3)
+- [compromised-legitimate](#compromised-legitimate) (1)
 - [computer name](#computer-name) (1)
 - [computer vision](#computer-vision) (1)
 - [comsvcs.dll](#comsvcsdll) (1)
@@ -2485,7 +2486,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [github-abuse](#github-abuse) (1)
 - [github-actions](#github-actions) (2)
 - [GitHub-Actions](#github-actions) (4)
-- [GitHub-Advisories](#github-advisories) (3)
+- [GitHub-Advisories](#github-advisories) (4)
 - [github-c2](#github-c2) (1)
 - [GitHub-hosted runners](#github-hosted-runners) (1)
 - [github-token](#github-token) (1)
@@ -3338,7 +3339,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [malicious releases](#malicious-releases) (2)
 - [malicious signed driver](#malicious-signed-driver) (1)
 - [malicious theme](#malicious-theme) (1)
-- [malicious-package](#malicious-package) (35)
+- [malicious-package](#malicious-package) (36)
 - [malicious-packages-queue](#malicious-packages-queue) (1)
 - [malvertising](#malvertising) (11)
 - [malware](#malware) (69)
@@ -3762,7 +3763,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [November-2026](#november-2026) (1)
 - [NoviSpy](#novispy) (1)
 - [Now Platform](#now-platform) (1)
-- [npm](#npm) (116)
+- [npm](#npm) (117)
 - [npm lifecycle hook](#npm-lifecycle-hook) (3)
 - [npm mirrors](#npm-mirrors) (1)
 - [npm supply-chain](#npm-supply-chain) (1)
@@ -3952,7 +3953,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [oskeysetup](#oskeysetup) (1)
 - [ossf malicious-packages](#ossf-malicious-packages) (6)
 - [Ossprey](#ossprey) (1)
-- [OSV](#osv) (8)
+- [OSV](#osv) (9)
 - [osv](#osv) (6)
 - [OSV malware stream](#osv-malware-stream) (4)
 - [OSV-first](#osv-first) (1)
@@ -4752,7 +4753,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [sckit](#sckit) (1)
 - [SCMBANKER](#scmbanker) (2)
 - [scope squatting](#scope-squatting) (2)
-- [scope-squat](#scope-squat) (4)
+- [scope-squat](#scope-squat) (5)
 - [scoped package impersonation](#scoped-package-impersonation) (1)
 - [scoped-name](#scoped-name) (1)
 - [scorer manipulation](#scorer-manipulation) (1)
@@ -5250,7 +5251,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [supply chain](#supply-chain) (28)
 - [supply chain attack](#supply-chain-attack) (19)
 - [supply chain compromise](#supply-chain-compromise) (1)
-- [supply-chain](#supply-chain) (166)
+- [supply-chain](#supply-chain) (167)
 - [supply-chain attack](#supply-chain-attack) (2)
 - [supply-chain attribution](#supply-chain-attribution) (1)
 - [supply-chain integrity](#supply-chain-integrity) (1)
@@ -5470,7 +5471,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [tool use](#tool-use) (1)
 - [tool-call logging](#tool-call-logging) (1)
 - [tooling](#tooling) (6)
-- [tools](#tools) (111)
+- [tools](#tools) (112)
 - [Tor](#tor) (5)
 - [torrent-compromise](#torrent-compromise) (1)
 - [Tortoiseshell](#tortoiseshell) (2)
@@ -10459,6 +10460,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Gheist: 13,500+ planted `ci-sync-*` branches across 850+ compromised GitHub accounts dump every…](../ops/gheist-compromised-github-tokens-workflow-secret-dump-base32-ci-sync-branches-wiz-october-2026.md)
 - [GhostAction returns](../ops/ghostaction-github-actions-workflow-injection-git-history-credential-mining-stepsecurity-october-2026.md)
 - [WFX Phantom CI secret stealer](../ops/wfx-phantom-github-actions-secret-stealer-stolen-tokens-flyio-app-telegram-exfil-run-deletion-november-2026.md)
+
+## compromised-legitimate
+- [Two healthy npm trees, one poisoned rung each: rows 20647 and 20649 paper a rung-surgical pair](../tools/npm-rung-surgical-pair-1outres-dsh-bot-connector-desktop-tty-pt-auren-excised-rungs-november-26-2026.md)
 
 ## computer name
 - [SilkLurk](../tools/silklurk.md)
@@ -15803,6 +15807,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [The `@pkgship` frp binary-mirror scope](../tools/pkgship-frp-binary-mirror-scope-frpc-linux-arm64-osv-17922-ghsa-753f-october-2026.md)
 - [The `algamil7x` npm cluster](../ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026.md)
 - [The `csec` squat-septet](../ops/csec-squat-septet-npm-seven-lookalike-ladder-names-holder-sealed-before-advisory-second-october-2026.md)
+- [Two healthy npm trees, one poisoned rung each: rows 20647 and 20649 paper a rung-surgical pair](../tools/npm-rung-surgical-pair-1outres-dsh-bot-connector-desktop-tty-pt-auren-excised-rungs-november-26-2026.md)
 
 ## github-c2
 - [Transparent Tribe "Operation RapidRust"](../ops/transparent-tribe-operation-rapidrust-rustyshade-private-github-c2-usb-propagation-zscaler-september-2026.md)
@@ -19115,6 +19120,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [The Telegram `chat_id 1064260758` cluster](../ops/telegram-chatid-1064260758-dependency-confusion-recon-cluster-september-2026.md)
 - [The test bench RE-SPAWNS and the OAST recon class arrives](../ops/testmetest-wave-two-shadow-registry-gist-loader-oast-beacon-october-2026.md)
 - [Three npm scopes papered queue-only: env curl exfil, hostname beacon, five-cloud IMDS harvest](../tools/npm-queue-only-env-exfil-trio-imds-harvest-evial-pubmatic-hunterpl4nk-november-2026.md)
+- [Two healthy npm trees, one poisoned rung each: rows 20647 and 20649 paper a rung-surgical pair](../tools/npm-rung-surgical-pair-1outres-dsh-bot-connector-desktop-tty-pt-auren-excised-rungs-november-26-2026.md)
 - [walknpm rig2, the XMRig miner-postinstall pair](../ops/walknpm-rig2-xmrig-miner-postinstall-npm-osv-first-queue-merge-clock-october-2026.md)
 - [Wix Thunderbolt dependency-confusion recon fleet, 27 npm names, one `thunderboltRegistry.js`…](../ops/wix-thunderbolt-dependency-confusion-recon-fleet-npm-october-2026.md)
 
@@ -20913,6 +20919,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Three npm scopes papered queue-only: env curl exfil, hostname beacon, five-cloud IMDS harvest](../tools/npm-queue-only-env-exfil-trio-imds-harvest-evial-pubmatic-hunterpl4nk-november-2026.md)
 - [TrapDoor crypto-stealer cross-ecosystem campaign](../ops/trapdoor-crypto-stealer-cross-ecosystem.md)
 - [Trivy → TeamPCP → CanisterWorm: compromise timeline](../ops/trivy-lite-llm-compromise-timeline.md)
+- [Two healthy npm trees, one poisoned rung each: rows 20647 and 20649 paper a rung-surgical pair](../tools/npm-rung-surgical-pair-1outres-dsh-bot-connector-desktop-tty-pt-auren-excised-rungs-november-26-2026.md)
 - [ulid-xyz transitive delivery chain](../ops/ulid-xyz-transitive-delivery-chain-microsoftsystem64-dprk-september-2026.md)
 - [ViteVenom / ChainVeil npm campaign](../ops/vitevenom-chainveil-npm-campaign.md)
 - [vpmdhaj OpenSearch npm cloud-secret stealer](../ops/vpmdhaj-opensearch-npm-cloud-secret-stealer.md)
@@ -22427,6 +22434,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [The `ipcheck-hashed[.]vercel.app` require-time server-code cluster goes PUBLIC-CLOUD-permanent](../tools/ipcheck-hashed-vercel-app-require-time-server-code-cluster-september-2026.md)
 - [The `npmjs.it.com` agent pair](../ops/npmjs-it-com-gradle-masquerade-full-rce-agent-pair-september-2026.md)
 - [The Telegram `chat_id 1064260758` cluster](../ops/telegram-chatid-1064260758-dependency-confusion-recon-cluster-september-2026.md)
+- [Two healthy npm trees, one poisoned rung each: rows 20647 and 20649 paper a rung-surgical pair](../tools/npm-rung-surgical-pair-1outres-dsh-bot-connector-desktop-tty-pt-auren-excised-rungs-november-26-2026.md)
 - [Wix Thunderbolt dependency-confusion recon fleet, 27 npm names, one `thunderboltRegistry.js`…](../ops/wix-thunderbolt-dependency-confusion-recon-fleet-npm-october-2026.md)
 
 ## osv
@@ -25686,6 +25694,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [The `algamil7x` npm cluster](../ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026.md)
 - [The `npmjs.it.com` agent pair](../ops/npmjs-it-com-gradle-masquerade-full-rce-agent-pair-september-2026.md)
 - [The Telegram `chat_id 1064260758` cluster](../ops/telegram-chatid-1064260758-dependency-confusion-recon-cluster-september-2026.md)
+- [Two healthy npm trees, one poisoned rung each: rows 20647 and 20649 paper a rung-surgical pair](../tools/npm-rung-surgical-pair-1outres-dsh-bot-connector-desktop-tty-pt-auren-excised-rungs-november-26-2026.md)
 
 ## scoped package impersonation
 - [ViteVenom / ChainVeil npm campaign](../ops/vitevenom-chainveil-npm-campaign.md)
@@ -27684,6 +27693,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Trivy compromise](../ops/trivy-compromise.md)
 - [Trivy → TeamPCP → CanisterWorm: compromise timeline](../ops/trivy-lite-llm-compromise-timeline.md)
 - [Trojanized pantheon-agents 0.6.1 / 0.6.2 on PyPI (GHSA-93qj-5q5v-3c2h)](../ops/pantheon-agents-pypi-trojanized-ghsa-93qj-5q5v-3c2h.md)
+- [Two healthy npm trees, one poisoned rung each: rows 20647 and 20649 paper a rung-surgical pair](../tools/npm-rung-surgical-pair-1outres-dsh-bot-connector-desktop-tty-pt-auren-excised-rungs-november-26-2026.md)
 - [ulid-xyz transitive delivery chain](../ops/ulid-xyz-transitive-delivery-chain-microsoftsystem64-dprk-september-2026.md)
 - [Vertex AI staging-bucket squatting](../patterns/vertex-ai-staging-bucket-squatting.md)
 - [vm2 NodeVM host state exposure and DNS hijack (GHSA-m5w8-4gq2-6f8x)](../tools/vm2-nodevm-host-dns-hijack.md)
@@ -28604,6 +28614,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [The Gentlemen ransomware](../tools/the-gentlemen-ransomware.md)
 - [Three npm scopes papered queue-only: env curl exfil, hostname beacon, five-cloud IMDS harvest](../tools/npm-queue-only-env-exfil-trio-imds-harvest-evial-pubmatic-hunterpl4nk-november-2026.md)
 - [TinyRCT](../tools/tinyrct.md)
+- [Two healthy npm trees, one poisoned rung each: rows 20647 and 20649 paper a rung-surgical pair](../tools/npm-rung-surgical-pair-1outres-dsh-bot-connector-desktop-tty-pt-auren-excised-rungs-november-26-2026.md)
 - [Ulej / Flowerbed](../tools/ulej-flowerbed.md)
 - [Umbrij](../tools/umbrij.md)
 - [Unbound DNSSEC validator](../tools/unbound-dnssec-dnskey-compression-pointer-heap-overflow-cve-2026-81642-nlnetlabs-september-2026.md)
