@@ -1347,6 +1347,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CVE-2026-129474](#cve-2026-129474) (1)
 - [CVE-2026-129481](#cve-2026-129481) (1)
 - [CVE-2026-129496](#cve-2026-129496) (1)
+- [cve-2026-129514](#cve-2026-129514) (1)
 - [CVE-2026-12957](#cve-2026-12957) (1)
 - [CVE-2026-12958](#cve-2026-12958) (1)
 - [CVE-2026-129784](#cve-2026-129784) (1)
@@ -1766,7 +1767,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [deployment_status](#deployment_status) (1)
 - [deposit address replacement](#deposit-address-replacement) (1)
 - [depthfirst](#depthfirst) (1)
-- [deserialization](#deserialization) (16)
+- [deserialization](#deserialization) (17)
 - [destructive actions](#destructive-actions) (1)
 - [destructive malware](#destructive-malware) (3)
 - [destructive operations](#destructive-operations) (3)
@@ -2007,6 +2008,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Element](#element) (1)
 - [Elementor Pro](#elementor-pro) (2)
 - [elevation of privilege](#elevation-of-privilege) (1)
+- [elixir](#elixir) (1)
 - [email](#email) (1)
 - [email exfiltration](#email-exfiltration) (2)
 - [email gateway](#email-gateway) (1)
@@ -2070,6 +2072,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Epsilon Stealer](#epsilon-stealer) (1)
 - [EPSS](#epss) (1)
 - [ERAAgent](#eraagent) (1)
+- [erlang](#erlang) (1)
 - [ERP](#erp) (1)
 - [error-message disclosure](#error-message-disclosure) (1)
 - [ESC1](#esc1) (1)
@@ -2813,7 +2816,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [inbox analysis](#inbox-analysis) (1)
 - [inbox rules](#inbox-rules) (1)
 - [incident response](#incident-response) (40)
-- [incident-response](#incident-response) (3)
+- [incident-response](#incident-response) (4)
 - [incomplete fix](#incomplete-fix) (1)
 - [incomplete patch](#incomplete-patch) (1)
 - [incorrect default permissions](#incorrect-default-permissions) (1)
@@ -3925,7 +3928,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [OphimCMS](#ophimcms) (1)
 - [opportunistic exploitation](#opportunistic-exploitation) (1)
 - [opportunistic scanning](#opportunistic-scanning) (1)
-- [ops](#ops) (478)
+- [ops](#ops) (479)
 - [OPSEC](#opsec) (1)
 - [OPSEC failure](#opsec-failure) (1)
 - [Opsec failure](#opsec-failure) (1)
@@ -4445,7 +4448,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [RC4 C2](#rc4-c2) (1)
 - [RC4 encryption](#rc4-encryption) (1)
 - [RCE](#rce) (18)
-- [rce](#rce) (1)
+- [rce](#rce) (2)
 - [rce-chain](#rce-chain) (1)
 - [Rclone](#rclone) (1)
 - [rclone](#rclone) (1)
@@ -4520,7 +4523,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [registry storage](#registry-storage) (1)
 - [registry-controls](#registry-controls) (1)
 - [registry-differential](#registry-differential) (1)
-- [registry-platform](#registry-platform) (1)
+- [registry-platform](#registry-platform) (2)
 - [RelayShell](#relayshell) (1)
 - [release automation](#release-automation) (1)
 - [release tampering](#release-tampering) (1)
@@ -5247,7 +5250,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [supply chain](#supply-chain) (28)
 - [supply chain attack](#supply-chain-attack) (19)
 - [supply chain compromise](#supply-chain-compromise) (1)
-- [supply-chain](#supply-chain) (165)
+- [supply-chain](#supply-chain) (166)
 - [supply-chain attack](#supply-chain-attack) (2)
 - [supply-chain attribution](#supply-chain-attribution) (1)
 - [supply-chain integrity](#supply-chain-integrity) (1)
@@ -11604,6 +11607,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## CVE-2026-129496
 - [phpAfterShell CVE-2026-126714 and six critical PHP RCE fixes](../ops/phpaftershell-php-cve-2026-126714-seven-critical-rce-wiz-depthfirst-november-2026.md)
 
+## cve-2026-129514
+- [Hex.pm registry RCE: struct deserialization chains to OS commands on six servers](../ops/hexpm-registry-rce-cve-2026-129514-struct-deserialization-six-servers-november-2026.md)
+
 ## CVE-2026-12957
 - [Amazon Q CVE-2026-12957 MCP auto-execution](../ops/amazon-q-cve-2026-12957-mcp-auto-execution.md)
 
@@ -13061,6 +13067,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CISA KEV November 20, 2026 (VMware vCenter, Apache Roller, SAP NetWeaver, Cisco Expressway)](../ops/cisa-kev-vmware-vcenter-apache-roller-sap-cisco-november-20-2026.md)
 - [CISA KEV: Check Point SmartConsole and Microsoft SharePoint July 22, 2026 additions](../ops/cisa-kev-check-point-smartconsole-sharepoint-july-22-2026.md)
 - [Fastjson CVE-2026-16723 active exploitation](../ops/fastjson-cve-2026-16723-active-exploitation.md)
+- [Hex.pm registry RCE: struct deserialization chains to OS commands on six servers](../ops/hexpm-registry-rce-cve-2026-129514-struct-deserialization-six-servers-november-2026.md)
 - [httpx Ruby gem: Oj object-mode deserialization RCE (CVE-2026-129784)](../ops/httpx-ruby-gem-oj-object-mode-deserialization-rce-cve-2026-129784-jfrog-november-2026.md)
 - [JetBrains TeamCity CVE-2026-63077 active exploitation](../ops/jetbrains-teamcity-cve-2026-63077-exploitation.md)
 - [Kaltura mwEmbed unpatched](../ops/kaltura-mwembed-cve-2026-19912-cve-2026-19913-unpatched-rce-file-read.md)
@@ -14006,6 +14013,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## elevation of privilege
 - [September 2026 Patch Tuesday](../ops/crowdstrike-september-2026-patch-tuesday-two-exploited-zero-days-shieldcrash.md)
 
+## elixir
+- [Hex.pm registry RCE: struct deserialization chains to OS commands on six servers](../ops/hexpm-registry-rce-cve-2026-129514-struct-deserialization-six-servers-november-2026.md)
+
 ## email
 - [APT29](../actors/apt29-cozy-bear-midnight-blizzard.md)
 
@@ -14232,6 +14242,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## ERAAgent
 - [SLEEPWALKER: passive raw-packet backdoor with its own bytecode command language](../tools/sleepwalker-passive-backdoor-magic-packet-bytecode.md)
+
+## erlang
+- [Hex.pm registry RCE: struct deserialization chains to OS commands on six servers](../ops/hexpm-registry-rce-cve-2026-129514-struct-deserialization-six-servers-november-2026.md)
 
 ## ERP
 - [Oracle E-Business Suite CVE-2026-46817 exploitation](../ops/oracle-e-business-suite-cve-2026-46817-exploitation.md)
@@ -17013,6 +17026,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## incident-response
 - [Dependabot cross-ecosystem malware advisory alerts](../patterns/dependabot-cross-ecosystem-malware-alerts.md)
+- [Hex.pm registry RCE: struct deserialization chains to OS commands on six servers](../ops/hexpm-registry-rce-cve-2026-129514-struct-deserialization-six-servers-november-2026.md)
 - [PAYLOAD ransomware delivered domain-wide impact entirely through Active Directory](../ops/payload-ransomware-gpo-domain-root-attack-middle-east-manufacturing-kaspersky-september-2026.md)
 - [Storm-2603 parallel SharePoint ransomware intrusion](../ops/storm-2603-parallel-sharepoint-ransomware-intrusion.md)
 
@@ -22035,6 +22049,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Hacktron "HEIF Heist"](../ops/hacktron-heif-heist-openai-discourse-breach-opus5-september-2026.md)
 - [Head Mare: TrueConf server exploitation delivers PhantomCore and PhantomGraph](../ops/head-mare-trueconf-phantomcore-campaign.md)
 - [HelloNet ViPNet update-system campaign](../ops/hellonet-vipnet-update-system-campaign.md)
+- [Hex.pm registry RCE: struct deserialization chains to OS commands on six servers](../ops/hexpm-registry-rce-cve-2026-129514-struct-deserialization-six-servers-november-2026.md)
 - [html-to-gutenberg / fetch-page-assets VS Code blockchain stealer](../ops/html-to-gutenberg-fetch-page-assets-vscode-blockchain-stealer.md)
 - [httpx Ruby gem: Oj object-mode deserialization RCE (CVE-2026-129784)](../ops/httpx-ruby-gem-oj-object-mode-deserialization-rce-cve-2026-129784-jfrog-november-2026.md)
 - [Hugging Face autonomous-agent production intrusion](../ops/hugging-face-autonomous-agent-production-intrusion.md)
@@ -24474,6 +24489,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Wiz Threat Research: inside 90 days of attacks on AI infrastructure](../ops/wiz-ai-infrastructure-honeypot-90-day-attack-telemetry.md)
 
 ## rce
+- [Hex.pm registry RCE: struct deserialization chains to OS commands on six servers](../ops/hexpm-registry-rce-cve-2026-129514-struct-deserialization-six-servers-november-2026.md)
 - [React Server Components Flight RCE: CVE-2026-126187](../ops/react-server-components-flight-rce-cve-2026-126187-typed-array-deserialization-november-2026.md)
 
 ## rce-chain
@@ -24736,6 +24752,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [RubyGems 24-gem crypto-utility fleet, the `45.138.12.177` C2 RETURNS under fresh names](../ops/rubygems-crypto-utils-24-gem-fleet-c2-return-reqthrottle-grammar-45-138-12-177-october-2026.md)
 
 ## registry-platform
+- [Hex.pm registry RCE: struct deserialization chains to OS commands on six servers](../ops/hexpm-registry-rce-cve-2026-129514-struct-deserialization-six-servers-november-2026.md)
 - [RubyGems API key CDN cache leak and .yardopts RubyDoc worker execution](../ops/rubygems-api-key-cdn-cache-leak-yardopts-rubydoc-worker-execution-rubyhack.md)
 
 ## RelayShell
@@ -27580,6 +27597,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [HackerBot Claw](../actors/hackerbot-claw.md)
 - [HackerBot Claw GitHub Actions exploitation campaign](../ops/hackerbot-claw-github-actions-exploitation-campaign.md)
 - [Hacktron "HEIF Heist"](../ops/hacktron-heif-heist-openai-discourse-breach-opus5-september-2026.md)
+- [Hex.pm registry RCE: struct deserialization chains to OS commands on six servers](../ops/hexpm-registry-rce-cve-2026-129514-struct-deserialization-six-servers-november-2026.md)
 - [html-to-gutenberg / fetch-page-assets VS Code blockchain stealer](../ops/html-to-gutenberg-fetch-page-assets-vscode-blockchain-stealer.md)
 - [httpx Ruby gem: Oj object-mode deserialization RCE (CVE-2026-129784)](../ops/httpx-ruby-gem-oj-object-mode-deserialization-rce-cve-2026-129784-jfrog-november-2026.md)
 - [Immobiliare Labs Backstage plugins npm compromise](../ops/immobiliarelabs-backstage-plugins-npm-compromise.md)
