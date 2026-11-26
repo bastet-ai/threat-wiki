@@ -122,3 +122,7 @@ Re-read (Blockscout, ~08:3xZ): **`26498000` posted `2026-11-26T07:53:11Z`** (pre
 ## <a id="november-26-415th-ledger-clock-10"></a>November 26 (415th sweep): the third prediction landed to the minute - NINE consecutive boundary posts
 
 Re-read (Blockscout, ~10:3xZ): **`26499000` posted `2026-11-26T11:13:23Z`** (predicted `~11:1xZ`; gap from `26498000` `07:53:11Z` = `3 h 20 m 12 s`) = **NINE consecutive `×1,000`-boundary posts** (`26491000`-`26499000`), counterparty `0x5F87b5545F87b55468656C6C6F6970626F742121` (vanity tail `helloipbot!!`) unchanged, all value `0`. Three predictions, three minute-accurate hits - the scheduler is machine-timed, not human. **Next predicted `26500000` `~14:3xZ`; a MISSED boundary remains the free rotation alarm.**
+
+## <a id="november-26-417th-ledger-clock-11"></a>November 26 (417th sweep): the fourth prediction landed to the minute - TEN consecutive boundary posts
+
+Re-read (Blockscout, ~16:4xZ): **`26500000` posted `2026-11-26T14:33:59Z`** (predicted `~14:3xZ`; gap from `26499000` `11:13:23Z` = `3 h 20 m 36 s`) = **TEN consecutive `x1,000`-boundary posts** (`26491000`-`26500000`), all value `0`, counterparty `0x5F87b5545F87b55468656C6C6F6970626F742121` (vanity tail `helloipbot!!`) unchanged. FOUR predictions, FOUR minute-accurate hits - the scheduler is machine-timed, confirmed at ten-post scale. **Next predicted `26501000` `~17:5xZ`; a MISSED boundary remains the free rotation alarm.**
