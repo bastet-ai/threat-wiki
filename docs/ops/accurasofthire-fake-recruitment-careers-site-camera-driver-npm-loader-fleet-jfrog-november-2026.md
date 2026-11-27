@@ -150,3 +150,7 @@ Re-read (Blockscout `txlist`, ~12:3xZ Nov 27): **`26506000` posted `2026-11-27T1
 ## <a id="november-27-424th-ledger-clock-17"></a>November 27 (424th sweep): the ninth prediction landed to the minute - SEVENTEEN consecutive boundary posts
 
 Re-read (Blockscout `txlist`, ~14:3xZ Nov 27): **`26507000` posted `2026-11-27T13:59:59Z`** (`nonce 389`, tx `0x3facdb9849fa936a…`; predicted `~27 Nov 14:0xZ` and it landed `1 s` inside the hour-boundary minute; gap from `26506000` `10:39:47Z` = `3 h 20 m 12 s`, inside the `±2 m` law) = **SEVENTEEN consecutive `x1,000`-boundary posts** (`26491000`-`26507000`), all value `0`, counterparty `0x5F87b5545F87b55468656C6C6F6970626F742121` (vanity tail `helloipbot!!`) unchanged. NINE predictions, NINE minute-accurate hits. Next `26508000` `~27 Nov 17:2xZ`; a MISSED boundary = free C2-rotation alarm.
+
+## <a id="november-27-425th-ledger-clock-18"></a>November 27 (425th sweep): the tenth prediction landed to the minute - EIGHTEEN consecutive boundary posts
+
+Re-read (Blockscout `txlist`, ~18:5xZ Nov 27): **`26508000` posted `2026-11-27T17:20:11Z`** (`nonce 390`; predicted `~27 Nov 17:2xZ` and it landed inside the minute; gap from `26507000` `13:59:59Z` = `3 h 20 m 12 s`, dead center of the `±2 m` law) = **EIGHTEEN consecutive `x1,000`-boundary posts** (`26491000`-`26508000`), all value `0`, counterparty `0x5F87b5545F87b55468656C6C6F6970626F742121` (vanity tail `helloipbot!!`) unchanged. TEN predictions, TEN minute-accurate hits. **Next `26509000` `~27 Nov 20:4xZ`; a MISSED boundary remains the free C2-rotation alarm.**

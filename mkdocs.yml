@@ -291,6 +291,7 @@ nav:
       - "phpAfterShell CVE-2026-126714 and six critical PHP RCE fixes (Nov 19)": ops/phpaftershell-php-cve-2026-126714-seven-critical-rce-wiz-depthfirst-november-2026.md
       - "CISA KEV Nov 20: vCenter exploited by Armory Castle, Roller, SAP, Cisco": ops/cisa-kev-vmware-vcenter-apache-roller-sap-cisco-november-20-2026.md
       - "CISA KEV Nov 23: MONAI Label file write, N-able MailAssure SSRF from the breach probe": ops/cisa-kev-monai-label-nable-mailassure-november-23-2026.md
+      - "CISA KEV Nov 27: GeoServer chained unauth RCE and the Drupal installer takeover": ops/cisa-kev-geoserver-rce-chain-drupal-installer-november-27-2026.md
       - SleeperGem RubyGems maintainer-account compromise: ops/sleepergem-rubygems-maintainer-account-compromise.md
       - UAC-0145 ClickFix, SMARTAXE, and COWARDDUCK campaign: ops/uac-0145-clickfix-smartaxe-cowardduck.md
       - UTA0533 SonicWall SMA1000 zero-day compromise: ops/uta0533-sonicwall-sma1000-zero-day-compromise.md
