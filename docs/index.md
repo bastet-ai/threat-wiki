@@ -8,15 +8,15 @@ Threat intelligence notes, group profiles, named-person records, and defensive g
 
 ## Popular this week
 <!-- popular-this-week:auto -->
-_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-11-19 UTC (34208 of ~798 on-page requests attributable; 798 of 798 path batches ok)._
-- [Tag index](/notes/tag-index/) — 253 reads
-- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 252 reads
+_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-11-20 UTC (34330 of ~800 on-page requests attributable; 100 of 800 path batches ok)._
+- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 271 reads
+- [Tag index](/notes/tag-index/) — 258 reads
 - [OpenAI Codex issue-labeler chain: prompt injection to npm publish keys](/ops/openai-codex-issue-labeler-prompt-injection-sandbox-escape-coreclr-memory-cache-poisoning-npm-publish-chain-depi-november-2026/) — 226 reads
-- [Source index](/notes/source-index/) — 180 reads
+- [Source index](/notes/source-index/) — 188 reads
+- [TeamPCP](/actors/teampcp/) — 156 reads
 - [OPTIMJACK: Optimizely-hosted scripts served a crypto clipper and card skimmer to 186 sites](/ops/optimjack-optimizely-cdn-script-tampering-crypto-clipper-card-skimmer-stepsecurity-november-2026/) — 153 reads
-- [TeamPCP](/actors/teampcp/) — 150 reads
-- [Turla](/actors/turla/) — 148 reads
-- [JINX-0163 / FulcrumSec](/actors/jinx-0163/) — 134 reads
+- [Turla](/actors/turla/) — 146 reads
+- [CL-STA-1114 / Void Blizzard](/actors/cl-sta-1114-void-blizzard/) — 137 reads
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
