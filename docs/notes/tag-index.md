@@ -177,6 +177,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [agentic pipeline](#agentic-pipeline) (1)
 - [agentic ransomware](#agentic-ransomware) (1)
 - [agentic threat actor](#agentic-threat-actor) (2)
+- [agentic-ai](#agentic-ai) (1)
 - [Agentjacking](#agentjacking) (1)
 - [AGENTPSD](#agentpsd) (2)
 - [AgentWorm](#agentworm) (1)
@@ -408,7 +409,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [arrayref](#arrayref) (1)
 - [arrest](#arrest) (1)
 - [Artem Dinaburg](#artem-dinaburg) (1)
-- [ARTEX](#artex) (1)
+- [ARTEX](#artex) (2)
 - [artifact repository](#artifact-repository) (1)
 - [Artifact Signing](#artifact-signing) (1)
 - [Artifactory](#artifactory) (4)
@@ -1177,7 +1178,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [credential theft](#credential-theft) (92)
 - [credential-leak](#credential-leak) (1)
 - [credential-stealer](#credential-stealer) (2)
-- [credential-theft](#credential-theft) (60)
+- [credential-theft](#credential-theft) (61)
 - [credit card theft](#credit-card-theft) (1)
 - [crimeware](#crimeware) (1)
 - [criminal infrastructure](#criminal-infrastructure) (1)
@@ -2135,7 +2136,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [execution guardrails](#execution-guardrails) (1)
 - [executive impersonation](#executive-impersonation) (1)
 - [exFAT](#exfat) (1)
-- [exfiltration](#exfiltration) (9)
+- [exfiltration](#exfiltration) (10)
 - [Exilware](#exilware) (2)
 - [Experience Cloud](#experience-cloud) (1)
 - [exploit chain](#exploit-chain) (2)
@@ -2739,6 +2740,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [HTTPSpy](#httpspy) (1)
 - [httpx](#httpx) (1)
 - [Hugging Face](#hugging-face) (3)
+- [hugging-face](#hugging-face) (1)
 - [HUMAN Satori](#human-satori) (1)
 - [humanoid robot](#humanoid-robot) (1)
 - [Hunt.io](#huntio) (6)
@@ -2964,6 +2966,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [JFrog Artifactory](#jfrog-artifactory) (1)
 - [JFrog Security Research](#jfrog-security-research) (9)
 - [JFrog-Security-Research](#jfrog-security-research) (2)
+- [jfrog-security-research](#jfrog-security-research) (1)
 - [JFSA-2026-001686326](#jfsa-2026-001686326) (1)
 - [JFSA-2026-001694382](#jfsa-2026-001694382) (1)
 - [Jinja](#jinja) (1)
@@ -3550,6 +3553,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [model poisoning](#model-poisoning) (1)
 - [model registry webhooks](#model-registry-webhooks) (1)
 - [model weights](#model-weights) (1)
+- [model-hub](#model-hub) (1)
 - [model-level persistence](#model-level-persistence) (1)
 - [model-provider abuse](#model-provider-abuse) (1)
 - [ModeloRAT](#modelorat) (2)
@@ -3929,7 +3933,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [OphimCMS](#ophimcms) (1)
 - [opportunistic exploitation](#opportunistic-exploitation) (1)
 - [opportunistic scanning](#opportunistic-scanning) (1)
-- [ops](#ops) (479)
+- [ops](#ops) (480)
 - [OPSEC](#opsec) (1)
 - [OPSEC failure](#opsec-failure) (1)
 - [Opsec failure](#opsec-failure) (1)
@@ -4150,6 +4154,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [pickle abuse](#pickle-abuse) (1)
 - [pickle as config](#pickle-as-config) (1)
 - [pickle deserialization](#pickle-deserialization) (1)
+- [pickle-attack](#pickle-attack) (1)
 - [pig butchering](#pig-butchering) (1)
 - [pig-butchering](#pig-butchering) (1)
 - [PII](#pii) (1)
@@ -5195,7 +5200,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Static Kitten](#static-kitten) (1)
 - [stdio](#stdio) (4)
 - [StealC](#stealc) (2)
-- [stealer](#stealer) (4)
+- [stealer](#stealer) (5)
 - [Steam profile dead drop](#steam-profile-dead-drop) (2)
 - [Steam Workshop](#steam-workshop) (1)
 - [steering file](#steering-file) (1)
@@ -5251,7 +5256,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [supply chain](#supply-chain) (28)
 - [supply chain attack](#supply-chain-attack) (19)
 - [supply chain compromise](#supply-chain-compromise) (1)
-- [supply-chain](#supply-chain) (167)
+- [supply-chain](#supply-chain) (168)
 - [supply-chain attack](#supply-chain-attack) (2)
 - [supply-chain attribution](#supply-chain-attribution) (1)
 - [supply-chain integrity](#supply-chain-integrity) (1)
@@ -5529,6 +5534,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [trust boundary](#trust-boundary) (3)
 - [trust primitives](#trust-primitives) (1)
 - [trust-building bait](#trust-building-bait) (1)
+- [trust-remote-code](#trust-remote-code) (1)
 - [trusted extension risk](#trusted-extension-risk) (2)
 - [trusted interpreter](#trusted-interpreter) (1)
 - [trusted publishing](#trusted-publishing) (3)
@@ -6827,6 +6833,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Hugging Face autonomous-agent production intrusion](../ops/hugging-face-autonomous-agent-production-intrusion.md)
 - [JADEPUFFER Langflow agentic ransomware](../ops/jadepuffer-langflow-agentic-ransomware.md)
 
+## agentic-ai
+- [JFrog: an ARTEX agent built a Hugging Face malware model campaign and looted itself](../ops/jfrog-artex-hugging-face-malware-model-campaign-self-looting-agent-november-2026.md)
+
 ## Agentjacking
 - [Sentry MCP Agentjacking](../patterns/sentry-mcp-agentjacking.md)
 
@@ -7740,6 +7749,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [VMs won't contain cyber-capable agents: GPT-5.6-Cyber escapes QEMU/KVM three times](../patterns/vms-wont-contain-cyber-capable-agents-trail-of-bits.md)
 
 ## ARTEX
+- [JFrog: an ARTEX agent built a Hugging Face malware model campaign and looted itself](../ops/jfrog-artex-hugging-face-malware-model-campaign-self-looting-agent-november-2026.md)
 - [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
 
 ## artifact repository
@@ -10956,6 +10966,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Immobiliare Labs Backstage plugins npm compromise](../ops/immobiliarelabs-backstage-plugins-npm-compromise.md)
 - [IronWorm npm Rust infostealer campaign](../ops/ironworm-npm-rust-infostealer.md)
 - [JetBrains AI plugin API-key theft](../ops/jetbrains-ai-plugin-api-key-theft.md)
+- [JFrog: an ARTEX agent built a Hugging Face malware model campaign and looted itself](../ops/jfrog-artex-hugging-face-malware-model-campaign-self-looting-agent-november-2026.md)
 - [JINX-0164](../actors/jinx-0164.md)
 - [JINX-0164 crypto developer infrastructure campaign](../ops/jinx-0164-crypto-developer-infrastructure-campaign.md)
 - [js-logger-pack Hugging Face exfiltration campaign](../ops/js-logger-pack-hugging-face-exfiltration.md)
@@ -14529,6 +14540,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Direct-to-IP malware communications](../patterns/direct-to-ip-malware-communications.md)
 - [Dream: near-autonomous multi-agent AI framework compromises Asian government entities](../ops/dream-multi-agent-ai-framework-asian-government-compromise.md)
 - [JetBrains AI plugin API-key theft](../ops/jetbrains-ai-plugin-api-key-theft.md)
+- [JFrog: an ARTEX agent built a Hugging Face malware model campaign and looted itself](../ops/jfrog-artex-hugging-face-malware-model-campaign-self-looting-agent-november-2026.md)
 - [js-logger-pack Hugging Face exfiltration campaign](../ops/js-logger-pack-hugging-face-exfiltration.md)
 - [Malware-Slop Claude user-data npm infostealer](../ops/malware-slop-claude-user-data-npm-infostealer.md)
 - [ownCloud CVE-2023-49105 exploited against a Philippine nuclear research body (Hunt.io)](../ops/owncloud-cve-2023-49105-philippine-nuclear-exploitation-hunt-io-august-2026.md)
@@ -16699,6 +16711,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Hugging Face autonomous-agent production intrusion](../ops/hugging-face-autonomous-agent-production-intrusion.md)
 - [js-logger-pack Hugging Face exfiltration campaign](../ops/js-logger-pack-hugging-face-exfiltration.md)
 
+## hugging-face
+- [JFrog: an ARTEX agent built a Hugging Face malware model campaign and looted itself](../ops/jfrog-artex-hugging-face-malware-model-campaign-self-looting-agent-november-2026.md)
+
 ## HUMAN Satori
 - [DoFun Android head-unit malware: MoYu/BADBOX ad-fraud and proxy botnet via TWCore updaters](../ops/dofun-android-head-unit-jarservice-moyu-badbox.md)
 
@@ -17660,6 +17675,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## JFrog-Security-Research
 - [curl CVE-2026-92392](../tools/curl-http2-upload-rce-cve-2026-92392-phantom-stream-uaf-heap-grooming-jfrog-october-2026.md)
 - [httpx Ruby gem: Oj object-mode deserialization RCE (CVE-2026-129784)](../ops/httpx-ruby-gem-oj-object-mode-deserialization-rce-cve-2026-129784-jfrog-november-2026.md)
+
+## jfrog-security-research
+- [JFrog: an ARTEX agent built a Hugging Face malware model campaign and looted itself](../ops/jfrog-artex-hugging-face-malware-model-campaign-self-looting-agent-november-2026.md)
 
 ## JFSA-2026-001686326
 - [Bifrost CVE-2026-90898](../tools/bifrost-cve-2026-90898-mcp-stdio-unauthenticated-rce.md)
@@ -20061,6 +20079,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## model weights
 - [ENCFORGE](../tools/encforge.md)
 
+## model-hub
+- [JFrog: an ARTEX agent built a Hugging Face malware model campaign and looted itself](../ops/jfrog-artex-hugging-face-malware-model-campaign-self-looting-agent-november-2026.md)
+
 ## model-level persistence
 - [NemoClaw local Ollama chat-template poisoning (Oasis Security)](../patterns/nemoclaw-local-ollama-chat-template-poisoning.md)
 
@@ -22072,6 +22093,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [JDY SOHO / IoT reconnaissance botnet](../ops/jdy-soho-iot-recon-botnet.md)
 - [JetBrains AI plugin API-key theft](../ops/jetbrains-ai-plugin-api-key-theft.md)
 - [JetBrains TeamCity CVE-2026-63077 active exploitation](../ops/jetbrains-teamcity-cve-2026-63077-exploitation.md)
+- [JFrog: an ARTEX agent built a Hugging Face malware model campaign and looted itself](../ops/jfrog-artex-hugging-face-malware-model-campaign-self-looting-agent-november-2026.md)
 - [JINX-0164 crypto developer infrastructure campaign](../ops/jinx-0164-crypto-developer-infrastructure-campaign.md)
 - [Joomla extension KEV exploitation cluster](../ops/joomla-page-builder-cve-2026-48908-56290-exploitation.md)
 - [Joomla JCE CVE-2026-48907 exploitation](../ops/joomla-jce-cve-2026-48907-exploitation.md)
@@ -23274,6 +23296,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## pickle deserialization
 - [LMCache CVE-2026-105192](../tools/lmcache-cve-2026-105192-pickle-zmq-unauthenticated-root-rce-jfrog-october-2026.md)
+
+## pickle-attack
+- [JFrog: an ARTEX agent built a Hugging Face malware model campaign and looted itself](../ops/jfrog-artex-hugging-face-malware-model-campaign-self-looting-agent-november-2026.md)
 
 ## pig butchering
 - [DCloud Uni-App scam infrastructure ecosystem](../ops/dcloud-uni-app-scam-infrastructure.md)
@@ -27310,6 +27335,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Alinubx.sys / Rapuncel](../tools/alinubx-sys-rapuncel-fake-lastpass-byovd-stealer-lastpass-delphos-september-2026.md)
 - [Crypto Clipper Tor / USB worm](../ops/crypto-clipper-tor-usb-worm.md)
 - [Ghost CMS CVE-2026-26980 ClickFix poisoning](../ops/ghost-cms-cve-2026-26980-clickfix-poisoning.md)
+- [JFrog: an ARTEX agent built a Hugging Face malware model campaign and looted itself](../ops/jfrog-artex-hugging-face-malware-model-campaign-self-looting-agent-november-2026.md)
 - [TELEPUZ](../tools/telepuz.md)
 
 ## Steam profile dead drop
@@ -27613,6 +27639,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [IronWorm npm Rust infostealer campaign](../ops/ironworm-npm-rust-infostealer.md)
 - [isolated-vm ExternalCopy type-confusion sandbox escape (GHSA-864f-rcv7-6rh4)](../tools/isolated-vm-external-copy-type-confusion-sandbox-escape.md)
 - [JetBrains AI plugin API-key theft](../ops/jetbrains-ai-plugin-api-key-theft.md)
+- [JFrog: an ARTEX agent built a Hugging Face malware model campaign and looted itself](../ops/jfrog-artex-hugging-face-malware-model-campaign-self-looting-agent-november-2026.md)
 - [JiaT75](../people/jiat75.md)
 - [JINX-0164](../actors/jinx-0164.md)
 - [JINX-0164 crypto developer infrastructure campaign](../ops/jinx-0164-crypto-developer-infrastructure-campaign.md)
@@ -28824,6 +28851,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## trust-building bait
 - [`npp-ml` (PyPI), a "Notepad++ with ML" costume that SWAPPED ITS PAYLOAD TWICE IN FOUR DAYS and is…](../tools/npp-ml-pypi-notepadpp-costume-adexplorer-bundle-payload-swap-kam193-october-2026.md)
+
+## trust-remote-code
+- [JFrog: an ARTEX agent built a Hugging Face malware model campaign and looted itself](../ops/jfrog-artex-hugging-face-malware-model-campaign-self-looting-agent-november-2026.md)
 
 ## trusted extension risk
 - ["Superior"](../ops/superior-19-chrome-edge-extensions-wallet-drainer.md)

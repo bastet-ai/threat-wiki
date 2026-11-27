@@ -138,3 +138,7 @@ Re-read (Blockscout `txlist`, ~00:4xZ Nov 27): **`26503000` posted `2026-11-27T0
 ## <a id="november-27-420th-ledger-clock-14"></a>November 27 (420th sweep): the sixth prediction landed to the minute - FOURTEEN consecutive boundary posts
 
 Direct block scan (`eth_getBlockByNumber 0x194BF80`, ~04:3xZ Nov 27): **`26504000` posted `2026-11-27T03:57:23Z`** (predicted `~27 Nov 03:5xZ`; gap from `26503000` `00:36:35Z` = `3 h 20 m 48 s`) = **FOURTEEN consecutive `x1,000`-boundary posts** (`26491000`-`26504000`), all value `0`, counterparty `0x5F87b5545F87b55468656C6C6F6970626F742121` (vanity tail `helloipbot!!`) unchanged. SIX predictions, SIX minute-accurate. **Next `26505000` `~07:1xZ`; a MISSED boundary remains the free rotation alarm.**
+
+## <a id="november-27-422nd-ledger-clock-15"></a>November 27 (422nd sweep): the seventh prediction landed to the minute - FIFTEEN consecutive boundary posts
+
+Re-read (Blockscout `txlist`, ~08:3xZ Nov 27): **`26505000` posted `2026-11-27T07:18:11Z`** (predicted `~27 Nov 07:1xZ`; gap from `26504000` `03:57:23Z` = `3 h 20 m 48 s`) = **FIFTEEN consecutive `x1,000`-boundary posts** (`26491000`-`26505000`), all value `0`, counterparty `0x5F87b5545F87b55468656C6C6F6970626F742121` (vanity tail `helloipbot!!`) unchanged. SEVEN predictions, SEVEN minute-accurate hits - the clock is machine-timed and the prediction recipe holds. Next `26506000` `~27 Nov 10:3xZ`; a MISSED boundary = free C2-rotation alarm.
