@@ -174,3 +174,7 @@ Re-read (Blockscout `txlist`, ~12:2xZ Nov 28): **`26513000` posted `2026-11-28T1
 ## <a id="november-28-431st-ledger-clock-24"></a>November 28 (431st sweep): the sixteenth prediction landed - TWENTY-FOUR consecutive boundary posts
 
 Re-read (Blockscout `txlist`, ~13:2xZ Nov 28): **`26514000` posted `2026-11-28T13:22:35Z`** (`nonce 396`, tx `0xc488f1c37788138e47911512e04b3d691cb699203260c450eaa938d9a47db6d8`; predicted `~28 Nov 13:2xZ` and it landed inside the minute; gap from `26513000` `10:02:35Z` = `3 h 20 m 00 s`, dead center of the `±2 m` law) = **TWENTY-FOUR consecutive `x1,000`-boundary posts** (`26491000`-`26514000`), all value `0`, counterparty `0x5F87b5545F87b55468656C6C6F6970626F742121` (vanity tail `helloipbot!!`) unchanged. SIXTEEN predictions, SIXTEEN minute-accurate hits. Next `26515000` `~28 Nov 16:4xZ`; a MISSED boundary remains the free C2-rotation alarm.
+
+## <a id="november-28-434th-ledger-clock-25"></a>November 28 (434th sweep): wallet clock uncheckable this read, door holds seventh, shelf quiet
+
+Re-read (Blockscout key-gated this read): no new post checkable; next `26515000` `~28 Nov 16:4xZ` (MISSED = rotation alarm, FIRST CHECK). Wallet clock unchanged at TWENTY-FOUR consecutive boundary posts (`26491000`-`26514000`), SIXTEEN predictions, SIXTEEN minute-accurate hits. The door holds its body a seventh time: `raw.githubusercontent.com/dgxeonking/strings` `200`/`38 B` `f4f3c2e6…` = still exactly `["120363409985606068@newsletter"]`.
