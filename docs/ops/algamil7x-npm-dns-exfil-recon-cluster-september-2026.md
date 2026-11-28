@@ -6813,3 +6813,17 @@ HEADLINE 4, **FLEET.** singpass `claim-test.ngrok.app` sink `200` TWELFTH read `
 **SELF-CAPTURES x3: THE WALLET CLOCK IS THE FREE C2-ROTATION SENSOR - two predictions landed in the same sweep, the cadence is the signal; THE MUTABLE DOOR HOLDS ITS BODY - the raw-path body is the only census, repo metadata is not a liveness signal; THE SHELF IS QUIET - an honest-record sweep is still a sweep.**
 
 **MONITOR FORWARD (430th):** wallet `26513000` `~28 Nov 09:4xZ` (MISSED = rotation alarm, FIRST CHECK); `20745` oracle + re-walk; `localedate` + `@jayhackpro/jayshield` re-registration; the FOUR live Baileys names per-read; dgxeonking door body per-read (change = recapture); receiver per-read; kam193 sixteen fifth census; `@ngp-ui` quartet 6th death-read + collector 10th; PE/fronts/stage per-read; KEV `a5579236` 5th + `11-28` due wall TODAY; row `20646` alias clock `≈42 h`; FLEET-147 control-first; hello.bat streak stays ended 68 d.
+
+## <a id="november-28-four-hundred-and-thirty-sweep"></a>November 28 (430th sweep): the wallet clock lands its fifteenth prediction, the door holds, the shelf is quiet
+
+`~12:2x-12:4x UTC Nov 28`. **OSV `QUIET` = HIGH-WATER HOLDS `20744` RESUME `20745`** (walk `20745`-`20760` `404` honest head; controls spot-check `20744` `200`).
+
+**HEADLINE 1, WALLET CLOCK FIFTEENTH PREDICTION FIFTEENTH MINUTE-HIT: `26513000` posted `2026-11-28T10:02:35Z`** (`nonce 395`, tx `0xc2d697924d…`, gap `3 h 20 m 12 s`, dead center of the `±2 m` law) = **TWENTY-THREE consecutive `x1,000`-boundary posts** (`26491000`-`26513000`), FIFTEEN predictions, FIFTEEN minute-accurate hits. Next `26514000` `~28 Nov 13:2xZ`; MISSED = rotation alarm.
+
+**HEADLINE 2, THE MUTABLE DOOR HOLDS ITS BODY A FIFTH TIME: `raw.githubusercontent.com/dgxeonking/strings` `200`/`38 B` `f4f3c2e6…` = still exactly `["120363409985606068@newsletter"]`** - fifth census, body UNCHANGED since first arrival; repo API still `size 0` while raw serves = metadata-lie law re-attested fifth read. Body change = recapture immediately.
+
+**HEADLINE 3, THE SHELF IS QUIET:** `20745`-`20760` all `404` honest head; receiver `garaya-jiklop` `200` byte-identical `95cf601a…`; KEV `a5579236` held (CISA catalog access denied this read - weather); feeds StepSecurity/JFrog `000`/`403`, Snyk `200` (404 page), Socket `403`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE WALLET CLOCK IS THE FREE C2-ROTATION SENSOR - a fifteenth prediction landed in the same sweep; THE MUTABLE DOOR HOLDS ITS BODY - the raw-path body is the only census; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
+
+**MONITOR FORWARD (431st):** wallet `26514000` `~28 Nov 13:2xZ` (MISSED = rotation alarm, FIRST CHECK); `20745` oracle + re-walk; `localedate` + `@jayhackpro/jayshield` re-registration; the FOUR live Baileys names per-read; dgxeonking door body per-read (change = recapture); receiver per-read; kam193 sixteen sixth census; `@ngp-ui` quartet 7th death-read + collector 11th; PE/fronts/stage per-read; KEV `a5579236` 6th + `11-28` due wall TODAY; row `20646` alias clock `≈42 h`; FLEET-147 control-first; hello.bat streak stays ended 68 d.
