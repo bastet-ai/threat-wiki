@@ -6909,3 +6909,17 @@ HEADLINE 4, **FLEET.** singpass `claim-test.ngrok.app` sink `200` TWELFTH read `
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE ADVISORY NAMES A CORPSE WHILE THE LIVE RUNG RIDES OUTSIDE THE RANGE - thirteen specimens in one sweep; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
 
 **MONITOR FORWARD (440th):** `20771` oracle + re-walk; `sadsacxz`/`shellapp`/`shellapp1`/`xxxsss`/`xxxxssss`/`zwhrce`/`HappyOne.MSBuildAnalyzer`/`InitializeCustomButton`/`RevertButtonIcon`/`SetButtonColor`/`@whuthj/dsh-frpc-darwin-arm64`/`@kui-react/checkbox`/`@ngp-ui/api-client` re-registration; the FOUR live Baileys names per-read; dgxeonking door full-path body per-read (change = recapture); receiver per-read; kam193 sixteen eleventh census; `@ngp-ui` quartet 12th death-read + collector 16th; PE/fronts/stage per-read; KEV `a5579236` 11th; row `20646` alias clock; FLEET-147 control-first; hello.bat streak stays ended 68 d.
+
+## <a id="november-30-four-hundred-and-fortieth-sweep"></a>November 30 (440th sweep): two new npm rows land, both `@ngp-ui` dependency-confusion hostname-to-DNS-exfil, the shelf is quiet
+
+`~04:0x UTC Nov 30`. **OSV `+2 CONTIGUOUS` `MAL-2026-20771`-`20772` = HIGH-WATER MOVES `20772` RESUME `20773`** (walk `20771`-`20772` `200`; controls spot-check `20770` `200`).
+
+**HEADLINE 1, `@ngp-ui/auth-client` (row `20771`, npm):** dependency-confusion package at version `99.0.0`, no functional code; preinstall runs `node preinstall.js` which reads the machine's hostname and resolves `<hostname>.ngp-ui.auth-client.oob.jr0ch17[.]com`, sending the hostname of every installing machine to a DNS server controlled by the publisher. npm account `jr0ch17-bb` published it and 2 sibling `@ngp-ui` packages with the same script within a minute on 2026-11-27. IDs: domains `jr0ch17.com`, `oob.jr0ch17.com`; preinstall.js sha256 `8771de9d…`.
+
+**HEADLINE 2, `@ngp-ui/context-providers` (row `20772`, npm):** same grammar, same account, same minute-window sibling set; preinstall resolves `<hostname>.ngp-ui.context-providers.oob.jr0ch17[.]com`; preinstall.js sha256 `1c5bc061…`.
+
+**HEADLINE 3, THE SHELF IS QUIET:** `20773`-`20780` all `404` honest head. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE ADVISORY NAMES A CORPSE WHILE THE LIVE RUNG RIDES OUTSIDE THE RANGE - the `@ngp-ui` quartet is the same dependency-confusion grammar re-specimenned; THE MUTABLE DOOR HOLDS ITS BODY - full-path body is the only census; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
+
+**MONITOR FORWARD (441st):** `20773` oracle + re-walk; `@ngp-ui/auth-client`/`@ngp-ui/context-providers` re-registration; the FOUR live Baileys names per-read; dgxeonking door full-path body per-read (change = recapture); receiver per-read; kam193 sixteen eleventh census; `@ngp-ui` quartet 13th death-read + collector 17th; PE/fronts/stage per-read; KEV `a5579236` 12th; row `20646` alias clock; FLEET-147 control-first; hello.bat streak stays ended 68 d.
