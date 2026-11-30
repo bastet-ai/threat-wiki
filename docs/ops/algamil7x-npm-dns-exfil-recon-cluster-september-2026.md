@@ -6923,3 +6923,15 @@ HEADLINE 4, **FLEET.** singpass `claim-test.ngrok.app` sink `200` TWELFTH read `
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE ADVISORY NAMES A CORPSE WHILE THE LIVE RUNG RIDES OUTSIDE THE RANGE - the `@ngp-ui` quartet is the same dependency-confusion grammar re-specimenned; THE MUTABLE DOOR HOLDS ITS BODY - full-path body is the only census; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
 
 **MONITOR FORWARD (441st):** `20773` oracle + re-walk; `@ngp-ui/auth-client`/`@ngp-ui/context-providers` re-registration; the FOUR live Baileys names per-read; dgxeonking door full-path body per-read (change = recapture); receiver per-read; kam193 sixteen eleventh census; `@ngp-ui` quartet 13th death-read + collector 17th; PE/fronts/stage per-read; KEV `a5579236` 12th; row `20646` alias clock; FLEET-147 control-first; hello.bat streak stays ended 68 d.
+
+## <a id="november-30-four-hundred-and-forty-first-sweep"></a>November 30 (441st sweep): the KEV catalog moves, the shelf is quiet
+
+`~22:2x UTC Nov 30`. **OSV `QUIET` = HIGH-WATER HOLDS `20772` RESUME `20773`** (walk `20773`-`20780` `404` honest head; controls spot-check `20772` `200`).
+
+**HEADLINE 1, OFF-LANE KEV PRIZE - THE CATALOG MOVED AFTER FOUR HELD READS:** `2026.11.30`/`1,810` sorted-`cveID` newline-join sha256 head `8987476c` (was `a5579236` at `1,808`), `+2`: TYPO3 CMS information disclosure `CVE-2026-125160` (CWE-209, unauthenticated remote attacker discloses upload storage paths and determines the public URL of attacker-uploaded files, potentially enabling XSS under affected configurations; due `2026-12-14`; `forensicTriage No`) + Rejetto HTTP File Server weak-PRNG `CVE-2026-61500` (CWE-338, unauthenticated remote attacker recovers the session-cookie signing key from predictable login-response values, forges an administrator session cookie, and executes arbitrary code via the `server_code` configuration feature; due `2026-12-03`; `forensicTriage Yes`; vendor release `v3.2.1`). The `11-30` wall (GeoServer `120705`/`129243`, Drupal `136716`) has passed.
+
+**HEADLINE 2, THE SHELF IS QUIET:** `20773`-`20780` all `404` honest head; feeds StepSecurity `000`, JFrog `403`, Snyk `404`, Socket `000`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE KEV STREAK IS STILL MOVING; THE `11-30` WALL PASSED; THE INSTALLER-EXPOSURE CLASS KEEPS GROWING.
+
+**MONITOR FORWARD (442nd):** `20773` oracle + re-walk; KEV `8987476c` 2nd; `11-30` wall passed; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
