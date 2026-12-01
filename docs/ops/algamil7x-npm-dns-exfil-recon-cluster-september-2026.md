@@ -6991,3 +6991,17 @@ HEADLINE 4, **FLEET.** singpass `claim-test.ngrok.app` sink `200` TWELFTH read `
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE HUSK GRAMMAR IS THE HUNT STRING - fourteen names in one batch, one template; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
 
 **MONITOR FORWARD (450th):** `20893` oracle + re-walk; the fourteen new names re-registration; dgxeonking door full-path body per-read (change = recapture); KEV `8987476c` 3rd; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-1-four-hundred-and-fiftieth-sweep"></a>December 1 (450th sweep): one new npm husk row lands, the shelf is quiet
+
+`~18:4x UTC Dec 1`. **OSV `+1 CONTIGUOUS` `MAL-2026-20893` = HIGH-WATER MOVES `20893` RESUME `20894`** (walk `20893` `200`; `20894`-`20900` `404` honest head; controls spot-check `20892` `200`).
+
+**HEADLINE 1, ONE NEW ROW, THE `0.0.0-stage`/`0.0.1-security` HUSK GRAMMAR:** `ts-hyper-utils` (`20893`, GHSA-hvmv-j3vm-793f, born `17:38:18Z`, modified `18:30:04Z`), npm `ghsa-malware`, CWE-506 `>= 0` critical. Packument: `latest 0.0.1-security`, rungs `0.0.0-stage`/`0.0.1-security` only, `created 2026-12-01T17:37:53Z`; `0.0.1-security` description `security holding package`, no `scripts`, no `dependencies`, tarball `200`. Fossil rungs `1.3.0`/`1.3.1`/`1.3.2` (`2026-04-27`) still print in `time[]` = seized-name fossil-clock shape.
+
+**HEADLINE 2, THE MUTABLE DOOR HOLDS ITS BODY:** `raw.githubusercontent.com/dgxeonking/strings/main/strings.json` still serves `200`/`38 B` = exactly `["120363409985606068@newsletter"]`. Body unchanged since first arrival.
+
+**HEADLINE 3, THE SHELF IS QUIET:** `20894`-`20900` all `404` honest head; KEV `2026.11.30`/`1,810` hash `8987476c` held (no new CVE since `2026-11-30`; CISA catalog access denied this read); feeds StepSecurity `000`, JFrog `000`, Snyk `200` (404 page), Socket `403`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE HUSK GRAMMAR IS THE HUNT STRING - one name, one template; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
+
+**MONITOR FORWARD (451st):** `20894` oracle + re-walk; `ts-hyper-utils` re-registration; dgxeonking door full-path body per-read (change = recapture); KEV `8987476c` 3rd; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
