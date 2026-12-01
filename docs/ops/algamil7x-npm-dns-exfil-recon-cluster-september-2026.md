@@ -7005,3 +7005,19 @@ HEADLINE 4, **FLEET.** singpass `claim-test.ngrok.app` sink `200` TWELFTH read `
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE HUSK GRAMMAR IS THE HUNT STRING - one name, one template; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
 
 **MONITOR FORWARD (451st):** `20894` oracle + re-walk; `ts-hyper-utils` re-registration; dgxeonking door full-path body per-read (change = recapture); KEV `8987476c` 3rd; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-1-four-hundred-and-fifty-first-sweep"></a>December 1 (451st sweep): five new rows land, two npm husks and three PyPI quarantines
+
+`~20:4x-22:2x UTC Dec 1`. **OSV `+5 CONTIGUOUS` `MAL-2026-20894`-`20898` = HIGH-WATER MOVES `20898` RESUME `20899`** (walk `20894`-`20898` `200` five-deep; `20899`-`20900` `404` honest head; controls spot-check `20893` `200`).
+
+**HEADLINE 1, TWO NEW NPM ROWS, BOTH THE `0.0.0-stage`/`0.0.1-security` HUSK GRAMMAR:** `ms-graph-client` (`20894`, GHSA-w7cx-hcjj-6wvv, born `19:24:19Z`, modified `20:30:07Z`) and `algochat-ai` (`20895`, GHSA-hg4x-758f-fg74, born `21:19:52Z`, modified `21:30:05Z`). Both npm `ghsa-malware`, CWE-506 `>= 0` critical. Packuments: `latest 0.0.1-security`, rungs `0.0.0-stage`/`0.0.1-security` only, tarballs `200` (`400 B`/`397 B`). `ms-graph-client` fossil rung `3.0.7` (`2026-05-12`) still prints in `time[]` = seized-name fossil-clock shape. `algochat-ai` fossil rung `1.0.0` (`2026-04-06`) = same shape.
+
+**HEADLINE 2, THREE NEW PYPI ROWS, ALL QUARANTINE-FIRST (packument `404`):** `frint` (`20896`, published `2026-11-25T04:15:00Z`, modified `22:15:04Z`), `skytext` (`20897`, same stamps), `slogsec` (`20898`, same stamps). All three: `pypi.org/pypi/<name>/json` `404`, `simple/` `404`, no `aliases`, no rungs named in the advisory. Quarantine-before-read is the default on this lane; re-registration of any rung = relaunch alarm.
+
+**HEADLINE 3, THE MUTABLE DOOR HOLDS ITS BODY:** `raw.githubusercontent.com/dgxeonking/strings/main/strings.json` still serves `200`/`38 B` = exactly `["120363409985606068@newsletter"]`. Body unchanged since first arrival.
+
+**HEADLINE 4, THE SHELF IS QUIET:** `20899`-`20900` all `404` honest head; KEV `2026.11.30`/`1,810` hash `8987476c` held (CISA catalog access denied this read); feeds StepSecurity `301`, JFrog `404`, Snyk `200` (404 page), Socket `403`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE HUSK GRAMMAR IS THE HUNT STRING - two names, one template; THE QUARANTINE IS THE DEFAULT - three PyPI rows, zero packuments; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
+
+**MONITOR FORWARD (452nd):** `20899` oracle + re-walk; `ms-graph-client`/`algochat-ai` re-registration; `frint`/`skytext`/`slogsec` re-registration (any rung = relaunch alarm); dgxeonking door full-path body per-read (change = recapture); KEV `8987476c` 4th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
