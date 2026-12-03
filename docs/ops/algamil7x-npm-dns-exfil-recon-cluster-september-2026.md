@@ -7140,3 +7140,19 @@ HEADLINE 4, **FLEET.** singpass `claim-test.ngrok.app` sink `200` TWELFTH read `
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE FAMILY IS THE HUNT STRING - 26 names, 4 families, one template; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
 
 **MONITOR FORWARD (460th):** `21039` oracle + re-walk; `@coinme-security/*` + `coinme-*` + `mycore-*` + `coincheck*` re-registration (any rung = relaunch alarm); `nakano-baileys`/`aetheria-baileys` re-registration; `ghraphy` quarantine re-check; dgxeonking door full-path body per-read; KEV `2026.11.30`/`1,810` 6th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-3-four-hundred-and-sixtieth-sweep"></a>December 3 (460th sweep): 2 new rows, one PyPI quarantine and one npm husk
+
+`~11:0x-11:3x UTC Dec 3`. **OSV `+2 CONTIGUOUS` `MAL-2026-21039`-`21040` = HIGH-WATER MOVES `21040` RESUME `21041`** (walk `21039`-`21040` `200` two-deep; `21041`-`21046` `404` honest head; controls spot-check `21038` `200`).
+
+**HEADLINE 1, TWO NEW ROWS, ONE PYPI QUARANTINE AND ONE NPM HUSK:**
+- **PyPI kam193 quarantine (`21039`):** `update-packages` (`21039`) - disguised as a math library, delivers code functionality for executing remote code, continuation of previously removed packages, campaign `2026-11-alogithms`, obfuscation + abuses-pth, IOC `github.com/wsc33332f/reply`, finder kam193, published `2026-12-03T10:15:02Z`, rung `1.0.1`. Packument `404` on the JSON API; `simple/` `200` quarantined with ZERO files (`pypi:project-status: quarantined`). Quarantine-before-read is the default on this lane; re-registration of any `update-packages` rung = relaunch alarm.
+- **npm husk (`21040`):** `@oneprolabs/hyperbdr-workflow` (`21040`) - GHSA-35rv-cxhm-rjcw, `>= 0` critical CWE-506, npm `ghsa-malware`, published `2026-12-03T11:06:09Z`, modified `2026-12-03T11:30:06Z`, advisory names rung `0.1.0`. Packument: created `2026-12-03T09:15:39Z`, `dist-tags.latest 0.0.0-stage`, roster `0.0.0-stage` only (`0.1.0` `time[]`-only, `2026-12-03T09:34:56Z`); `0.0.0-stage` installs `351 B` `983db768…` (`stub: true`, `Temporary package placeholder for staged publishing`, maintainer `wjw112524`); `0.1.0` direct-dial tarball `404` = the advisory names a corpse while the live rung rides outside the range (the corpse-naming shape re-specimen).
+
+**HEADLINE 2, THE MUTABLE DOOR HOLDS ITS BODY:** `raw.githubusercontent.com/dgxeonking/strings/main/strings.json` still serves `200`/`38 B` = exactly `["120363409985606068@newsletter"]`. Body unchanged since first arrival.
+
+**HEADLINE 3, THE SHELF IS QUIET:** `21041`-`21046` all `404` honest head; KEV `2026.11.30`/`1,810` (CISA catalog access denied this read - weather); feeds StepSecurity `000`, Snyk `200`, Socket `403`, Unit42 `301`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE QUARANTINE IS THE DEFAULT - one PyPI row, zero packuments; THE CORPSE-NAMING SHAPE IS THE HUNT STRING - one name, one template; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census.
+
+**MONITOR FORWARD (461st):** `21041` oracle + re-walk; `update-packages` quarantine re-check; `@oneprolabs/hyperbdr-workflow` re-registration (any rung = relaunch alarm); dgxeonking door full-path body per-read; KEV `2026.11.30`/`1,810` 7th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
