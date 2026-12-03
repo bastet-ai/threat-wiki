@@ -7077,3 +7077,17 @@ HEADLINE 4, **FLEET.** singpass `claim-test.ngrok.app` sink `200` TWELFTH read `
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE QUARANTINE IS THE DEFAULT - two PyPI rows, zero packuments; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
 
 **MONITOR FORWARD (456th):** `21002` oracle + re-walk; `calculates`/`pylithium` re-registration (any rung = relaunch alarm); dgxeonking door full-path body per-read; KEV `c376a07b` 2nd; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-3-four-hundred-and-fifty-sixth-sweep"></a>December 3 (456th sweep): one new npm row, corpse-naming shape again
+
+`~04:2x-04:4x UTC Dec 3`. **OSV `+1 CONTIGUOUS` `MAL-2026-21002` = HIGH-WATER MOVES `21002` RESUME `21003`** (walk `21002` `200` one-deep; `21003`-`21012` `404` honest head; controls spot-check `21001` `200`).
+
+**HEADLINE 1, ONE NEW ROW, THE CORPSE-NAMING SHAPE:** `@querying/sneaky-win32-x64` (`21002`, GHSA-rv7m-phxv-3xcr, `>= 0` critical CWE-506, npm `ghsa-malware`, published `2026-12-03T02:45:02Z`, modified `2026-12-03T03:30:04Z`, advisory names rung `0.5.15`). Packument: created `2026-11-24T07:12:37Z`, modified `2026-12-03T02:44:35Z`, `dist-tags.latest 0.5.20`, roster `0.0.0-stage`/`0.1.0`/`0.2.0`/`0.3.0`/`0.4.0`/`0.4.1`/`0.5.0`-`0.5.14`/`0.5.16`-`0.5.20` (`0.5.15` ABSENT from roster - the advisory names a corpse while the live rung rides outside the range, the corpse-naming shape re-specimen). `0.5.15` direct-dial tarball `404`; `0.5.20` installs `200`, description `Prebuilt native sneaky binary for win32/x64 (installed automatically via @querying/sneaky)`, no `scripts`, no `dependencies`. `time[]` prints `0.5.15` dated `2026-11-30T12:17:15Z` = the fossil wristband. Fossil rungs `0.5.15`/`0.5.16` (`2026-11-30`) + `0.5.20` (`2026-12-01T17:03:38Z`) = seized-name armory.
+
+**HEADLINE 2, THE MUTABLE DOOR HOLDS ITS BODY:** `raw.githubusercontent.com/dgxeonking/strings/main/strings.json` still serves `200`/`38 B` = exactly `["120363409985606068@newsletter"]`. Body unchanged since first arrival.
+
+**HEADLINE 3, THE SHELF IS QUIET:** `21003`-`21012` all `404` honest head; KEV `2026.11.30`/`1,810` (file re-read, dateReleased `2026-11-30T19:44:39Z`, no new CVE since `2026-11-30`); feeds StepSecurity `000`, Snyk `404`, Socket `403`, Unit42 `301`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE CORPSE-NAMING SHAPE IS THE HUNT STRING - one name, one template; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
+
+**MONITOR FORWARD (457th):** `21003` oracle + re-walk; `@querying/sneaky-win32-x64` re-registration (any rung = relaunch alarm); dgxeonking door full-path body per-read; KEV `2026.11.30`/`1,810` 3rd; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
