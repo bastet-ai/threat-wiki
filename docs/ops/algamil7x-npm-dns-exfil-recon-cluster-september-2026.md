@@ -7176,3 +7176,25 @@ All four: the `0.0.0-stage`/`0.0.1-security` husk grammar, born in a `~25 min` s
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE HUSK GRAMMAR IS THE HUNT STRING - four names, one template, one batch; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
 
 **MONITOR FORWARD (462nd):** `21045` oracle + re-walk; `@chatbridgeback/wa-core` + `stylesheet-sync-runtime` + `qadeerxtechxbaileys` re-registration (any rung = relaunch alarm); `@claude-ai/anima-flow` packument re-check; dgxeonking door full-path body per-read; KEV `2026.11.30`/`1,810` 8th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-3-four-hundred-and-sixty-second-sweep"></a>December 3 (462nd sweep): 6 new rows, two husks and four live-roster names
+
+`~18:0x UTC Dec 3`. **OSV `+6 CONTIGUOUS` `MAL-2026-21045`-`21050` = HIGH-WATER MOVES `21050` RESUME `21051`** (walk `21045`-`21050` `200` six-deep; `21051`-`21058` `404` honest head; controls spot-check `21044` `200`).
+
+**HEADLINE 1, SIX NEW ROWS, TWO HUSKS AND FOUR LIVE-ROSTER NAMES:**
+- **`agentbootup` (`21045`)** - GHSA-x2v9-fj3p-gq4q, npm `ghsa-malware`. Packument created `2025-12-24T19:22:55Z`, modified `2026-12-03T13:33:35Z`, `latest 0.8.43`, roster `0.1.0`-`0.9.0` (`0.9.0` `2026-12-03T12:04:00Z`), description `Seed Claude Code, OpenAI Codex, Gemini CLI, and Windsurf development assets`. `0.8.43` tarball `200`/`1,174,571 B`.
+- **`spectral-corsair-lib` (`21046`)** - GHSA-5jf7-p8wr-q7qg, npm `ghsa-malware`. Packument created `2026-12-03T14:16:10Z`, modified `14:19:20Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, description `security holding package`. `0.0.1-security` tarball `200`/`402 B`.
+- **`oddsockets-react-native` (`21047`)** - GHSA-vmpj-wmx4-8qr6, npm `ghsa-malware`. Packument created `2026-07-17T11:17:23Z`, modified `2026-12-03T15:18:51Z`, `latest 1.1.1`, roster `1.1.0`/`1.1.1`, description `Official React Native SDK for OddSockets real-time messaging platform`. `1.1.1` tarball `200`/`83,169 B`.
+- **`zwplayer-vue2x` (`21048`)** - GHSA-r6fg-rgrc-mg5f, npm `ghsa-malware`. Packument created `2024-05-31T05:51:05Z`, modified `2026-12-03T15:10:03Z`, `latest 1.1.11`, roster `1.0.1`-`1.1.11`, description `A fully functional and lightweight free open-source web player`. `1.1.11` tarball `200`/`1,476,844 B`.
+- **`selfsigned-generator` (`21049`)** - GHSA-m4w9-3wpx-3gf3, npm `ghsa-malware`. Packument created `2026-12-03T17:14:33Z`, modified `17:18:42Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, description `security holding package`. `0.0.1-security` tarball `200`/`401 B`.
+- **`shade-toggle` (`21050`)** - GHSA-399j-27x3-5m99, npm `ghsa-malware`. Packument created `2026-12-03T17:01:39Z`, modified `17:03:49Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, description `security holding package`. `0.0.1-security` tarball `200`/`398 B`.
+
+Three husks (`spectral-corsair-lib`, `selfsigned-generator`, `shade-toggle`) born in a `~3 min` spread `17:01`-`17:18Z`; three live-roster names (`agentbootup`, `oddsockets-react-native`, `zwplayer-vue2x`) with real rosters and large tarballs.
+
+**HEADLINE 2, THE MUTABLE DOOR HOLDS ITS BODY:** `raw.githubusercontent.com/dgxeonking/strings/main/strings.json` still serves `200`/`38 B` = exactly `["120363409985606068@newsletter"]`. Body unchanged since first arrival.
+
+**HEADLINE 3, THE SHELF IS QUIET:** `21051`-`21058` all `404` honest head; KEV `2026.12.03`/`1,811` (new CVE-2026-87887 added `2026-12-03`, Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk, incorrect authorization; CISA catalog now readable); feeds StepSecurity `000`, Snyk `200`, Socket `403`, Unit42 `301`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE HUSK GRAMMAR IS THE HUNT STRING - three husks, one template, one batch; THE LIVE-ROSTER NAMES ARE THE HUNT STRING - three names, real rosters, large tarballs; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census.
+
+**MONITOR FORWARD (463rd):** `21051` oracle + re-walk; `spectral-corsair-lib` + `selfsigned-generator` + `shade-toggle` re-registration (any rung = relaunch alarm); `agentbootup` + `oddsockets-react-native` + `zwplayer-vue2x` re-registration; dgxeonking door full-path body per-read; KEV `2026.12.03`/`1,811` 9th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.

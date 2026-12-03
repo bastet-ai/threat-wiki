@@ -239,6 +239,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [AI-assisted intrusion](#ai-assisted-intrusion) (1)
 - [AI-assisted malware](#ai-assisted-malware) (3)
 - [AI-assisted malware development](#ai-assisted-malware-development) (4)
+- [AI-assisted orchestration](#ai-assisted-orchestration) (1)
 - [AI-assisted phishing](#ai-assisted-phishing) (2)
 - [AI-assisted vulnerability discovery](#ai-assisted-vulnerability-discovery) (2)
 - [AI-augmented operations](#ai-augmented-operations) (5)
@@ -1670,7 +1671,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [cybercrime ecosystem](#cybercrime-ecosystem) (2)
 - [cyberespionage](#cyberespionage) (8)
 - [CyberScoop](#cyberscoop) (1)
-- [CyberStrikeAI](#cyberstrikeai) (1)
+- [CyberStrikeAI](#cyberstrikeai) (2)
 - [Cyclops Blink](#cyclops-blink) (1)
 - [Cyera](#cyera) (1)
 - [Cython](#cython) (1)
@@ -1770,6 +1771,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [deposit address replacement](#deposit-address-replacement) (1)
 - [depthfirst](#depthfirst) (1)
 - [deserialization](#deserialization) (17)
+- [DesktopOK](#desktopok) (1)
 - [destructive actions](#destructive-actions) (1)
 - [destructive malware](#destructive-malware) (3)
 - [destructive operations](#destructive-operations) (3)
@@ -1806,6 +1808,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [device lockout](#device-lockout) (1)
 - [device registration](#device-registration) (2)
 - [device-code phishing](#device-code-phishing) (7)
+- [DeviceSync](#devicesync) (1)
 - [DevOps](#devops) (2)
 - [DevOps targeting](#devops-targeting) (1)
 - [DevTools](#devtools) (1)
@@ -2919,6 +2922,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Island Security Research](#island-security-research) (2)
 - [ISO image](#iso-image) (2)
 - [isolated-vm](#isolated-vm) (1)
+- [ISP intrusion](#isp-intrusion) (1)
 - [Israel](#israel) (4)
 - [isTrustedApiRequest](#istrustedapirequest) (1)
 - [IT providers](#it-providers) (1)
@@ -3065,6 +3069,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Kimwolf](#kimwolf) (1)
 - [Kimwolf v7](#kimwolf-v7) (1)
 - [Kiro Powers](#kiro-powers) (1)
+- [KKKD](#kkkd) (1)
 - [KKPhim](#kkphim) (1)
 - [KLCERT-26-057](#klcert-26-057) (1)
 - [KLCERT-26-058](#klcert-26-058) (1)
@@ -3113,7 +3118,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Laravel deserialization](#laravel-deserialization) (1)
 - [LastPass](#lastpass) (1)
 - [LATAM](#latam) (3)
-- [lateral movement](#lateral-movement) (11)
+- [lateral movement](#lateral-movement) (12)
 - [lateral-movement](#lateral-movement) (1)
 - [Latin America](#latin-america) (5)
 - [Latin-America](#latin-america) (1)
@@ -3178,7 +3183,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [LIGHTPAINT](#lightpaint) (1)
 - [LinkedIn](#linkedin) (2)
 - [Linksys](#linksys) (1)
-- [Linux](#linux) (36)
+- [Linux](#linux) (37)
 - [Linux backdoor](#linux-backdoor) (1)
 - [Linux kernel](#linux-kernel) (9)
 - [Linux malware](#linux-malware) (3)
@@ -3345,7 +3350,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [malicious-package](#malicious-package) (36)
 - [malicious-packages-queue](#malicious-packages-queue) (1)
 - [malvertising](#malvertising) (11)
-- [malware](#malware) (69)
+- [malware](#malware) (70)
 - [malware analysis](#malware-analysis) (2)
 - [malware delivery](#malware-delivery) (7)
 - [malware framework](#malware-framework) (3)
@@ -3475,7 +3480,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Microsoft Identity Platform](#microsoft-identity-platform) (1)
 - [Microsoft Office SharePoint](#microsoft-office-sharepoint) (1)
 - [Microsoft Security Blog](#microsoft-security-blog) (1)
-- [Microsoft Security Research](#microsoft-security-research) (4)
+- [Microsoft Security Research](#microsoft-security-research) (6)
 - [Microsoft SQL Server](#microsoft-sql-server) (1)
 - [Microsoft Teams](#microsoft-teams) (6)
 - [Microsoft Teams masquerade](#microsoft-teams-masquerade) (1)
@@ -3654,6 +3659,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [nation-state](#nation-state) (2)
 - [national identity records](#national-identity-records) (1)
 - [native addon](#native-addon) (1)
+- [native backdoor](#native-backdoor) (1)
 - [native extension](#native-extension) (3)
 - [native-binary](#native-binary) (1)
 - [native-daemon](#native-daemon) (1)
@@ -3925,7 +3931,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [operational resilience](#operational-resilience) (1)
 - [operational security](#operational-security) (1)
 - [operational technology](#operational-technology) (2)
-- [operations](#operations) (363)
+- [operations](#operations) (365)
 - [operator lockout](#operator-lockout) (1)
 - [operator-continuity](#operator-continuity) (1)
 - [operator-linked shell](#operator-linked-shell) (2)
@@ -3933,7 +3939,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [OphimCMS](#ophimcms) (1)
 - [opportunistic exploitation](#opportunistic-exploitation) (1)
 - [opportunistic scanning](#opportunistic-scanning) (1)
-- [ops](#ops) (480)
+- [ops](#ops) (482)
 - [OPSEC](#opsec) (1)
 - [OPSEC failure](#opsec-failure) (1)
 - [Opsec failure](#opsec-failure) (1)
@@ -4143,6 +4149,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [PHP code execution](#php-code-execution) (1)
 - [PHP code injection](#php-code-injection) (1)
 - [PHP object injection](#php-object-injection) (3)
+- [PHP shells](#php-shells) (1)
 - [PHP upload](#php-upload) (1)
 - [PHP web shell](#php-web-shell) (2)
 - [PHP2Shell successor](#php2shell-successor) (1)
@@ -4386,11 +4393,13 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Python extension modules](#python-extension-modules) (1)
 - [Python implant](#python-implant) (1)
 - [Python malware](#python-malware) (2)
+- [Python RAT](#python-rat) (1)
 - [Python stealer](#python-stealer) (1)
 - [Python supply chain](#python-supply-chain) (1)
 - [python-snap7](#python-snap7) (1)
 - [pythonanywhere C2](#pythonanywhere-c2) (1)
 - [pythonw](#pythonw) (1)
+- [Q-Dir](#q-dir) (1)
 - [qdore.top](#qdoretop) (1)
 - [QEMU](#qemu) (1)
 - [Qianxin Threat Intelligence Center](#qianxin-threat-intelligence-center) (2)
@@ -4530,6 +4539,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [registry-controls](#registry-controls) (1)
 - [registry-differential](#registry-differential) (1)
 - [registry-platform](#registry-platform) (2)
+- [relay](#relay) (1)
 - [RelayShell](#relayshell) (1)
 - [release automation](#release-automation) (1)
 - [release tampering](#release-tampering) (1)
@@ -5064,6 +5074,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [software supply chain](#software-supply-chain) (2)
 - [software-deployment](#software-deployment) (1)
 - [software-supply-chain](#software-supply-chain) (1)
+- [SoftwareOK](#softwareok) (1)
 - [SOHO router](#soho-router) (1)
 - [SOHO routers](#soho-routers) (1)
 - [Solana](#solana) (3)
@@ -5253,7 +5264,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [super peer](#super-peer) (1)
 - [SUPERADMIN_SECRET](#superadmin_secret) (1)
 - [superuser escalation](#superuser-escalation) (1)
-- [supply chain](#supply-chain) (28)
+- [supply chain](#supply-chain) (29)
 - [supply chain attack](#supply-chain-attack) (19)
 - [supply chain compromise](#supply-chain-compromise) (1)
 - [supply-chain](#supply-chain) (168)
@@ -5777,6 +5788,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [VM escape](#vm-escape) (1)
 - [vm2](#vm2) (1)
 - [vManage](#vmanage) (1)
+- [VmBaseTool](#vmbasetool) (1)
 - [VMCI](#vmci) (1)
 - [vmdir](#vmdir) (1)
 - [VMSA-2026-0006](#vmsa-2026-0006) (1)
@@ -5922,7 +5934,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Windchill PDMLink](#windchill-pdmlink) (1)
 - [WinDirStat](#windirstat) (1)
 - [Windmill](#windmill) (1)
-- [Windows](#windows) (60)
+- [Windows](#windows) (61)
 - [windows](#windows) (2)
 - [Windows 11 25H2](#windows-11-25h2) (1)
 - [windows alpc](#windows-alpc) (1)
@@ -7113,6 +7125,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [SCMBANKER](../tools/scmbanker.md)
 - [TuxBot v3 Evolution IoT botnet framework](../ops/tuxbot-v3-evolution-iot-botnet.md)
 - [Ulej / Flowerbed](../tools/ulej-flowerbed.md)
+
+## AI-assisted orchestration
+- [Microsoft: CyberStrikeAI-linked Linux intrusion, AI-assisted orchestration](../ops/microsoft-cyberstrikeai-linux-intrusion-ai-assisted-orchestration-december-2026.md)
 
 ## AI-assisted phishing
 - [EvilTokens device-code PhaaS and the Microsoft DCU disruption (Sep 22, 2026)](../ops/eviltokens-device-code-phaas-storm-2992-dcu-disruption-september-2026.md)
@@ -12674,6 +12689,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [GemStuffer expands to 3,022 RubyGems packages](../ops/gemstuffer-rubygems-openai-agents-rubydoc-abuse-3022-packages-jfrog-september-2026.md)
 
 ## CyberStrikeAI
+- [Microsoft: CyberStrikeAI-linked Linux intrusion, AI-assisted orchestration](../ops/microsoft-cyberstrikeai-linux-intrusion-ai-assisted-orchestration-december-2026.md)
 - [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
 
 ## Cyclops Blink
@@ -13094,6 +13110,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Vertex AI staging-bucket squatting](../patterns/vertex-ai-staging-bucket-squatting.md)
 - [Zimbra SNMP command injection in CISA KEV; Microsoft patches Entra ID deserialization flaw](../ops/cisa-kev-microsoft-entra-zimbra-august-21-2026.md)
 
+## DesktopOK
+- [SoftwareOK Q-Dir / DesktopOK supply-chain compromise: Python RAT + native backdoor](../ops/softwareok-qdir-desktopok-supply-chain-python-rat-native-backdoor-microsoft-december-2026.md)
+
 ## destructive actions
 - [Internet-exposed unauthenticated MCP servers](../patterns/internet-exposed-unauthenticated-mcp-servers.md)
 
@@ -13276,6 +13295,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Forg365 Microsoft 365 PhaaS](../ops/forg365-microsoft-365-phaas.md)
 - [Kali365 device-code phishing expansion](../ops/kali365-device-code-phishing-expansion.md)
 - [Russian auth-focused espionage: Google OAuth and WhatsApp device-link hijacking](../ops/russian-oauth-whatsapp-device-link-account-hijacking-gtig.md)
+
+## DeviceSync
+- [SoftwareOK Q-Dir / DesktopOK supply-chain compromise: Python RAT + native backdoor](../ops/softwareok-qdir-desktopok-supply-chain-python-rat-native-backdoor-microsoft-december-2026.md)
 
 ## DevOps
 - [Gitea Docker CVE-2026-20896 probing](../ops/gitea-docker-cve-2026-20896-probing.md)
@@ -17476,6 +17498,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## isolated-vm
 - [isolated-vm ExternalCopy type-confusion sandbox escape (GHSA-864f-rcv7-6rh4)](../tools/isolated-vm-external-copy-type-confusion-sandbox-escape.md)
 
+## ISP intrusion
+- [Microsoft: CyberStrikeAI-linked Linux intrusion, AI-assisted orchestration](../ops/microsoft-cyberstrikeai-linux-intrusion-ai-assisted-orchestration-december-2026.md)
+
 ## Israel
 - [Cavern Manticore](../actors/cavern-manticore.md)
 - [Handala](../actors/handala.md)
@@ -18026,6 +18051,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## Kiro Powers
 - [Amazon Kiro "Power Leak": Kiro Powers prompt-injection data exfiltration](../patterns/amazon-kiro-powers-prompt-injection-data-exfiltration.md)
 
+## KKKD
+- [SoftwareOK Q-Dir / DesktopOK supply-chain compromise: Python RAT + native backdoor](../ops/softwareok-qdir-desktopok-supply-chain-python-rat-native-backdoor-microsoft-december-2026.md)
+
 ## KKPhim
 - [13 malicious Packagist themes deliver iOS spyware and crypto-wallet seed theft (Socket / FUNNULL)](../ops/packagist-themes-ios-spyware-crypto-wallet-seed-theft-socket-funnull.md)
 
@@ -18210,6 +18238,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Hugging Face autonomous-agent production intrusion](../ops/hugging-face-autonomous-agent-production-intrusion.md)
 - [Impersonating IT support](../ops/microsoft-teams-it-support-impersonation-msi-nodejs-implant-winrm-september-2026.md)
 - [LurkProxy](../tools/lurkproxy.md)
+- [Microsoft: CyberStrikeAI-linked Linux intrusion, AI-assisted orchestration](../ops/microsoft-cyberstrikeai-linux-intrusion-ai-assisted-orchestration-december-2026.md)
 - [Quest KACE SMA CVE-2025-32975 exploitation](../ops/quest-kace-sma-cve-2025-32975-exploitation.md)
 - [Spring Ring](../ops/spring-ring-teams-vishing-rmm-petitpotam-campaigns-unit42-august-2026.md)
 - [The Gentlemen ransomware](../tools/the-gentlemen-ransomware.md)
@@ -18460,6 +18489,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Linux Kernel CVE-2022-0492 cgroup release_agent exploitation](../ops/linux-kernel-cve-2022-0492-cgroup-release-agent-exploitation.md)
 - [Linux nftables CVE-2026-23111 public LPE exploits](../ops/linux-nftables-cve-2026-23111-public-lpe-exploits.md)
 - [Linux pedit COW CVE-2026-46331 local privilege escalation](../ops/linux-pedit-cow-cve-2026-46331-lpe.md)
+- [Microsoft: CyberStrikeAI-linked Linux intrusion, AI-assisted orchestration](../ops/microsoft-cyberstrikeai-linux-intrusion-ai-assisted-orchestration-december-2026.md)
 - [Mirage Kitten NodeRabbit / PollCat coding-challenge campaign](../ops/mirage-kitten-noderabbit-pollcat-coding-challenge-september-2026.md)
 - [MYRA RAT](../tools/myra-rat.md)
 - [NodeRabbit](../tools/noderabbit.md)
@@ -19207,6 +19237,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [SCMBANKER](../tools/scmbanker.md)
 - [Showboat](../tools/showboat.md)
 - [SilkLurk](../tools/silklurk.md)
+- [SoftwareOK Q-Dir / DesktopOK supply-chain compromise: Python RAT + native backdoor](../ops/softwareok-qdir-desktopok-supply-chain-python-rat-native-backdoor-microsoft-december-2026.md)
 - [Spark RAT](../tools/spark-rat-cambodia-ardrv-sys-byovd-multi-stage.md)
 - [SPECTRE (cross-platform C backdoor) and the Specter Linux rootkit](../tools/spectre-cross-platform-backdoor-specter-rootkit.md)
 - [SprySOCKS](../tools/sprysocks.md)
@@ -19767,6 +19798,8 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Impersonating IT support](../ops/microsoft-teams-it-support-impersonation-msi-nodejs-implant-winrm-september-2026.md)
 - [Microsoft](../ops/microsoft-ai-assisted-executive-impersonation-invoice-fraud-ach-campaign-september-2026.md)
 - [Microsoft](../ops/microsoft-passkey-social-engineering-identity-cloud-compromise-september-9-2026.md)
+- [Microsoft: CyberStrikeAI-linked Linux intrusion, AI-assisted orchestration](../ops/microsoft-cyberstrikeai-linux-intrusion-ai-assisted-orchestration-december-2026.md)
+- [SoftwareOK Q-Dir / DesktopOK supply-chain compromise: Python RAT + native backdoor](../ops/softwareok-qdir-desktopok-supply-chain-python-rat-native-backdoor-microsoft-december-2026.md)
 
 ## Microsoft SQL Server
 - [OceanLotus](../actors/oceanlotus.md)
@@ -20424,6 +20457,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## native addon
 - [MYRA RAT](../tools/myra-rat.md)
+
+## native backdoor
+- [SoftwareOK Q-Dir / DesktopOK supply-chain compromise: Python RAT + native backdoor](../ops/softwareok-qdir-desktopok-supply-chain-python-rat-native-backdoor-microsoft-december-2026.md)
 
 ## native extension
 - [ChocoPoC](../tools/chocopoc.md)
@@ -21709,6 +21745,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Microsoft Defender CVE-2026-50656 RoguePlanet / ShieldBreak patch bypass](../ops/microsoft-defender-cve-2026-50656-rogueplanet-shieldbreak.md)
 - [Microsoft SharePoint CVE-2026-45659 RCE exploitation](../ops/microsoft-sharepoint-cve-2026-45659-rce-exploitation.md)
 - [Microsoft: AI infrastructure gateways and control points as high-value intrusion targets](../ops/microsoft-ai-infrastructure-gateways-control-points-august-2026.md)
+- [Microsoft: CyberStrikeAI-linked Linux intrusion, AI-assisted orchestration](../ops/microsoft-cyberstrikeai-linux-intrusion-ai-assisted-orchestration-december-2026.md)
 - [Mini Shai-Hulud npm/PyPI worm campaign](../ops/mini-shai-hulud-npm-pypi-worm-campaign.md)
 - [miniOrange SAML 2.0 SSO plugin](../ops/miniorange-saml-unauthenticated-wordpress-admin-takeover.md)
 - [MiniPlasma Windows Cloud Filter LPE exploitation](../ops/miniplasma-windows-cloud-filter-lpe-exploitation.md)
@@ -21794,6 +21831,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [SimpleHelp CVE-2026-48558 authentication-bypass exploitation](../ops/simplehelp-cve-2026-48558-authentication-bypass-exploitation.md)
 - [SiYuan kernel publish-mode security batch](../ops/siyuan-kernel-publish-mode-unauthenticated-sql-execution-batch-september-3-2026.md)
 - [SleeperGem RubyGems maintainer-account compromise](../ops/sleepergem-rubygems-maintainer-account-compromise.md)
+- [SoftwareOK Q-Dir / DesktopOK supply-chain compromise: Python RAT + native backdoor](../ops/softwareok-qdir-desktopok-supply-chain-python-rat-native-backdoor-microsoft-december-2026.md)
 - [SolarWinds Serv-U CVE-2026-28318 exploitation](../ops/solarwinds-serv-u-cve-2026-28318-exploitation.md)
 - [SourTrade browser-assembled malware malvertising](../ops/sourtrade-browser-assembled-malware-malvertising.md)
 - [SPEAKINGSTONE and DARKLANTERN](../ops/speakingstone-darklantern-zbt-router-implants.md)
@@ -22149,6 +22187,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Microsoft Q2 2026 email and Teams phishing landscape](../ops/microsoft-q2-2026-email-teams-phishing-landscape.md)
 - [Microsoft SharePoint CVE-2026-45659 RCE exploitation](../ops/microsoft-sharepoint-cve-2026-45659-rce-exploitation.md)
 - [Microsoft: AI infrastructure gateways and control points as high-value intrusion targets](../ops/microsoft-ai-infrastructure-gateways-control-points-august-2026.md)
+- [Microsoft: CyberStrikeAI-linked Linux intrusion, AI-assisted orchestration](../ops/microsoft-cyberstrikeai-linux-intrusion-ai-assisted-orchestration-december-2026.md)
 - [Mini Shai-Hulud npm/PyPI worm campaign](../ops/mini-shai-hulud-npm-pypi-worm-campaign.md)
 - [miniOrange SAML 2.0 SSO plugin](../ops/miniorange-saml-unauthenticated-wordpress-admin-takeover.md)
 - [MiniPlasma Windows Cloud Filter LPE exploitation](../ops/miniplasma-windows-cloud-filter-lpe-exploitation.md)
@@ -22262,6 +22301,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [SimpleHelp CVE-2026-48558 authentication-bypass exploitation](../ops/simplehelp-cve-2026-48558-authentication-bypass-exploitation.md)
 - [SiYuan kernel publish-mode security batch](../ops/siyuan-kernel-publish-mode-unauthenticated-sql-execution-batch-september-3-2026.md)
 - [SleeperGem RubyGems maintainer-account compromise](../ops/sleepergem-rubygems-maintainer-account-compromise.md)
+- [SoftwareOK Q-Dir / DesktopOK supply-chain compromise: Python RAT + native backdoor](../ops/softwareok-qdir-desktopok-supply-chain-python-rat-native-backdoor-microsoft-december-2026.md)
 - [Solana FakeFix npm / PyPI developer stealer](../ops/solana-fakefix-npm-pypi-developer-stealer.md)
 - [SolarWinds Serv-U CVE-2026-28318 exploitation](../ops/solarwinds-serv-u-cve-2026-28318-exploitation.md)
 - [SourTrade browser-assembled malware malvertising](../ops/sourtrade-browser-assembled-malware-malvertising.md)
@@ -23263,6 +23303,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Pimcore Studio](../ops/pimcore-studio-dataobject-rce-php-object-injection-cve-2026-55634-batch-august-28-2026.md)
 - [WordPress batch](../ops/wordpress-wpmu-dev-avada-translatepress-pods-givewp-critical-batch-august-29-2026.md)
 
+## PHP shells
+- [Microsoft: CyberStrikeAI-linked Linux intrusion, AI-assisted orchestration](../ops/microsoft-cyberstrikeai-linux-intrusion-ai-assisted-orchestration-december-2026.md)
+
 ## PHP upload
 - [Joomla JCE CVE-2026-48907 exploitation](../ops/joomla-jce-cve-2026-48907-exploitation.md)
 
@@ -24218,6 +24261,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Armored Likho BusySnake campaign](../ops/armored-likho-busysnake-campaign.md)
 - [BusySnake Stealer](../tools/busysnake-stealer.md)
 
+## Python RAT
+- [SoftwareOK Q-Dir / DesktopOK supply-chain compromise: Python RAT + native backdoor](../ops/softwareok-qdir-desktopok-supply-chain-python-rat-native-backdoor-microsoft-december-2026.md)
+
 ## Python stealer
 - [Thailand healthcare RAR / Python stealer campaign](../ops/thailand-healthcare-rar-python-stealer.md)
 
@@ -24232,6 +24278,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## pythonw
 - [TerminalFix](../ops/terminalfix-clickfix-reverse-tunnel-multistage-microsoft-august-2026.md)
+
+## Q-Dir
+- [SoftwareOK Q-Dir / DesktopOK supply-chain compromise: Python RAT + native backdoor](../ops/softwareok-qdir-desktopok-supply-chain-python-rat-native-backdoor-microsoft-december-2026.md)
 
 ## qdore.top
 - [`app-use` (npm): a republished macOS CLI whose Linux stub exfiltrates to qdore.top:8484](../tools/app-use-npm-republished-macos-cli-linux-stub-exfil-qdore-top-8484-november-2026.md)
@@ -24787,6 +24836,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## registry-platform
 - [Hex.pm registry RCE: struct deserialization chains to OS commands on six servers](../ops/hexpm-registry-rce-cve-2026-129514-struct-deserialization-six-servers-november-2026.md)
 - [RubyGems API key CDN cache leak and .yardopts RubyDoc worker execution](../ops/rubygems-api-key-cdn-cache-leak-yardopts-rubydoc-worker-execution-rubyhack.md)
+
+## relay
+- [Microsoft: CyberStrikeAI-linked Linux intrusion, AI-assisted orchestration](../ops/microsoft-cyberstrikeai-linux-intrusion-ai-assisted-orchestration-december-2026.md)
 
 ## RelayShell
 - [Shattering the Dream: Lazarus "Operation Dream Job" job-offer zero-day campaign](../ops/lazarus-operation-dream-job-shattering-the-dream.md)
@@ -26827,6 +26879,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## software-supply-chain
 - [MovieReaper](../tools/moviereaper-torrent-framework-solana-c2-kaspersky-september-2026.md)
 
+## SoftwareOK
+- [SoftwareOK Q-Dir / DesktopOK supply-chain compromise: Python RAT + native backdoor](../ops/softwareok-qdir-desktopok-supply-chain-python-rat-native-backdoor-microsoft-december-2026.md)
+
 ## SOHO router
 - [Tenda firmware CVE-2026-11405 hidden authentication backdoor](../ops/tenda-firmware-cve-2026-11405-hidden-authentication-backdoor.md)
 
@@ -27538,6 +27593,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [RedC2 4.0 (RedShell Linux beacon) and the trojanized-npm delivery wave](../tools/redc2.md)
 - [Rust supply-chain attack: arrayref 0.3.10 and the proc-macro1 typosquat](../ops/arrayref-proc-macro1-rust-crate-supply-chain-attack.md)
 - [SlugFest](../patterns/slugfest-npm-trusted-publishing-github-slug-reclaim-bloom-october-2026.md)
+- [SoftwareOK Q-Dir / DesktopOK supply-chain compromise: Python RAT + native backdoor](../ops/softwareok-qdir-desktopok-supply-chain-python-rat-native-backdoor-microsoft-december-2026.md)
 - [Solana FakeFix npm / PyPI developer stealer](../ops/solana-fakefix-npm-pypi-developer-stealer.md)
 - [State divergence enables unauthorized access: Provenance marker module anyone-can-pass check](../patterns/provenance-marker-state-divergence-access-control.md)
 - [Stealing reasoning traces from proprietary LLM APIs: cross-session encrypted-reasoning replay](../patterns/llm-encrypted-reasoning-trace-replay-arxiv-2608-09867.md)
@@ -29799,6 +29855,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## vManage
 - [Cisco Catalyst SD-WAN Manager CVE-2026-20245 / CVE-2026-20262 exploitation](../ops/cisco-catalyst-sd-wan-manager-cve-2026-20245-exploitation.md)
 
+## VmBaseTool
+- [SoftwareOK Q-Dir / DesktopOK supply-chain compromise: Python RAT + native backdoor](../ops/softwareok-qdir-desktopok-supply-chain-python-rat-native-backdoor-microsoft-december-2026.md)
+
 ## VMCI
 - [SLEEPWALKER: passive raw-packet backdoor with its own bytecode command language](../tools/sleepwalker-passive-backdoor-magic-packet-bytecode.md)
 
@@ -30459,6 +30518,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [QuimaRAT](../tools/quimarat.md)
 - [ScarCruft Yanbian game-platform supply-chain attack](../ops/scarcruft-yanbian-game-platform-supply-chain.md)
 - [SilkLurk](../tools/silklurk.md)
+- [SoftwareOK Q-Dir / DesktopOK supply-chain compromise: Python RAT + native backdoor](../ops/softwareok-qdir-desktopok-supply-chain-python-rat-native-backdoor-microsoft-december-2026.md)
 - [Starland RAT](../tools/starland-rat.md)
 - [StrikeShark SharkLoader / Cobalt Strike campaign](../ops/strikeshark-sharkloader-cobalt-strike.md)
 - [StubMaker: 16 typosquatted RubyGems packages deliver Windows stealer](../ops/stubmaker-rubygems-typosquat-windows-stealer.md)

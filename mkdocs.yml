@@ -228,6 +228,8 @@ nav:
       - 'AccuraSoftHire: the fake recruiter serving malware from its own careers site': ops/accurasofthire-fake-recruitment-careers-site-camera-driver-npm-loader-fleet-jfrog-november-2026.md
       - 'CL-STA-1238: autonomous AI intrusion campaign on the Cairn framework': ops/cl-sta-1238-cairn-autonomous-ai-intrusion-campaign-unit42-november-2026.md
       - 'Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked consoles': ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md
+      - 'Microsoft: CyberStrikeAI-linked Linux ISP intrusion, AI-assisted orchestration (Dec 1)': ops/microsoft-cyberstrikeai-linux-intrusion-ai-assisted-orchestration-december-2026.md
+      - 'SoftwareOK Q-Dir / DesktopOK supply-chain compromise: Python RAT + native backdoor (Dec 2)': ops/softwareok-qdir-desktopok-supply-chain-python-rat-native-backdoor-microsoft-december-2026.md
       - 'JFrog: the ARTEX agent that built Hugging Face malware and looted itself': ops/jfrog-artex-hugging-face-malware-model-campaign-self-looting-agent-november-2026.md
       - 'React Server Components Flight RCE: CVE-2026-126187 patched before the advisory': ops/react-server-components-flight-rce-cve-2026-126187-typed-array-deserialization-november-2026.md
       - 'Post-training supply chain backdoors in coding agents (Microsoft, Nov 2026)': ops/post-training-supply-chain-backdoors-coding-agents-microsoft-november-2026.md
