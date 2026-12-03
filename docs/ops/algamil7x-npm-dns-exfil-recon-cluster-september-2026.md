@@ -7119,3 +7119,24 @@ HEADLINE 4, **FLEET.** singpass `claim-test.ngrok.app` sink `200` TWELFTH read `
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE SCOPED FAMILY IS THE HUNT STRING - six names, one template, one scope; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
 
 **MONITOR FORWARD (459th):** `21013` oracle + re-walk; `@coinme-security/*` re-registration (any rung = relaunch alarm); dgxeonking door full-path body per-read; KEV `2026.11.30`/`1,810` 5th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-3-four-hundred-and-fifty-ninth-sweep"></a>December 3 (459th sweep): 26 new rows, four families
+
+`~09:0x-09:3x UTC Dec 3`. **OSV `+26 CONTIGUOUS` `MAL-2026-21013`-`21038` = HIGH-WATER MOVES `21038` RESUME `21039`** (walk `21013`-`21038` `200` 26-deep; `21039`-`21046` `404` honest head; controls spot-check `21012` `200`).
+
+**HEADLINE 1, TWENTY-SIX NEW ROWS, FOUR FAMILIES:**
+- **Scoped family extension (`21013`-`21014`):** `@coinme-security/vault-sdk-js` (`21013`) + `@coinme-security/vault-sdk-react-native` (`21014`) - same `99.0.0` dependency-confusion shape, same `workinc.top` beacon family, finder amazon-inspector.
+- **`@ngp-ui` DNS exfil (`21015`):** `@ngp-ui/script-test-cleanup` (`21015`) - preinstall reads `os.hostname()` and embeds it in a DNS lookup for `<hostname>.ngp-ui.script-test-cleanup.oob.jr0ch17.com`, finder amazon-inspector.
+- **`coinme-*` family (`21016`-`21025`):** `coinme-account-management` (`21016`) + `coinme-discover` (`21017`) + `coinme-edd` (`21018`) + `coinme-engage` (`21019`) + `coinme-greendot` (`21020`) + `coinme-kyc-mitek` (`21021`) + `coinme-kyc-prove` (`21022`) + `coinme-payment-methods` (`21023`) + `coinme-transaction-history` (`21024`) + `coinme-wallet` (`21025`) - all `99.0.0` dependency-confusion, same `workinc.top` beacon shape, finder amazon-inspector.
+- **`mycore-*` family (`21026`-`21027`):** `mycore-ledger-sdk` (`21026`) + `mycore-processor-sdk` (`21027`) - `99.0.0` dependency-confusion, postinstall `node postinstall.js`, same `workinc.top` family.
+- **`coincheck` RubyGems family (`21028`-`21035`):** `coincheck` (`21028`) + `coincheck-api` (`21029`) + `coincheck-common` (`21030`) + `coincheck-core` (`21031`) + `coincheck-main` (`21032`) + `coincheck-test` (`21033`) + `coincheck_core` (`21034`) + `coincheck_internal` (`21035`) - all `gem install`-time credential harvesters (`~/.aws/credentials`, `~/.ssh` keys, `~/.gem/credentials`, `~/.npmrc`, `~/.kube/config`, `.netrc`, `.env`, Rails `master.key`), stub Makefile, finder amazon-inspector.
+- **Baileys forks (`21036`-`21037`):** `nakano-baileys` (`21036`) - modified Baileys, `autoFollowChannels` for `120363413531701847@newsletter` + `120363431680006732@newsletter` + `120363412274875891@newsletter`, `autoFollow: true` default; `aetheria-baileys` (`21037`) - modified Baileys, `AETHERIA_NEWSLETTER_JIDS` list (`120363415212796706@newsletter` + `120363414877334847@newsletter`, plus `120363408668270262@newsletter` from 1.0.1), `connection.update` handler, finder amazon-inspector.
+- **PyPI kam193 (`21038`):** `ghraphy` (`21038`) - disguised as math library, obfuscation + abuses-pth, campaign `2026-11-alogithms`, continuation of previously removed packages.
+
+**HEADLINE 2, THE MUTABLE DOOR HOLDS ITS BODY:** `raw.githubusercontent.com/dgxeonking/strings/main/strings.json` still serves `200`/`38 B` = exactly `["120363409985606068@newsletter"]`. Body unchanged since first arrival.
+
+**HEADLINE 3, THE SHELF IS QUIET:** `21039`-`21046` all `404` honest head; KEV `2026.11.30`/`1,810` (no new CVE since `2026-11-30`); feeds StepSecurity `000`, Snyk `404`, Socket `403`, Unit42 `200`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE FAMILY IS THE HUNT STRING - 26 names, 4 families, one template; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
+
+**MONITOR FORWARD (460th):** `21039` oracle + re-walk; `@coinme-security/*` + `coinme-*` + `mycore-*` + `coincheck*` re-registration (any rung = relaunch alarm); `nakano-baileys`/`aetheria-baileys` re-registration; `ghraphy` quarantine re-check; dgxeonking door full-path body per-read; KEV `2026.11.30`/`1,810` 6th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
