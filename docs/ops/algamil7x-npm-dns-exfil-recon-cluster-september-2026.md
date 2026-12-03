@@ -7198,3 +7198,44 @@ Three husks (`spectral-corsair-lib`, `selfsigned-generator`, `shade-toggle`) bor
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE HUSK GRAMMAR IS THE HUNT STRING - three husks, one template, one batch; THE LIVE-ROSTER NAMES ARE THE HUNT STRING - three names, real rosters, large tarballs; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census.
 
 **MONITOR FORWARD (463rd):** `21051` oracle + re-walk; `spectral-corsair-lib` + `selfsigned-generator` + `shade-toggle` re-registration (any rung = relaunch alarm); `agentbootup` + `oddsockets-react-native` + `zwplayer-vue2x` re-registration; dgxeonking door full-path body per-read; KEV `2026.12.03`/`1,811` 9th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-3-four-hundred-and-sixty-third-sweep"></a>December 3 (463rd sweep): 25 new rows, one PyPI quarantine and 24 npm husks
+
+`~19:0x UTC Dec 3`. **OSV `+25 CONTIGUOUS` `MAL-2026-21051`-`21075` = HIGH-WATER MOVES `21075` RESUME `21076`** (walk `21051`-`21075` `200` 25-deep; `21076`-`21082` `404` honest head; controls spot-check `21050` `200`).
+
+**HEADLINE 1, TWENTY-FIVE NEW ROWS, ONE PYPI QUARANTINE AND TWENTY-FOUR NPM HUSKS:**
+- **`modern-csv` (`21051`)** - kam193 `2026-12-pylithium`-style campaign, `>= 0` critical. Packument `404` on the JSON API, `simple/` `200` quarantined zero-links. Quarantine-before-read is the default on this lane; re-registration = relaunch alarm.
+- **`@aaasd/pocpoc` (`21052`)** - GHSA-8xjw-9fpp-rvjh, npm `ghsa-malware`. Packument created `2026-12-03T18:13:01Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`407 B`.
+- **`@aalgolia/client-analytics` (`21053`)** - GHSA-w562-h7r4-623g, npm `ghsa-malware`. Packument created `2026-12-03T18:13:25Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`415 B`.
+- **`@goriv/bedrock` (`21054`)** - GHSA-wqx9-74pg-cmvh, npm `ghsa-malware`. Packument created `2026-12-03T18:15:41Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`407 B`.
+- **`@goriv/dt-lib-lumberjack` (`21055`)** - GHSA-gjp4-2hj6-j5gx, npm `ghsa-malware`. Packument created `2026-12-03T18:15:48Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`416 B`.
+- **`@goriv/eux` (`21056`)** - GHSA-54p3-wmgf-5v8r, npm `ghsa-malware`. Packument created `2026-12-03T18:15:56Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`405 B`.
+- **`@haseefai/blip-linux-arm64` (`21057`)** - GHSA-vrjc-7g64-75hv, npm `ghsa-malware`. Packument created `2026-12-03T15:36:52Z`, `latest 0.0.0-stage`, roster `0.0.0-stage` only, tarball `200`/`374 B`.
+- **`@haseefai/blip-linux-x64` (`21058`)** - GHSA-j83p-q4fg-fqr2, npm `ghsa-malware`. Packument created `2026-12-03T15:37:02Z`, `latest 0.0.0-stage`, roster `0.0.0-stage` only, tarball `200`/`374 B`.
+- **`@mickpahpah/availability-test-bbp-99999` (`21059`)** - GHSA-3xjp-x934-xqq7, npm `ghsa-malware`. Packument created `2026-12-03T18:15:27Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`426 B`.
+- **`@nonreactive./nexport` (`21060`)** - GHSA-j5m4-x8wx-gwh4, npm `ghsa-malware`. Packument created `2026-12-03T18:06:28Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`413 B`.
+- **`@rivianlabs/dt-rivian-com` (`21061`)** - GHSA-p9jp-prg4-4842, npm `ghsa-malware`. Packument created `2026-12-03T18:16:32Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`415 B`.
+- **`@rivianlabs/test-poc-bbp` (`21062`)** - GHSA-j8gf-7ff4-m748, npm `ghsa-malware`. Packument created `2026-12-03T18:16:47Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`416 B`.
+- **`@zvuk-web/audio-core` (`21063`)** - GHSA-xxv7-vh5g-gx7f, npm `ghsa-malware`. Packument created `2026-12-03T18:17:48Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`413 B`.
+- **`classnames-25` (`21064`)** - GHSA-86g7-wm77-mf37, npm `ghsa-malware`. Packument created `2026-12-03T17:48:13Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`397 B`.
+- **`env-expand-radix` (`21065`)** - GHSA-9xxj-3v72-p9gf, npm `ghsa-malware`. Packument created `2026-12-03T17:48:18Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`400 B`.
+- **`health-payload-16` (`21066`)** - GHSA-v8pq-frr7-fqv9, npm `ghsa-malware`. Packument created `2026-12-03T17:48:23Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`401 B`.
+- **`http-errors-cli` (`21067`)** - GHSA-h3pr-w965-7mgw, npm `ghsa-malware`. Packument created `2026-12-03T17:48:28Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`407 B`.
+- **`iso-datetime-31` (`21068`)** - GHSA-32mq-x2mc-922q, npm `ghsa-malware`. Packument created `2026-12-03T17:48:33Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`399 B`.
+- **`muse-rce-pkg-jytest` (`21069`)** - GHSA-28vm-rqh3-4xv6, npm `ghsa-malware`. Packument created `2026-12-03T17:59:49Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`410 B`.
+- **`pino-pretty-logger` (`21070`)** - GHSA-52f8-27mp-43vf, npm `ghsa-malware`. Packument created `2026-12-03T17:32:17Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`405 B`.
+- **`prettier-resolver` (`21071`)** - GHSA-v775-w3cx-mv3f, npm `ghsa-malware`. Packument created `2026-12-03T17:48:37Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`404 B`.
+- **`safe-json-72` (`21072`)** - GHSA-gcfj-2fgm-3jrq, npm `ghsa-malware`. Packument created `2026-12-03T17:48:41Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`398 B`.
+- **`umi-preset-rce-jytest` (`21073`)** - GHSA-6hr8-7mcg-fqxx, npm `ghsa-malware`. Packument created `2026-12-03T17:59:53Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`412 B`.
+- **`web-http-errors` (`21074`)** - GHSA-9r83-xxvh-9j8q, npm `ghsa-malware`. Packument created `2026-12-03T17:48:46Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`401 B`.
+- **`encodec` (`21075`)** - GHSA-3gwr-hhqv-9m85, npm `ghsa-malware`. Packument created `2026-12-03T18:32:57Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`408 B`.
+
+All husks: `0.0.0-stage`/`0.0.1-security` roster, `latest 0.0.1-security`, `security holding package` stub, tarballs `374`-`426 B`, born in a `~1 h` spread `17:32`-`18:33Z`. `@haseefai/blip-linux-arm64` + `@haseefai/blip-linux-x64` are the only `0.0.0-stage`-only husks (no `0.0.1-security` rung). `@goriv/*` trio (`21054`/`21055`/`21056`) is one operator batch born `18:15:41Z`-`18:15:56Z` (`15 s` spread); `@rivianlabs/*` duo (`21061`/`21062`) is one operator batch born `18:16:32Z`-`18:16:47Z` (`15 s` spread); the `17:48`-`17:48:46Z` cluster (`21064`-`21068`, `21071`, `21072`, `21074`) is one operator batch born `17:48:13Z`-`17:48:46Z` (`33 s` spread).
+
+**HEADLINE 2, THE MUTABLE DOOR HOLDS ITS BODY:** `raw.githubusercontent.com/dgxeonking/strings/main/strings.json` still serves `200`/`38 B` = exactly `["120363409985606068@newsletter"]`. Body unchanged since first arrival.
+
+**HEADLINE 3, THE SHELF IS QUIET:** `21076`-`21082` all `404` honest head; KEV `2026.12.03`/`1,811` (no new CVE since `2026-12-03`; CVE-2026-87887 remains the only new entry); feeds StepSecurity `000`, Snyk `404`, Socket `000`, Unit42 `200`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE HUSK GRAMMAR IS THE HUNT STRING - 24 husks, one template, one batch; THE PYPI QUARANTINE IS THE DEFAULT - one row, zero packuments; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census.
+
+**MONITOR FORWARD (464th):** `21076` oracle + re-walk; `modern-csv` re-registration (any rung = relaunch alarm); `@aaasd/pocpoc` + `@aalgolia/client-analytics` + `@goriv/*` + `@haseefai/blip-linux-*` + `@mickpahpah/availability-test-bbp-99999` + `@nonreactive./nexport` + `@rivianlabs/*` + `@zvuk-web/audio-core` + `classnames-25` + `env-expand-radix` + `health-payload-16` + `http-errors-cli` + `iso-datetime-31` + `muse-rce-pkg-jytest` + `pino-pretty-logger` + `prettier-resolver` + `safe-json-72` + `umi-preset-rce-jytest` + `web-http-errors` + `encodec` re-registration (any rung = relaunch alarm); dgxeonking door full-path body per-read; KEV `2026.12.03`/`1,811` 10th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
