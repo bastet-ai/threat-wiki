@@ -7156,3 +7156,23 @@ HEADLINE 4, **FLEET.** singpass `claim-test.ngrok.app` sink `200` TWELFTH read `
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE QUARANTINE IS THE DEFAULT - one PyPI row, zero packuments; THE CORPSE-NAMING SHAPE IS THE HUNT STRING - one name, one template; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census.
 
 **MONITOR FORWARD (461st):** `21041` oracle + re-walk; `update-packages` quarantine re-check; `@oneprolabs/hyperbdr-workflow` re-registration (any rung = relaunch alarm); dgxeonking door full-path body per-read; KEV `2026.11.30`/`1,810` 7th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-3-four-hundred-and-sixty-first-sweep"></a>December 3 (461st sweep): 4 new rows, three npm husks and one corpse
+
+`~12:4x-12:5x UTC Dec 3`. **OSV `+4 CONTIGUOUS` `MAL-2026-21041`-`21044` = HIGH-WATER MOVES `21044` RESUME `21045`** (walk `21041`-`21044` `200` four-deep; `21045`-`21048` `404` honest head; controls spot-check `21040` `200`).
+
+**HEADLINE 1, FOUR NEW ROWS, THREE NPM HUSKS AND ONE CORPSE:**
+- **`@chatbridgeback/wa-core` (`21041`)** - GHSA-jpwh-jv8q-p967, `>= 0` critical CWE-506, npm `ghsa-malware`. Packument created `2026-12-03T12:09:13Z`, modified `12:10:31Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, description `security holding package`. `0.0.1-security` tarball `200`/`414 B` (`package.json` + `README.md` only).
+- **`@claude-ai/anima-flow` (`21042`)** - GHSA-7qgh-h48j-cgww, `>= 0` critical CWE-506, npm `ghsa-malware`. Packument `404` on the JSON API (quarantine/corpse shape).
+- **`stylesheet-sync-runtime` (`21043`)** - GHSA-35ch-gvq7-p4h2, `>= 0` critical CWE-506, npm `ghsa-malware`. Packument created `2026-12-03T12:23:28Z`, modified `12:24:45Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, description `security holding package`. `0.0.1-security` tarball `200`/`403 B` (`package.json` + `README.md` only).
+- **`qadeerxtechxbaileys` (`21044`)** - GHSA-r2j9-vr45-qcx8, `>= 0` critical CWE-506, npm `ghsa-malware`. Packument created `2026-12-03T12:34:08Z`, modified `12:35:50Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, description `security holding package`. `0.0.1-security` tarball `200`/`404 B` (`package.json` + `README.md` only).
+
+All four: the `0.0.0-stage`/`0.0.1-security` husk grammar, born in a `~25 min` spread `12:09`-`12:34Z`, one operator batch.
+
+**HEADLINE 2, THE MUTABLE DOOR HOLDS ITS BODY:** `raw.githubusercontent.com/dgxeonking/strings/main/strings.json` still serves `200`/`38 B` = exactly `["120363409985606068@newsletter"]`. Body unchanged since first arrival.
+
+**HEADLINE 3, THE SHELF IS QUIET:** `21045`-`21048` all `404` honest head; KEV `2026.11.30`/`1,810` (CISA catalog access denied this read - weather); feeds StepSecurity `000`, Snyk `200`, Socket `403`, Unit42 `301`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE HUSK GRAMMAR IS THE HUNT STRING - four names, one template, one batch; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
+
+**MONITOR FORWARD (462nd):** `21045` oracle + re-walk; `@chatbridgeback/wa-core` + `stylesheet-sync-runtime` + `qadeerxtechxbaileys` re-registration (any rung = relaunch alarm); `@claude-ai/anima-flow` packument re-check; dgxeonking door full-path body per-read; KEV `2026.11.30`/`1,810` 8th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
