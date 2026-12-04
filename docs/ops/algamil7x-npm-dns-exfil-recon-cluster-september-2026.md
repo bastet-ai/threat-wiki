@@ -7394,3 +7394,22 @@ The six `dowload_ebok_*` rows are one operator batch born `11:25:58Z`-`11:26:22Z
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE RUBYGEMS BEACON IS THE HUNT STRING - three gems, one extconf.rb grammar, one S3 bucket; THE HUSK GRAMMAR IS THE HUNT STRING - six npm husks, one template, one batch; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census.
 
 **MONITOR FORWARD (470th):** `21141` oracle + re-walk; `enkash-pg` + `uznex` + `uznex-api-doc` re-registration (any rung = relaunch alarm); `dowload_ebok_*` six-name batch re-registration; dgxeonking door full-path body per-read; KEV `2026.12.03`/`1,811` 14th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-4-four-hundred-and-seventy-sweep"></a>December 4 (470th sweep): three new rows, one more dowload_ebok batch
+
+`~12:4x UTC Dec 4`. **OSV `+3 CONTIGUOUS` `MAL-2026-21141`-`21143` = HIGH-WATER MOVES `21143` RESUME `21144`** (walk `21141`-`21143` `200` three-deep; `21144`-`21150` `404` honest head; controls spot-check `21140` `200`).
+
+**HEADLINE 1, THREE NEW ROWS, ALL `dowload_ebok_*` HUSKS:**
+- **`dowload_ebok_one_piece_edition_originale_tome_46_by_eiichiro_oda_nm7bl` (`21141`)** - npm, advisory `MAL-2026-21141`, GHSA-qh97-q82f-2phv, `>= 0` critical, published `2026-12-04T11:27:21Z`, modified `12:30:18Z`. `0.0.0-stage`/`0.0.1-security` roster, `latest 0.0.1-security`, created `11:26:26Z`, fossil rung `5.0.1` (`2023-04-02`).
+- **`dowload_ebok_quien_domina_el_mundo_by_noam_chomsky_vbwee` (`21142`)** - npm, advisory `MAL-2026-21142`, GHSA-gqqf-pf64-vhwx, `>= 0` critical, published `11:27:21Z`, modified `12:30:18Z`. `0.0.0-stage`/`0.0.1-security` roster, `latest 0.0.1-security`, created `11:26:31Z`, fossil rung `5.0.0` (`2023-04-03`).
+- **`dowload_ebok_the_wicked_horse_1_wicked_fall_by_sawyer_bennett_pr7v6` (`21143`)** - npm, advisory `MAL-2026-21143`, GHSA-8382-v8v2-83fg, `>= 0` critical, published `11:27:20Z`, modified `12:30:18Z`. `0.0.0-stage`/`0.0.1-security` roster, `latest 0.0.1-security`, created `11:26:36Z`, fossil rung `2.0.5` (`2023-04-02`).
+
+The three rows are one operator batch born `11:26:26Z`-`11:26:36Z` (`10 s` spread), one template, one husk grammar - the same `dowload_ebok_*` family as the six-name batch at `21135`-`21140` (`11:25:58Z`-`11:26:22Z`), now nine names in the same 10-second window.
+
+**HEADLINE 2, THE MUTABLE DOOR HOLDS ITS BODY:** `raw.githubusercontent.com/dgxeonking/strings/main/strings.json` still serves `200`/`38 B` = exactly `["120363409985606068@newsletter"]`. Body unchanged.
+
+**HEADLINE 3, THE SHELF IS QUIET:** `21144`-`21150` all `404` honest head; KEV `2026.12.03`/`1,811` (no new CVE since `2026-12-03`; CVE-2026-87887 remains the only new entry); feeds StepSecurity `404`, Snyk `404`, Socket `403`, Unit42 `200`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE HUSK GRAMMAR IS THE HUNT STRING - three more `dowload_ebok_*` husks, one template, one batch; THE FOSSIL CLOCK IS THE HUNT STRING - each husk carries a 2023-era fossil rung; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census.
+
+**MONITOR FORWARD (471st):** `21144` oracle + re-walk; `dowload_ebok_*` nine-name batch re-registration; dgxeonking door full-path body per-read; KEV `2026.12.03`/`1,811` 15th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
