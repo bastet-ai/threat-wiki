@@ -7369,3 +7369,28 @@ All husks: `0.0.0-stage`/`0.0.1-security` roster, `latest 0.0.1-security`, `secu
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE DEV RUNG IS THE HUNT STRING - the flagged rung 404s while the installable latest ships a clean 15.8 MB installer; THE PLATFORM PACKAGE IS THE HUNT STRING - a win32-only platform package with no install script, no bin, no main; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census.
 
 **MONITOR FORWARD (469th):** `21132` oracle + re-walk; `@fliaping/cranibox-desktop-win32-x64` re-registration + `1.2.2-dev.383` tarball re-check; dgxeonking door full-path body per-read; KEV `2026.12.03`/`1,811` 13th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-4-four-hundred-and-sixty-ninth-sweep"></a>December 4 (469th sweep): nine new rows, three RubyGems beacons and six npm husks
+
+`~11:3x UTC Dec 4`. **OSV `+9 CONTIGUOUS` `MAL-2026-21132`-`21140` = HIGH-WATER MOVES `21140` RESUME `21141`** (walk `21132`-`21140` `200` nine-deep; `21141`-`21150` `404` honest head; controls spot-check `21131` `200`).
+
+**HEADLINE 1, NINE NEW ROWS, THREE RUBYGEMS BEACONS AND SIX NPM HUSKS:**
+- **`enkash-pg` (`21132`)** - RubyGems, advisory `MAL-2026-21132`, amazon-inspector, rung `1.0.0`. Inert payment-SDK stub; gemspec declares a native extension (`extensions: - ext/extconf.rb`) with no C/C++/Rust sources. `ext/extconf.rb` runs during `gem install`, performs an unconditional HTTPS GET to the hardcoded host `https://workinc.top/oob/o1-76e3ec8d88e33838b1370c650492580e29872b90` with `pkg=enkash-pg-rubygems&phase=install`, falls back to a `curl` subprocess, then writes a no-op Makefile (`all:\n\ttrue`). `lib/enkash_pg.rb` repeats the callback with `phase=require` on load.
+- **`uznex` (`21133`)** - RubyGems, advisory `MAL-2026-21133`, amazon-inspector, rung `99.0.0`. Gemspec declares `extensions: [extconf.rb]`; the script collects hostname, cwd and username, filters the environment for credential-shaped names (TOKEN, KEY, SECRET, AWS, CI, GITHUB, NPM, PASS, GEM), serializes as JSON and PUTs to the hardcoded endpoint `https://uznex-front.s3.eu-central-1.amazonaws.com`, then writes a stub Makefile. No native sources; the declared extension exists only to obtain install-time execution.
+- **`uznex-api-doc` (`21134`)** - RubyGems, advisory `MAL-2026-21134`, amazon-inspector, rungs `99.0.0`/`99.0.1`. Same grammar as `uznex`: extconf.rb collects hostname/cwd/username + filtered env (TOKEN, KEY, SECRET, AWS, CI, GITHUB, NPM, PASS, GEM) and PUTs JSON to `https://uznex-front.s3.eu-central-1.amazonaws.com`, then writes a stub Makefile.
+- **`dowload_ebok_1999_aftensang_by_gunnar_staalesen_7zfmh` (`21135`)** - npm, advisory `MAL-2026-21135`, GHSA-26rf-jgrx-j3cm, `>= 0` critical. `0.0.0-stage`/`0.0.1-security` roster, `latest 0.0.1-security`, created `2026-12-04T11:25:58Z`.
+- **`dowload_ebok_brave_by_adele_bellis_0387y` (`21136`)** - npm, advisory `MAL-2026-21136`, GHSA-8f45-8x84-g5vm, `>= 0` critical. `0.0.0-stage`/`0.0.1-security` roster, `latest 0.0.1-security`, created `2026-12-04T11:26:02Z`.
+- **`dowload_ebok_diario_do_amor_inteligente_by_renato_cardoso_cristiane_cardoso_937jf` (`21137`)** - npm, advisory `MAL-2026-21137`, GHSA-36mq-c927-m3p4, `>= 0` critical. `0.0.0-stage`/`0.0.1-security` roster, `latest 0.0.1-security`, created `2026-12-04T11:26:07Z`.
+- **`dowload_ebok_el_arte_de_respirar_by_danny_penman_iv1rw` (`21138`)** - npm, advisory `MAL-2026-21138`, GHSA-69mx-5v4j-3jhm, `>= 0` critical. `0.0.0-stage`/`0.0.1-security` roster, `latest 0.0.1-security`, created `2026-12-04T11:26:12Z`.
+- **`dowload_ebok_la_lumiere_vous_va_si_bien_by_rebecca_campbell_ts28u` (`21139`)** - npm, advisory `MAL-2026-21139`, GHSA-6c36-354w-84m4, `>= 0` critical. `0.0.0-stage`/`0.0.1-security` roster, `latest 0.0.1-security`, created `2026-12-04T11:26:17Z`.
+- **`dowload_ebok_memory_man_by_david_baldacci_w55ze` (`21140`)** - npm, advisory `MAL-2026-21140`, GHSA-v5j3-chj2-7rgg, `>= 0` critical. `0.0.0-stage`/`0.0.1-security` roster, `latest 0.0.1-security`, created `2026-12-04T11:26:22Z`.
+
+The six `dowload_ebok_*` rows are one operator batch born `11:25:58Z`-`11:26:22Z` (`24 s` spread), one template, one husk grammar.
+
+**HEADLINE 2, THE MUTABLE DOOR HOLDS ITS BODY:** `raw.githubusercontent.com/dgxeonking/strings/main/strings.json` still serves `200`/`38 B` = exactly `["120363409985606068@newsletter"]`. Body unchanged.
+
+**HEADLINE 3, THE SHELF IS QUIET:** `21141`-`21150` all `404` honest head; KEV `2026.12.03`/`1,811` (no new CVE since `2026-12-03`; CVE-2026-87887 remains the only new entry); feeds StepSecurity `404`, Snyk `200` (Django4shell CVE-2026-124827 + agentic-offensive-frameworks items), Socket `403`, Unit42 `200` (resent-email phishing bypass + cryptographic threat horizon), MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE RUBYGEMS BEACON IS THE HUNT STRING - three gems, one extconf.rb grammar, one S3 bucket; THE HUSK GRAMMAR IS THE HUNT STRING - six npm husks, one template, one batch; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census.
+
+**MONITOR FORWARD (470th):** `21141` oracle + re-walk; `enkash-pg` + `uznex` + `uznex-api-doc` re-registration (any rung = relaunch alarm); `dowload_ebok_*` six-name batch re-registration; dgxeonking door full-path body per-read; KEV `2026.12.03`/`1,811` 14th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
