@@ -8,15 +8,15 @@ Threat intelligence notes, group profiles, named-person records, and defensive g
 
 ## Popular this week
 <!-- popular-this-week:auto -->
-_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-11-26 UTC (33864 of ~802 on-page requests attributable; 77 of 802 path batches ok)._
-- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 631 reads
+_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-11-27 UTC (34353 of ~804 on-page requests attributable; 79 of 804 path batches ok)._
+- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 691 reads
 - [OpenAI Codex issue-labeler chain: prompt injection to npm publish keys](/ops/openai-codex-issue-labeler-prompt-injection-sandbox-escape-coreclr-memory-cache-poisoning-npm-publish-chain-depi-november-2026/) — 226 reads
-- [Tag index](/notes/tag-index/) — 224 reads
-- [Source index](/notes/source-index/) — 195 reads
-- [Gamaredon](/actors/gamaredon/) — 170 reads
-- [Mirage Kitten](/actors/mirage-kitten/) — 160 reads
+- [Tag index](/notes/tag-index/) — 223 reads
+- [TeamPCP](/actors/teampcp/) — 200 reads
+- [Source index](/notes/source-index/) — 189 reads
 - [OPTIMJACK: Optimizely-hosted scripts served a crypto clipper and card skimmer to 186 sites](/ops/optimjack-optimizely-cdn-script-tampering-crypto-clipper-card-skimmer-stepsecurity-november-2026/) — 153 reads
-- [Baileys / libsignal-node npm campaign: silent WhatsApp channel-follow abuse](/ops/baileys-libsignal-node-npm-whatsapp-channel-follow-campaign/) — 152 reads
+- [Cavern Manticore](/actors/cavern-manticore/) — 153 reads
+- [Baileys / libsignal-node npm campaign: silent WhatsApp channel-follow abuse](/ops/baileys-libsignal-node-npm-whatsapp-channel-follow-campaign/) — 147 reads
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
