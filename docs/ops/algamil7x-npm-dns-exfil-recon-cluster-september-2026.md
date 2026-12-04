@@ -7413,3 +7413,17 @@ The three rows are one operator batch born `11:26:26Z`-`11:26:36Z` (`10 s` sprea
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE HUSK GRAMMAR IS THE HUNT STRING - three more `dowload_ebok_*` husks, one template, one batch; THE FOSSIL CLOCK IS THE HUNT STRING - each husk carries a 2023-era fossil rung; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census.
 
 **MONITOR FORWARD (471st):** `21144` oracle + re-walk; `dowload_ebok_*` nine-name batch re-registration; dgxeonking door full-path body per-read; KEV `2026.12.03`/`1,811` 15th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-4-four-hundred-and-seventy-first-sweep"></a>December 4 (471st sweep): one new row, git-apple-llvm
+
+`~18:0x UTC Dec 4`. **OSV `+1 CONTIGUOUS` `MAL-2026-21144` = HIGH-WATER MOVES `21144` RESUME `21145`** (walk `21144` `200` one-deep; `21145`-`21155` `404` honest head; controls spot-check `21143` `200`).
+
+**HEADLINE 1, ONE NEW ROW, PYPI QUARANTINE:** `git-apple-llvm` (`21144`, kam193 `GENERIC-standard-pypi-install-pentest`, `>= 0` critical, rungs `0.0.0`/`0.1.0`, published `2026-12-04T17:02:04Z`, modified `17:15:03Z`). Installing the package or importing the module exfiltrates basic information about the host; the package has no other purpose; the package overrides the install command in setup.py to execute malicious code during installation. Packument `404`; `simple/` `200` quarantined zero-links.
+
+**HEADLINE 2, THE MUTABLE DOOR HOLDS ITS BODY:** `raw.githubusercontent.com/dgxeonking/strings/main/strings.json` still serves `200`/`38 B` = exactly `["120363409985606068@newsletter"]`. Body unchanged.
+
+**HEADLINE 3, THE SHELF IS QUIET:** `21145`-`21155` all `404` honest head; KEV `2026.12.03`/`1,811` (no new CVE since `2026-12-03`; CVE-2026-87887 remains the only new entry); feeds StepSecurity `000`, Snyk `200`, Socket `403`, Unit42 `200`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE QUARANTINE IS THE DEFAULT - one PyPI row, zero packuments; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
+
+**MONITOR FORWARD (472nd):** `21145` oracle + re-walk; `git-apple-llvm` re-registration; dgxeonking door full-path body per-read; KEV `2026.12.03`/`1,811` 16th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
