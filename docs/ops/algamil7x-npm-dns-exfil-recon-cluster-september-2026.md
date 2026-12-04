@@ -7274,3 +7274,49 @@ The `@isla5mic/*` trio (`21087`-`21089`) is one operator batch born `21:07:46Z`-
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE STEALTH OVERLAY IS THE HUNT STRING - saql4l captures clipboard/screenshots/foreground text and POSTs to an author-operated proxy; THE BEACON IS THE PAYLOAD - gate-local-mcp, grammy-tools, neun-by-neun, provenix-suspect all beacon to hardcoded third-party hosts; THE HUSK GRAMMAR IS THE HUNT STRING - 8 of 19 rows are `0.0.0-stage`/`0.0.1-security` husks.
 
 **MONITOR FORWARD (465th):** `21095` oracle + re-walk; `kiki-agent` + `kiki-agent-lite` + `gate-local-mcp` + `grammy-tools` + `lilys-builder` + `neun-by-neun` + `nocuhel` + `oceanx-diagnostics-tool` + `provenix-suspect` + `random-transactions-sdk` + `saql4l` + `@isla5mic/*` + `exchange-online-sync-portfolio` + `findticketsxjn` + `goodluckfed-portfolio-v1` + `pmintl.net` + `ticketsforapprove` re-registration (any rung = relaunch alarm); dgxeonking door full-path body per-read; KEV `2026.12.03`/`1,811` 11th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-3-four-hundred-and-sixty-fifth-sweep"></a>December 3 (465th sweep): 30 new rows, all husks, three operator batches
+
+`~23:5x UTC Dec 3`. **OSV `+30 CONTIGUOUS` `MAL-2026-21095`-`21124` = HIGH-WATER MOVES `21124` RESUME `21125`** (walk `21095`-`21124` `200` 30-deep; `21125`-`21130` `404` honest head; controls spot-check `21094` `200`).
+
+**HEADLINE 1, THIRTY NEW ROWS, ALL NPM `ghsa-malware` HUSKS, THREE OPERATOR BATCHES:**
+- **`chalk-ts-logger` (`21095`)** - GHSA-j2gg-hgj6-q2m8, packument created `2026-12-03T21:43:57Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`400 B`.
+- **`polygon-bitquery-apis` (`21096`)** - GHSA-8xv5-x3gm-9vf7, packument created `2026-12-03T21:52:29Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`405 B`.
+- **`polymarket-gamma-api` (`21097`)** - GHSA-rg32-f7gx-434v, packument created `2026-12-03T22:14:12Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`402 B`.
+- **`common-player` (`21098`)** - GHSA-wv8v-gfpq-rqxm, packument created `2026-12-03T23:09:24Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`398 B`.
+- **`currency-player` (`21099`)** - GHSA-826q-97x4-g329, packument created `2026-12-03T23:09:24Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`399 B`.
+- **`drag-dialog` (`21100`)** - GHSA-5gv7-chqq-52jc, packument created `2026-12-03T23:09:24Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`397 B`.
+- **`flv-video-player` (`21101`)** - GHSA-gpp8-rmr4-m98v, packument created `2026-12-03T23:09:37Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`400 B`.
+- **`general-video-player` (`21102`)** - GHSA-gxf2-37rf-9qjh, packument created `2026-12-03T23:09:42Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`402 B`.
+- **`hi-kang-open-video` (`21103`)** - GHSA-jxpr-j5vc-f87p, packument created `2026-12-03T23:09:46Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`402 B`.
+- **`hyupload-vue2sl` (`21104`)** - GHSA-6f4p-89xh-8gqg, packument created `2026-12-03T23:12:10Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`400 B`.
+- **`king-app-ui` (`21105`)** - GHSA-x268-vf72-22xx, packument created `2026-12-03T23:09:51Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`397 B`.
+- **`mpeg-video-player` (`21106`)** - GHSA-9c5f-f2c6-2fjg, packument created `2026-12-03T23:09:55Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`401 B`.
+- **`sl-upload` (`21107`)** - GHSA-r39q-8fg8-vcwc, packument created `2026-12-03T23:12:14Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`394 B`.
+- **`sl-upload-v3` (`21108`)** - GHSA-4p58-f8qf-43mj, packument created `2026-12-03T23:12:19Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`399 B`.
+- **`tailwindcss-devtools` (`21109`)** - GHSA-c6gj-v9pp-476x, packument created `2026-12-03T23:14:45Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`402 B`.
+- **`vue-easy-player` (`21110`)** - GHSA-3wcv-765v-837q, packument created `2026-12-03T23:09:59Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`399 B`.
+- **`vue-slider-timer-control` (`21111`)** - GHSA-6cpv-62vx-q7p2, packument created `2026-12-03T23:10:03Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`404 B`.
+- **`vue-video-da-hua` (`21112`)** - GHSA-gf6w-448r-wqvx, packument created `2026-12-03T23:10:08Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`399 B`.
+- **`zwplayer-react-sl` (`21113`)** - GHSA-8x93-622j-8v8w, packument created `2026-12-03T23:12:23Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`401 B`.
+- **`awesome-cli-builders` (`21114`)** - GHSA-wjg2-2jgc-p2vq, packument created `2026-12-04T00:13:17Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`402 B`.
+- **`base-eth-checksum` (`21115`)** - GHSA-qhr2-8w8f-qwf4, packument created `2026-12-04T00:16:14Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`401 B`.
+- **`classnames-sub-folk` (`21116`)** - GHSA-2r4m-92cm-739x, packument created `2026-12-04T00:16:19Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`402 B`.
+- **`env-expand-node` (`21117`)** - GHSA-24xv-6c4v-5vg8, packument created `2026-12-04T00:16:24Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`400 B`.
+- **`health-payload-byte` (`21118`)** - GHSA-w52p-7qq9-c6j5, packument created `2026-12-04T00:16:28Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`403 B`.
+- **`logs-bin` (`21119`)** - GHSA-pcr8-wh9x-wg6q, packument created `2026-12-04T00:09:28Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`395 B`.
+- **`logs-dump` (`21120`)** - GHSA-73vc-4wrv-jmfm, packument created `2026-12-04T00:09:33Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`394 B`.
+- **`nano-semver-bump` (`21121`)** - GHSA-jh59-5pvg-rqgw, packument created `2026-12-04T00:16:32Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`398 B`.
+- **`result-type-io` (`21122`)** - GHSA-8884-fpfh-78w4, packument created `2026-12-04T00:16:37Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`399 B`.
+- **`result-type-tool` (`21123`)** - GHSA-9x9w-3mrc-gxxq, packument created `2026-12-04T00:16:41Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`399 B`.
+- **`rjs-biginteger` (`21124`)** - GHSA-grvg-f372-fhcj, packument created `2026-12-04T00:13:22Z`, `latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security`, tarball `200`/`399 B`.
+
+All husks: `0.0.0-stage`/`0.0.1-security` roster, `latest 0.0.1-security`, `security holding package` stub, tarballs `394`-`405 B`. Three operator batches: `21095`-`21097` born `21:43`-`22:14Z` (`31 min` spread); `21098`-`21113` born `23:09:24Z`-`23:15:11Z` (`~6 min` spread, 16 names); `21114`-`21124` born `00:09:28Z`-`00:16:41Z` (`~7 min` spread, 11 names).
+
+**HEADLINE 2, THE MUTABLE DOOR HOLDS ITS BODY:** `raw.githubusercontent.com/dgxeonking/strings/main/strings.json` still serves `200`/`38 B` = exactly `["120363409985606068@newsletter"]`. Body unchanged since first arrival.
+
+**HEADLINE 3, THE SHELF IS QUIET:** `21125`-`21130` all `404` honest head; KEV `2026.12.03`/`1,811` (no new CVE since `2026-12-03`; CVE-2026-87887 remains the only new entry); feeds StepSecurity `000`, Snyk `404`, Socket `403`, Unit42 `301`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE HUSK GRAMMAR IS THE HUNT STRING - 30 husks, one template, three batches; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
+
+**MONITOR FORWARD (466th):** `21125` oracle + re-walk; `chalk-ts-logger` + `polygon-bitquery-apis` + `polymarket-gamma-api` + `common-player` + `currency-player` + `drag-dialog` + `flv-video-player` + `general-video-player` + `hi-kang-open-video` + `hyupload-vue2sl` + `king-app-ui` + `mpeg-video-player` + `sl-upload` + `sl-upload-v3` + `tailwindcss-devtools` + `vue-easy-player` + `vue-slider-timer-control` + `vue-video-da-hua` + `zwplayer-react-sl` + `awesome-cli-builders` + `base-eth-checksum` + `classnames-sub-folk` + `env-expand-node` + `health-payload-byte` + `logs-bin` + `logs-dump` + `nano-semver-bump` + `result-type-io` + `result-type-tool` + `rjs-biginteger` re-registration (any rung = relaunch alarm); dgxeonking door full-path body per-read; KEV `2026.12.03`/`1,811` 12th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
