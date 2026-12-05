@@ -7469,3 +7469,15 @@ The three rows are one operator batch born `11:26:26Z`-`11:26:36Z` (`10 s` sprea
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE QUARANTINE IS THE DEFAULT - one PyPI row, zero packuments; THE CAMPAIGN IS THE TEMPLATE - `py-parsedecode` is the same `2026-12-pyparserdecode` campaign as `pyparserdecode`; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census.
 
 **MONITOR FORWARD (475th):** `21158` oracle + re-walk; `py-parsedecode` re-registration; dgxeonking door full-path body per-read; KEV `2026.12.04`/`1,814` 19th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-5-four-hundred-and-seventy-fifth-sweep"></a>December 5 (475th sweep): honest-record sweep
+
+`~19:3x UTC Dec 5`. **OSV `QUIET` = HIGH-WATER HOLDS `21157` RESUME `21158`** (walk `21158`-`21162` `404` five-deep honest head; controls spot-check `21157` `200`).
+
+**HEADLINE 1, THE SHELF IS QUIET:** `21158`-`21162` all `404` honest head; KEV `2026.12.04`/`1,814` (no new CVE since `2026-12-04`; CVE-2026-139934 Azure API Management, CVE-2026-80325 + CVE-2026-80326 PingIDM remain the only new entries); feeds StepSecurity `404`, Snyk `200`, Socket `403`, Unit42 `200`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**HEADLINE 2, THE MUTABLE DOOR HOLDS ITS BODY:** `raw.githubusercontent.com/dgxeonking/strings/main/strings.json` still serves `200`/`38 B` = exactly `["120363409985606068@newsletter"]`. Body unchanged.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE SHELF IS QUIET - an honest-record sweep is still a sweep; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census; THE QUARANTINE IS THE DEFAULT - no new rows, no new packuments.
+
+**MONITOR FORWARD (476th):** `21158` oracle + re-walk; `py-parsedecode` re-registration; dgxeonking door full-path body per-read; KEV `2026.12.04`/`1,814` 20th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
