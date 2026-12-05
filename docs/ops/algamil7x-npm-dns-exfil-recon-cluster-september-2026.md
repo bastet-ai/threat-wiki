@@ -7455,3 +7455,17 @@ The three rows are one operator batch born `11:26:26Z`-`11:26:36Z` (`10 s` sprea
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE QUARANTINE IS THE DEFAULT - four PyPI rows, zero packuments; THE CAMPAIGN IS THE TEMPLATE - `apimpact` and `apimpact-sync` are one campaign, one grammar; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census.
 
 **MONITOR FORWARD (474th):** `21157` oracle + re-walk; `ramap`/`apimpact`/`pyparserdecode`/`apimpact-sync` re-registration; `uznex-api` re-registration; dgxeonking door full-path body per-read; KEV `2026.12.04`/`1,814` 18th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-5-four-hundred-and-seventy-fourth-sweep"></a>December 5 (474th sweep): one new row, py-parsedecode
+
+`~12:2x UTC Dec 5`. **OSV `+1 CONTIGUOUS` `MAL-2026-21157` = HIGH-WATER MOVES `21157` RESUME `21158`** (walk `21157` `200` one-deep; `21158`-`21160` `404` honest head; controls spot-check `21156` `200`).
+
+**HEADLINE 1, ONE NEW ROW, PYPI QUARANTINE:** `py-parsedecode` (`21157`, kam193 `2026-12-pyparserdecode`, `>= 0` critical, rung `3.3.4`, published `2026-12-05T10:55:42Z`, modified `11:45:03Z`, import-time steganography: code hidden in an embedded image downloads an executable infostealer; IOC URLs `https://hunter-chicago-contributions-meaningful.trycloudflare.com/download/win` and `https://hobbies-blair-draws-excitement.trycloudflare.com/download/win`; packument `404`, `simple/` `200` quarantined zero-links). Same campaign family as `pyparserdecode` (`21154`), one package and its re-registration.
+
+**HEADLINE 2, THE MUTABLE DOOR HOLDS ITS BODY:** `raw.githubusercontent.com/dgxeonking/strings/main/strings.json` still serves `200`/`38 B` = exactly `["120363409985606068@newsletter"]`. Body unchanged.
+
+**HEADLINE 3, THE SHELF IS QUIET:** `21158`-`21160` all `404` honest head; KEV `2026.12.04`/`1,814` (no new CVE since `2026-12-04`; CVE-2026-139934 Azure API Management, CVE-2026-80325 + CVE-2026-80326 PingIDM remain the only new entries); feeds StepSecurity `000`, Snyk `200`, Socket `403`, Unit42 `200`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE QUARANTINE IS THE DEFAULT - one PyPI row, zero packuments; THE CAMPAIGN IS THE TEMPLATE - `py-parsedecode` is the same `2026-12-pyparserdecode` campaign as `pyparserdecode`; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census.
+
+**MONITOR FORWARD (475th):** `21158` oracle + re-walk; `py-parsedecode` re-registration; dgxeonking door full-path body per-read; KEV `2026.12.04`/`1,814` 19th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
