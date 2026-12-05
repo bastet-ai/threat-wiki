@@ -7481,3 +7481,17 @@ The three rows are one operator batch born `11:26:26Z`-`11:26:36Z` (`10 s` sprea
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE SHELF IS QUIET - an honest-record sweep is still a sweep; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census; THE QUARANTINE IS THE DEFAULT - no new rows, no new packuments.
 
 **MONITOR FORWARD (476th):** `21158` oracle + re-walk; `py-parsedecode` re-registration; dgxeonking door full-path body per-read; KEV `2026.12.04`/`1,814` 20th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-5-four-hundred-and-seventy-sixth-sweep"></a>December 5 (476th sweep): one new row, compress-template
+
+`~21:2x UTC Dec 5`. **OSV `+1 CONTIGUOUS` `MAL-2026-21158` = HIGH-WATER MOVES `21158` RESUME `21159`** (walk `21158` `200` one-deep; `21159`-`21170` `404` honest head; controls spot-check `21157` `200`).
+
+**HEADLINE 1, ONE NEW ROW, PYPI QUARANTINE:** `compress-template` (`21158`, kam193 `2026-12-compress-template`, `>= 0` critical, rung `0.4.6`, published `2026-12-05T20:41:37Z`, modified `21:15:03Z`, import-time obfuscated command downloads a script which downloads a malicious executable; IOC IPs `91.92.33.5`, URLs `http://91.92.33.5/test.bin` + `http://91.92.33.5/test`; packument `404`, `simple/` `200` quarantined zero-links).
+
+**HEADLINE 2, THE MUTABLE DOOR HOLDS ITS BODY:** `raw.githubusercontent.com/dgxeonking/strings/main/strings.json` still serves `200`/`38 B` = exactly `["120363409985606068@newsletter"]`. Body unchanged.
+
+**HEADLINE 3, THE SHELF IS QUIET:** `21159`-`21170` all `404` honest head; KEV `2026.12.04`/`1,814` (no new CVE since `2026-12-04`); feeds StepSecurity `404`, Snyk `404`, Socket `403`, Unit42 `200`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE QUARANTINE IS THE DEFAULT - one PyPI row, zero packuments; THE CAMPAIGN IS THE TEMPLATE - `compress-template` is a fresh `2026-12-compress-template` campaign; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census.
+
+**MONITOR FORWARD (477th):** `21159` oracle + re-walk; `compress-template` re-registration; dgxeonking door full-path body per-read; KEV `2026.12.04`/`1,814` 21st; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
