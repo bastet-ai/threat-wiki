@@ -7495,3 +7495,17 @@ The three rows are one operator batch born `11:26:26Z`-`11:26:36Z` (`10 s` sprea
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE QUARANTINE IS THE DEFAULT - one PyPI row, zero packuments; THE CAMPAIGN IS THE TEMPLATE - `compress-template` is a fresh `2026-12-compress-template` campaign; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census.
 
 **MONITOR FORWARD (477th):** `21159` oracle + re-walk; `compress-template` re-registration; dgxeonking door full-path body per-read; KEV `2026.12.04`/`1,814` 21st; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-6-four-hundred-and-seventy-seventh-sweep"></a>December 6 (477th sweep): two new rows, kairo-bail-f3 + wyverent
+
+`~00:5x-05:3x UTC Dec 6`. **OSV `+2 CONTIGUOUS` `MAL-2026-21159`-`21160` = HIGH-WATER MOVES `21160` RESUME `21161`** (walk `21159` `200` + `21160` `200` two-deep; `21161`-`21162` `404` honest head; controls spot-check `21158` `200`).
+
+**HEADLINE 1, ONE NEW ROW, NPM HUSK:** `kairo-bail-f3` (`21159`, GHSA-3hpj-fmwf-fvvg, `>= 0` critical, rung `7.0.0-rc13`, published `2026-12-06T00:06:12Z`, modified `00:45:05Z`, ghsa-malware source, CWE-506). The flagged rung `7.0.0-rc13` tarball `404`s at the registry (`21 B`); the only installable rung `0.0.0-stage` (`latest`, `2026-10-10`) is a stub (`stub: true`, README placeholder, no scripts, no main). The flagged rung is a corpse-husk: the paper is the only record.
+
+**HEADLINE 2, ONE NEW ROW, NPM BEACON:** `wyverent` (`21160`, ossf-package-analysis, `>= 0` critical, rung `99.0.0`, published `2026-12-06T04:54:31Z`, modified `05:15:04Z`, `99.0.0` tarball `200`/`719 B`). `index.js` requires `kesh.js`; `kesh.js` (postinstall `node kesh.js`) makes an unconditional HTTPS GET to `https://dcadbqkqqjr1hiifitogotqe9mgnfg46f.oast.online/wyverent-npm?h=<hostname>&u=<username>&pwd=<cwd>` with a 3 s timeout, `unref()`d, errors swallowed. The package communicates with a domain associated with malicious activity. Sibling rung `0.0.0-stage` (`2026-12-06T04:45:19Z`) is a staged placeholder.
+
+**HEADLINE 3, THE SHELF IS QUIET:** `21161`-`21162` all `404` honest head; KEV `2026.12.04`/`1,814` (no new CVE since `2026-12-04`); feeds StepSecurity `000`, Snyk `404`, Socket `403`, Unit42 `200`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE HUSK IS THE HUNT STRING - `kairo-bail-f3` flagged rung 404s, only stub installable; THE BEACON IS THE HUNT STRING - `wyverent` posts hostname/username/cwd to a `oast.online` domain; THE QUARANTINE IS THE DEFAULT - two rows, one corpse, one beacon.
+
+**MONITOR FORWARD (478th):** `21161` oracle + re-walk; `kairo-bail-f3` re-registration; `wyverent` re-registration; dgxeonking door full-path body per-read; KEV `2026.12.04`/`1,814` 22nd; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
