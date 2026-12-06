@@ -8,15 +8,15 @@ Threat intelligence notes, group profiles, named-person records, and defensive g
 
 ## Popular this week
 <!-- popular-this-week:auto -->
-_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-11-28 UTC (34029 of ~804 on-page requests attributable; 79 of 804 path batches ok)._
-- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 462 reads
-- [OpenAI Codex issue-labeler chain: prompt injection to npm publish keys](/ops/openai-codex-issue-labeler-prompt-injection-sandbox-escape-coreclr-memory-cache-poisoning-npm-publish-chain-depi-november-2026/) — 226 reads
-- [Source index](/notes/source-index/) — 183 reads
-- [Tag index](/notes/tag-index/) — 166 reads
+_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-11-29 UTC (34189 of ~805 on-page requests attributable; 180 of 805 path batches ok)._
+- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 481 reads
+- [OPTIMJACK: Optimizely-hosted scripts served a crypto clipper and card skimmer to 186 sites](/ops/optimjack-optimizely-cdn-script-tampering-crypto-clipper-card-skimmer-stepsecurity-november-2026/) — 202 reads
+- [Tag index](/notes/tag-index/) — 177 reads
+- [Source index](/notes/source-index/) — 167 reads
+- [TeamPCP](/actors/teampcp/) — 154 reads
 - [Cavern Manticore](/actors/cavern-manticore/) — 154 reads
-- [OPTIMJACK: Optimizely-hosted scripts served a crypto clipper and card skimmer to 186 sites](/ops/optimjack-optimizely-cdn-script-tampering-crypto-clipper-card-skimmer-stepsecurity-november-2026/) — 153 reads
-- [TeamPCP](/actors/teampcp/) — 153 reads
-- [Baileys / libsignal-node npm campaign: silent WhatsApp channel-follow abuse](/ops/baileys-libsignal-node-npm-whatsapp-channel-follow-campaign/) — 140 reads
+- [UAT-10147](/actors/uat-10147/) — 141 reads
+- [Baileys / libsignal-node npm campaign: silent WhatsApp channel-follow abuse](/ops/baileys-libsignal-node-npm-whatsapp-channel-follow-campaign/) — 138 reads
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
