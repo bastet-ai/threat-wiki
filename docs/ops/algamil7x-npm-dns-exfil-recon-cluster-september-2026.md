@@ -7509,3 +7509,15 @@ The three rows are one operator batch born `11:26:26Z`-`11:26:36Z` (`10 s` sprea
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE HUSK IS THE HUNT STRING - `kairo-bail-f3` flagged rung 404s, only stub installable; THE BEACON IS THE HUNT STRING - `wyverent` posts hostname/username/cwd to a `oast.online` domain; THE QUARANTINE IS THE DEFAULT - two rows, one corpse, one beacon.
 
 **MONITOR FORWARD (478th):** `21161` oracle + re-walk; `kairo-bail-f3` re-registration; `wyverent` re-registration; dgxeonking door full-path body per-read; KEV `2026.12.04`/`1,814` 22nd; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-6-four-hundred-and-seventy-eighth-sweep"></a>December 6 (478th sweep): honest-record sweep, Django4shell captured off-lane
+
+`~12:0x UTC Dec 6`. **OSV `QUIET` = HIGH-WATER HOLDS `21160` RESUME `21161`** (walk `21161`-`21175` `404` honest head; controls spot-check `21160` `200`).
+
+**HEADLINE 1, THE SHELF IS QUIET:** `21161`-`21175` all `404` honest head; KEV `2026.12.04`/`1,814` (no new CVE since `2026-12-04`); feeds StepSecurity `000`, Snyk `200`, Socket `403`, Unit42 `200`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**HEADLINE 2, OFF-LANE PRIORITY WATCH:** Snyk published **Django4shell** (CVE-2026-124827, High, CVSS 4.0 8.7, CWE-73) - file write through `RasterField` assignment in GeoDjango, third fix for the same attack surface in four months (August CVE-2026-15307, October CVE-2026-87890, December CVE-2026-124827). Apps patched in August are still exposed. The same December 2 release fixes six more CVEs, including **CVE-2026-132092** SQL injection in range and in lookups (Critical, CVSS 4.0 9.3, no privileges). New page: [Django4shell](django4shell-cve-2026-124827-geodjango-rasterfield-december-2026.md).
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE SHELF IS QUIET - an honest-record sweep is still a sweep; THE THIRD FIX IS THE HUNT STRING - August and October fixes guarded the lookup path, not the model field; THE CRITICAL SIBLING IS THE PRIORITY - CVE-2026-132092 is a SQL injection that applies whether or not you run GeoDjango.
+
+**MONITOR FORWARD (479th):** `21161` oracle + re-walk; Django4shell re-registration; KEV `2026.12.04`/`1,814` 23rd; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.

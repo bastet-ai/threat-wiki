@@ -1343,6 +1343,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CVE-2026-123007](#cve-2026-123007) (1)
 - [CVE-2026-123633](#cve-2026-123633) (1)
 - [CVE-2026-123890](#cve-2026-123890) (1)
+- [cve-2026-124827](#cve-2026-124827) (1)
 - [CVE-2026-12569](#cve-2026-12569) (1)
 - [CVE-2026-126714](#cve-2026-126714) (1)
 - [CVE-2026-129182](#cve-2026-129182) (1)
@@ -1354,6 +1355,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CVE-2026-12957](#cve-2026-12957) (1)
 - [CVE-2026-12958](#cve-2026-12958) (1)
 - [CVE-2026-129784](#cve-2026-129784) (1)
+- [cve-2026-132092](#cve-2026-132092) (1)
 - [CVE-2026-14494](#cve-2026-14494) (1)
 - [CVE-2026-14894](#cve-2026-14894) (1)
 - [CVE-2026-15409](#cve-2026-15409) (1)
@@ -1854,6 +1856,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [DIVD](#divd) (1)
 - [DIVD-2026-00014](#divd-2026-00014) (1)
 - [DIVD-2026-00015](#divd-2026-00015) (1)
+- [django](#django) (1)
 - [Djinn Stealer](#djinn-stealer) (3)
 - [DLL search-order hijacking](#dll-search-order-hijacking) (2)
 - [DLL side-loading](#dll-side-loading) (10)
@@ -2259,6 +2262,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [file-manager-backdoor](#file-manager-backdoor) (1)
 - [file-stealer](#file-stealer) (1)
 - [file-system filter](#file-system-filter) (1)
+- [file-write](#file-write) (1)
 - [FileFiend](#filefiend) (1)
 - [FILEIO](#fileio) (1)
 - [fileless execution](#fileless-execution) (4)
@@ -2396,6 +2400,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Gatekeeper-bypass](#gatekeeper-bypass) (1)
 - [GCP](#gcp) (1)
 - [GCS](#gcs) (1)
+- [gdal](#gdal) (1)
 - [Gemini CLI](#gemini-cli) (2)
 - [GemStuffer](#gemstuffer) (1)
 - [Gen Digital](#gen-digital) (1)
@@ -2403,6 +2408,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [generative-AI](#generative-ai) (1)
 - [GenieLocker](#genielocker) (3)
 - [GentleKiller](#gentlekiller) (1)
+- [geodjango](#geodjango) (1)
 - [Germany](#germany) (2)
 - [GERT](#gert) (1)
 - [GetUserName anomaly](#getusername-anomaly) (1)
@@ -2455,6 +2461,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [GHSA-x2rj-828p-hx9m](#ghsa-x2rj-828p-hx9m) (1)
 - [GHSA-xhcr-j4j9-3gh7](#ghsa-xhcr-j4j9-3gh7) (1)
 - [GIFTEDCROOK](#giftedcrook) (1)
+- [gis](#gis) (1)
 - [gist-payload](#gist-payload) (1)
 - [Git](#git) (1)
 - [git config injection](#git-config-injection) (1)
@@ -3939,7 +3946,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [OphimCMS](#ophimcms) (1)
 - [opportunistic exploitation](#opportunistic-exploitation) (1)
 - [opportunistic scanning](#opportunistic-scanning) (1)
-- [ops](#ops) (482)
+- [ops](#ops) (483)
 - [OPSEC](#opsec) (1)
 - [OPSEC failure](#opsec-failure) (1)
 - [Opsec failure](#opsec-failure) (1)
@@ -4454,6 +4461,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Rapid7](#rapid7) (3)
 - [RAR archives](#rar-archives) (1)
 - [RAR staging](#rar-staging) (2)
+- [rasterfield](#rasterfield) (1)
 - [RAT](#rat) (40)
 - [RatHat](#rathat) (1)
 - [raw packet](#raw-packet) (1)
@@ -4463,7 +4471,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [RC4 C2](#rc4-c2) (1)
 - [RC4 encryption](#rc4-encryption) (1)
 - [RCE](#rce) (18)
-- [rce](#rce) (2)
+- [rce](#rce) (3)
 - [rce-chain](#rce-chain) (1)
 - [Rclone](#rclone) (1)
 - [rclone](#rclone) (1)
@@ -11616,6 +11624,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## CVE-2026-123890
 - [CISA KEV November 20, 2026 (VMware vCenter, Apache Roller, SAP NetWeaver, Cisco Expressway)](../ops/cisa-kev-vmware-vcenter-apache-roller-sap-cisco-november-20-2026.md)
 
+## cve-2026-124827
+- [Django4shell: CVE-2026-124827, file write through RasterField assignment](../ops/django4shell-cve-2026-124827-geodjango-rasterfield-december-2026.md)
+
 ## CVE-2026-12569
 - [PTC Windchill / FlexPLM CVE-2026-12569 exploitation](../ops/ptc-windchill-flexplm-cve-2026-12569-exploitation.md)
 
@@ -11648,6 +11659,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## CVE-2026-129784
 - [httpx Ruby gem: Oj object-mode deserialization RCE (CVE-2026-129784)](../ops/httpx-ruby-gem-oj-object-mode-deserialization-rce-cve-2026-129784-jfrog-november-2026.md)
+
+## cve-2026-132092
+- [Django4shell: CVE-2026-124827, file write through RasterField assignment](../ops/django4shell-cve-2026-124827-geodjango-rasterfield-december-2026.md)
 
 ## CVE-2026-14494
 - [GitHub Security Advisories August 29, 2026](../ops/github-advisories-argocd-mcp-sigma-forms-omnivore-skyvern-bookstack-august-29-2026.md)
@@ -13441,6 +13455,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## DIVD-2026-00015
 - [Zammad zero-day chain CVE-2026-102489 + CVE-2026-102490](../ops/zammad-cve-2026-102489-102490-zero-day-chain-divd-ai-agent-breach-kev-october-2026.md)
 
+## django
+- [Django4shell: CVE-2026-124827, file write through RasterField assignment](../ops/django4shell-cve-2026-124827-geodjango-rasterfield-december-2026.md)
+
 ## Djinn Stealer
 - [Djinn Stealer](../tools/djinn-stealer.md)
 - [SimpleHelp CVE-2026-48558 authentication-bypass exploitation](../ops/simplehelp-cve-2026-48558-authentication-bypass-exploitation.md)
@@ -14995,6 +15012,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## file-system filter
 - [Fast16](../tools/fast16.md)
 
+## file-write
+- [Django4shell: CVE-2026-124827, file write through RasterField assignment](../ops/django4shell-cve-2026-124827-geodjango-rasterfield-december-2026.md)
+
 ## FileFiend
 - [Ababil of Minab MOIS-linked recovery-destruction campaign](../ops/ababil-of-minab-mois-recovery-destruction.md)
 
@@ -15474,6 +15494,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## GCS
 - [Codecov Bash Uploader compromise](../ops/codecov-bash-uploader-compromise.md)
 
+## gdal
+- [Django4shell: CVE-2026-124827, file write through RasterField assignment](../ops/django4shell-cve-2026-124827-geodjango-rasterfield-december-2026.md)
+
 ## Gemini CLI
 - [Patriot Bait AI-assisted C2 botnet](../ops/patriot-bait-ai-assisted-c2-botnet.md)
 - [Plugin4Shell](../patterns/plugin4shell-agent-plugin-sha-pinning-bypass-air-september-2026.md)
@@ -15499,6 +15522,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## GentleKiller
 - [The Gentlemen ransomware](../tools/the-gentlemen-ransomware.md)
+
+## geodjango
+- [Django4shell: CVE-2026-124827, file write through RasterField assignment](../ops/django4shell-cve-2026-124827-geodjango-rasterfield-december-2026.md)
 
 ## Germany
 - [Berlin state network compromise](../ops/berlin-state-network-rhysida-extortion-august-2026.md)
@@ -15659,6 +15685,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## GIFTEDCROOK
 - [UAC-0226 / SHADOW-EARTH-066](../actors/uac-0226-shadow-earth-066.md)
+
+## gis
+- [Django4shell: CVE-2026-124827, file write through RasterField assignment](../ops/django4shell-cve-2026-124827-geodjango-rasterfield-december-2026.md)
 
 ## gist-payload
 - [The test bench RE-SPAWNS and the OAST recon class arrives](../ops/testmetest-wave-two-shadow-registry-gist-loader-oast-beacon-october-2026.md)
@@ -22052,6 +22081,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [DCloud Uni-App scam infrastructure ecosystem](../ops/dcloud-uni-app-scam-infrastructure.md)
 - [Deep-Live-Cam (96.6k-star face-swap app) supply-chain compromise](../ops/deep-live-cam-python-dependency-supply-chain-clipboard-hijacker-safedep-september-2026.md)
 - [DirtyBlanket](../ops/dirtyblanket-npm-express-clone-linux-worm-wayback-codeberg-aur-chaos-tor-safedep-september-2026.md)
+- [Django4shell: CVE-2026-124827, file write through RasterField assignment](../ops/django4shell-cve-2026-124827-geodjango-rasterfield-december-2026.md)
 - [Docker Sandboxes macOS guest-to-host escape](../ops/docker-sandboxes-cve-2026-77179-virtiofs-symlink-macos-escape-september-2026.md)
 - [DoFun Android head-unit malware: MoYu/BADBOX ad-fraud and proxy botnet via TWCore updaters](../ops/dofun-android-head-unit-jarservice-moyu-badbox.md)
 - [Dream: near-autonomous multi-agent AI framework compromises Asian government entities](../ops/dream-multi-agent-ai-framework-asian-government-compromise.md)
@@ -24481,6 +24511,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CL-STA-1062](../actors/cl-sta-1062.md)
 - [CL-STA-1062 Southeast Asia government and energy intrusions](../ops/cl-sta-1062-southeast-asia-tinyrct.md)
 
+## rasterfield
+- [Django4shell: CVE-2026-124827, file write through RasterField assignment](../ops/django4shell-cve-2026-124827-geodjango-rasterfield-december-2026.md)
+
 ## RAT
 - [`agentaix` + `media-manager5` (PyPI), the `2026-10-agentaix` two-name RAT pair](../tools/agentaix-media-manager5-pypi-rat-pythonanywhere-c2-kam193-october-2026.md)
 - [`webreader` + `pafer` (PyPI), the kam193 `2026-10-webreader` pickle-as-config RAT pair](../tools/webreader-pafer-pypi-pickle-config-bypit-pth-npoint-supabase-kam193-october-2026.md)
@@ -24571,6 +24604,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Wiz Threat Research: inside 90 days of attacks on AI infrastructure](../ops/wiz-ai-infrastructure-honeypot-90-day-attack-telemetry.md)
 
 ## rce
+- [Django4shell: CVE-2026-124827, file write through RasterField assignment](../ops/django4shell-cve-2026-124827-geodjango-rasterfield-december-2026.md)
 - [Hex.pm registry RCE: struct deserialization chains to OS commands on six servers](../ops/hexpm-registry-rce-cve-2026-129514-struct-deserialization-six-servers-november-2026.md)
 - [React Server Components Flight RCE: CVE-2026-126187](../ops/react-server-components-flight-rce-cve-2026-126187-typed-array-deserialization-november-2026.md)
 
