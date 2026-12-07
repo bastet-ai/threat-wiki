@@ -7533,3 +7533,15 @@ The three rows are one operator batch born `11:26:26Z`-`11:26:36Z` (`10 s` sprea
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE HUSK GRAMMAR IS THE HUNT STRING - five platform packages, one template, one batch; THE BEACON IS THE HUNT STRING - two `boevtracker-*` rows, one `kesh.js` grammar, one oast.online domain; THE QUARANTINE IS THE DEFAULT - two PyPI rows, zero packuments.
 
 **MONITOR FORWARD (480th):** `21171` oracle + re-walk; `boevtracker-frontend`/`boevtracker-backend` re-registration; `pearlrunner`/`kitani-validator` re-registration; KEV `2026.12.04`/`1,814` 24th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-7-four-hundred-and-eightieth-sweep"></a>December 7 (480th sweep): two new rows, both phishing redirect pages
+
+`~08:15 UTC Dec 7`. **OSV `+2 CONTIGUOUS` `MAL-2026-21171`-`21172` = HIGH-WATER MOVES `21172` RESUME `21173`** (walk `21171`-`21172` `200` two-deep; `21173`-`21180` `404` honest head; controls spot-check `21170` `200`).
+
+**HEADLINE 1, TWO NEW ROWS, BOTH PHISHING REDIRECT PAGES (fake-verification campaign):** `ncsistmailtw` (`21171`, GHSA-style `CWE-506`, `>= 0` critical, born `2026-12-03T08:01:59Z`, rung `1.0.0` published `08:08:11Z`, packument `200` but both rungs `unpublished` `21:00:49Z`, `index.html` digest `ef3edfc8…`, OX Security August 2026 fake-verification campaign) + `pmintl2026` (`21172`, same shape, born `2026-12-03T04:04:26Z`, rung `1.0.0` published `06:21:36Z`, packument `200`, both rungs `unpublished` `21:00:50Z`, `index.html` digest `0b77097f…`). Both ship one content file `index.html` as `main`, no lifecycle scripts, no install-time execution; the page POSTs a hardcoded key to `https://api.keyval.org/get`, decrypts the returned value in the browser with AES-CTR, appends the visitor's query-string parameters, and navigates via `window.location.replace()`; when the URL carries a `cid` parameter the page first queries `/api/strategies/check` on the decrypted destination. Destination is not in the package and can be changed by the operator without publishing a new version. Both rows are unpublished at read = corpse-with-row, the same `0.0.0-stage`/`1.0.0` roster shape as the husks.
+
+**HEADLINE 2, THE SHELF IS QUIET:** `21173`-`21180` all `404` honest head; KEV `2026.12.04`/`1,814` (no new CVE since `2026-12-04`); feeds StepSecurity `000`, Snyk `404`, Socket `403`, Unit42 `200`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE HUSK GRAMMAR IS THE HUNT STRING - two rows, one template, one campaign; THE UNPUBLISHED-ROW IS THE DEFAULT - both rows carry `unpublished` rosters, zero installable rungs; THE MUTABLE DOOR IS THE HUNT STRING - the redirect destination lives in keyval.org, not the package.
+
+**MONITOR FORWARD (481st):** `21173` oracle + re-walk; `ncsistmailtw`/`pmintl2026` re-registration; KEV `2026.12.04`/`1,814` 25th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
