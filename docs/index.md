@@ -8,15 +8,15 @@ Threat intelligence notes, group profiles, named-person records, and defensive g
 
 ## Popular this week
 <!-- popular-this-week:auto -->
-_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-01 UTC (34085 of ~806 on-page requests attributable; 81 of 806 path batches ok)._
-- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 588 reads
+_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-02 UTC (33947 of ~807 on-page requests attributable; 82 of 807 path batches ok)._
+- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 606 reads
 - [OPTIMJACK: Optimizely-hosted scripts served a crypto clipper and card skimmer to 186 sites](/ops/optimjack-optimizely-cdn-script-tampering-crypto-clipper-card-skimmer-stepsecurity-november-2026/) — 202 reads
-- [Tag index](/notes/tag-index/) — 170 reads
-- [Source index](/notes/source-index/) — 168 reads
+- [Source index](/notes/source-index/) — 162 reads
+- [Tag index](/notes/tag-index/) — 155 reads
 - [Cavern Manticore](/actors/cavern-manticore/) — 154 reads
-- [TeamPCP](/actors/teampcp/) — 150 reads
-- [XZ Utils backdoor](/ops/xz-utils-backdoor/) — 133 reads
-- [UAT-10147](/actors/uat-10147/) — 133 reads
+- [TeamPCP](/actors/teampcp/) — 149 reads
+- [UAT-10147](/actors/uat-10147/) — 136 reads
+- [Turla](/actors/turla/) — 136 reads
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
