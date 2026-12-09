@@ -7619,3 +7619,15 @@ The three rows are one operator batch born `11:26:26Z`-`11:26:36Z` (`10 s` sprea
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE HUSK GRAMMAR IS THE HUNT STRING - 536 names, one template, one batch; THE SCOPED LOOK-ALIKES ARE THE HUNT STRING - 40 `@<company>/common` rows, one family; THE FOSSIL WRISTBAND IS THE ACQUISITION LEDGER - the `@<company>/common` rows all carry a `2026-02-15`-`2026-02-16` fossil rung.
 
 **MONITOR FORWARD (487th):** `21732` oracle + re-walk; `@adaptive-security/common`/`@ai.com/common`/`@mistral-ai/common`/`@world-labs/common`/`@x-bow/common`/`@stamus/common`/`@stamus/common_css` re-registration; `oktz-signal`/`onigis`/`@oktz/curve25519-*` re-registration; KEV `2026.12.07`/`1,815` 31st; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-9-four-hundred-and-eighty-seventh-sweep"></a>December 9 (487th sweep): one new row, regex-linter, corpse-naming shape
+
+`~02:30 UTC Dec 9`. **OSV `+1 CONTIGUOUS` `MAL-2026-21732` = HIGH-WATER MOVES `21732` RESUME `21733`** (walk `21732` `200` one-deep; `21733`-`21740` `404` honest head; controls spot-check `21731` `200`).
+
+**HEADLINE 1, ONE NEW ROW, THE CORPSE-NAMING SHAPE:** `regex-linter` (`21732`, GHSA-equivalent amazon-inspector, `>= 0` critical, CWE-506, `published 2026-12-08T23:50:19Z`, `modified 2026-12-09T01:00:41Z`, rung `12.0.0`). Packument: created `2026-10-18T13:45:15Z`, `dist-tags.latest` empty, `versions` empty (corpse-naming shape). `12.0.0` direct-dial tarball `404`; `12.0.0` version metadata `404`. The advisory text: `regex-linter 12.0.0` declares a postinstall hook that executes `index.js` on npm install; the script reads `os.userInfo().username` and `os.hostname()` and POSTs them as JSON to the hardcoded host `nathanaccacio.com` at path `/collect` via `https.request`; advertised as a `Core API client library`; destination unrelated to any declared publisher infrastructure; undocumented, unconditional, fires on default install. Evidence file `index.js` sha256 `f351b64f…`. Fossil wristband: none visible (packument empty).
+
+**HEADLINE 2, THE SHELF IS QUIET:** `21733`-`21740` all `404` honest head; KEV `2026.12.08`/`1,815` (no new CVE since `2026-12-07`; `CVE-2026-145693` remains the only new entry); feeds StepSecurity `301`, Snyk `404`, Socket `403`, Unit42 `200`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE CORPSE-NAMING SHAPE IS THE HUNT STRING - one name, one template; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
+
+**MONITOR FORWARD (488th):** `21733` oracle + re-walk; `regex-linter` re-registration; KEV `2026.12.08`/`1,815` 32nd; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
