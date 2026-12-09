@@ -232,6 +232,7 @@ nav:
       - 'SoftwareOK Q-Dir / DesktopOK supply-chain compromise: Python RAT + native backdoor (Dec 2)': ops/softwareok-qdir-desktopok-supply-chain-python-rat-native-backdoor-microsoft-december-2026.md
       - 'Microsoft Exchange Server OWA XSS CVE-2026-145693 (Dec 6, 2026)': ops/microsoft-exchange-server-owa-xss-cve-2026-145693-december-2026.md
       - 'Django4shell: CVE-2026-124827, file write through RasterField (Dec 2)': ops/django4shell-cve-2026-124827-geodjango-rasterfield-december-2026.md
+      - 'ZITADEL Login V1/V2 unauthenticated account takeover (Dec 9, 2026)': ops/zitadel-login-ui-unauthenticated-account-takeover-december-2026.md
       - 'JFrog: the ARTEX agent that built Hugging Face malware and looted itself': ops/jfrog-artex-hugging-face-malware-model-campaign-self-looting-agent-november-2026.md
       - 'React Server Components Flight RCE: CVE-2026-126187 patched before the advisory': ops/react-server-components-flight-rce-cve-2026-126187-typed-array-deserialization-november-2026.md
       - 'Post-training supply chain backdoors in coding agents (Microsoft, Nov 2026)': ops/post-training-supply-chain-backdoors-coding-agents-microsoft-november-2026.md
