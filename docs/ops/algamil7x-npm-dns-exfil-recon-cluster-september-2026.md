@@ -7643,3 +7643,15 @@ The three rows are one operator batch born `11:26:26Z`-`11:26:36Z` (`10 s` sprea
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE ADVISORY NAMES A CORPSE WHILE THE LIVE RUNG RIDES OUTSIDE THE RANGE - the 348th corpse-naming shape re-specimen; THE SCOPED LOOK-ALIKES ARE THE HUNT STRING - three `@deepseek-ai/dsh-client-*` injects, one family; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
 
 **MONITOR FORWARD (489th):** `21734` oracle + re-walk; `dsh-completion-traffic-light` re-registration; KEV `2026.12.08`/`1,815` 33rd; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-9-four-hundred-and-eighty-ninth-sweep"></a>December 9 (489th sweep): honest-record sweep, ClickFix AI coding agent captured off-lane
+
+`~06:30 UTC Dec 9`. **OSV `QUIET` = HIGH-WATER HOLDS `21733` RESUME `21734`** (walk `21734`-`21740` `404` honest head; controls spot-check `21733` `200`).
+
+**HEADLINE 1, THE SHELF IS QUIET:** `21734`-`21740` all `404` honest head; KEV `2026.12.08`/`1,815` (no new CVE since `2026-12-07`; `CVE-2026-145693` remains the only new entry); feeds StepSecurity `000`, Snyk `200`, Socket `403`, Unit42 `200`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**HEADLINE 2, OFF-LANE PRIORITY WATCH:** Microsoft Security Blog published **ClickFix campaign targets crypto users with AI coding agent** (Dec 8, 2026, Sagar Patil / Ric Robielos / Microsoft Security Research) - a ClickFix lure on a compromised website advertising "Cryptocurrency prices", fake CAPTCHA, Win+R/Ctrl+V/Enter, PowerShell installer `i.ps1` from `wln[.]ink/i`, malicious "PDF Viewer" browser extension (ID `kklpcoclpjjfiboodbmcpogicnanoopp`, version 1.0.5, labeled "frost"), and an AI task runner that configures and launches **OpenCode** (a legitimate AI coding agent) with attacker-controlled prompts from `wln[.]ink/p` (per-device) or a repository-hosted fallback (`prompt-default.json`). The extension collects cookies (up to 5,000 history entries), screenshots, and injects remotely supplied JavaScript; the AI task runner performs free-form local-device operations (default fallback prompt: system info + Chrome/Edge cookie databases, ZIP staging, upload to `hxxps://wln[.]ink/u?id=<device-id>`). Persistence via hourly `PDFViewerMaintenance` scheduled task. OpenCode configured to use free-tier models (`opencode/big-pickle`, `nemotron-3.5-lightning-free`, `ling-3.0-flash-fin-free`). Full capture → [ClickFix AI coding agent page](clickfix-ai-coding-agent-crypto-users-microsoft-december-2026.md).
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE AI AGENT IS THE PAYLOAD - OpenCode is a legitimate harness, not a custom implant; THE MUTABLE DOOR HOLDS ITS BODY - the full-path body is the only census; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
+
+**MONITOR FORWARD (490th):** `21734` oracle + re-walk; `dsh-completion-traffic-light` re-registration; KEV `2026.12.08`/`1,815` 34th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.

@@ -195,7 +195,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [AI brand impersonation](#ai-brand-impersonation) (2)
 - [AI browsers](#ai-browsers) (2)
 - [AI chatbot abuse](#ai-chatbot-abuse) (1)
-- [AI coding agent](#ai-coding-agent) (2)
+- [AI coding agent](#ai-coding-agent) (3)
 - [AI coding agents](#ai-coding-agents) (3)
 - [AI coding assistant](#ai-coding-assistant) (2)
 - [AI credential theft](#ai-credential-theft) (1)
@@ -680,7 +680,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [browser cookie theft](#browser-cookie-theft) (1)
 - [browser credential theft](#browser-credential-theft) (25)
 - [browser data theft](#browser-data-theft) (2)
-- [browser extension](#browser-extension) (9)
+- [browser extension](#browser-extension) (10)
 - [browser extension abuse](#browser-extension-abuse) (1)
 - [browser extension enumeration](#browser-extension-enumeration) (1)
 - [browser extension loader](#browser-extension-loader) (1)
@@ -697,6 +697,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [browser session abuse](#browser-session-abuse) (2)
 - [browser session hijacking](#browser-session-hijacking) (1)
 - [browser session risk](#browser-session-risk) (3)
+- [browser tampering](#browser-tampering) (1)
 - [browser zero-day](#browser-zero-day) (3)
 - [browser-based attack](#browser-based-attack) (1)
 - [browser-based c2](#browser-based-c2) (1)
@@ -945,7 +946,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [click2shell](#click2shell) (1)
 - [clicker](#clicker) (1)
 - [ClickFake](#clickfake) (1)
-- [ClickFix](#clickfix) (31)
+- [ClickFix](#clickfix) (32)
 - [clickfix](#clickfix) (1)
 - [ClickFix social engineering](#clickfix-social-engineering) (1)
 - [ClickOnce](#clickonce) (2)
@@ -1232,7 +1233,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [cryptocurrency miner](#cryptocurrency-miner) (1)
 - [cryptocurrency mining](#cryptocurrency-mining) (1)
 - [cryptocurrency scam](#cryptocurrency-scam) (1)
-- [cryptocurrency theft](#cryptocurrency-theft) (15)
+- [cryptocurrency theft](#cryptocurrency-theft) (16)
 - [cryptocurrency wallet theft](#cryptocurrency-wallet-theft) (9)
 - [cryptocurrency wallets](#cryptocurrency-wallets) (4)
 - [cryptographic context injection](#cryptographic-context-injection) (1)
@@ -1780,7 +1781,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [destructive-payload](#destructive-payload) (1)
 - [detached execution](#detached-execution) (1)
 - [detached process](#detached-process) (3)
-- [detection](#detection) (4)
+- [detection](#detection) (5)
 - [detection engineering](#detection-engineering) (2)
 - [detection failure](#detection-failure) (1)
 - [detection-by-structure](#detection-by-structure) (1)
@@ -2182,7 +2183,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [fail-open](#fail-open) (1)
 - [failover C2](#failover-c2) (1)
 - [fake app store](#fake-app-store) (1)
-- [fake CAPTCHA](#fake-captcha) (8)
+- [fake CAPTCHA](#fake-captcha) (9)
 - [fake certificate](#fake-certificate) (1)
 - [fake Cloudflare](#fake-cloudflare) (1)
 - [fake coding challenge](#fake-coding-challenge) (1)
@@ -3905,6 +3906,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [openaixyz65947@gmail.com](#openaixyz65947gmailcom) (1)
 - [OpenClaw](#openclaw) (4)
 - [openclaw](#openclaw) (1)
+- [OpenCode](#opencode) (1)
 - [opencode](#opencode) (2)
 - [opencode2](#opencode2) (1)
 - [OpenConnect](#openconnect) (1)
@@ -3938,7 +3940,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [operational resilience](#operational-resilience) (1)
 - [operational security](#operational-security) (1)
 - [operational technology](#operational-technology) (2)
-- [operations](#operations) (365)
+- [operations](#operations) (366)
 - [operator lockout](#operator-lockout) (1)
 - [operator-continuity](#operator-continuity) (1)
 - [operator-linked shell](#operator-linked-shell) (2)
@@ -3946,7 +3948,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [OphimCMS](#ophimcms) (1)
 - [opportunistic exploitation](#opportunistic-exploitation) (1)
 - [opportunistic scanning](#opportunistic-scanning) (1)
-- [ops](#ops) (483)
+- [ops](#ops) (484)
 - [OPSEC](#opsec) (1)
 - [OPSEC failure](#opsec-failure) (1)
 - [Opsec failure](#opsec-failure) (1)
@@ -4127,7 +4129,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [PerfectPioneer](#perfectpioneer) (1)
 - [PerfWatson2.exe](#perfwatson2exe) (1)
 - [Perplexity AI](#perplexity-ai) (1)
-- [persistence](#persistence) (42)
+- [persistence](#persistence) (43)
 - [persistent admin account](#persistent-admin-account) (1)
 - [persistent root access](#persistent-root-access) (1)
 - [persona operations](#persona-operations) (1)
@@ -4770,7 +4772,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [scanner evasion](#scanner-evasion) (2)
 - [ScarCruft](#scarcruft) (1)
 - [SCCM](#sccm) (1)
-- [scheduled task](#scheduled-task) (9)
+- [scheduled task](#scheduled-task) (10)
 - [scheduled task persistence](#scheduled-task-persistence) (7)
 - [scheduled tasks](#scheduled-tasks) (7)
 - [sckit](#sckit) (1)
@@ -5062,7 +5064,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [SoC](#soc) (1)
 - [SocGholish](#socgholish) (1)
 - [social abuse](#social-abuse) (1)
-- [social engineering](#social-engineering) (27)
+- [social engineering](#social-engineering) (28)
 - [Social Security Administration](#social-security-administration) (1)
 - [social-engineering](#social-engineering) (4)
 - [Socket](#socket) (7)
@@ -6965,6 +6967,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## AI coding agent
 - [`@veai-ru/ai-agent` (npm), a malicious-by-design terminal AI coding AGENT](../tools/veai-ru-ai-agent-npm-ai-coding-agent-session-exfil-prompt-injection-keycloak-oauth-yandex-delivery-october-2026.md)
+- [ClickFix campaign targets crypto users with an AI coding agent](../ops/clickfix-ai-coding-agent-crypto-users-microsoft-december-2026.md)
 - [DeepSeek Harness CVE-2026-82533](../tools/deepseek-harness-cve-2026-82533-agent-sandbox-escape.md)
 
 ## AI coding agents
@@ -8817,6 +8820,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## browser extension
 - [Adblock for YouTube BadBlocker remote-script injection risk](../ops/adblock-for-youtube-badblocker-remote-script-injection.md)
 - [AI browser-extension confused deputy](../patterns/ai-browser-extension-confused-deputy.md)
+- [ClickFix campaign targets crypto users with an AI coding agent](../ops/clickfix-ai-coding-agent-crypto-users-microsoft-december-2026.md)
 - [Forg365 Microsoft 365 PhaaS](../ops/forg365-microsoft-365-phaas.md)
 - [ModHeader browser-extension surveillance capability](../ops/modheader-browser-extension-surveillance.md)
 - [Perplexity AI-spoofing Chromium extension search hijacker](../ops/perplexity-ai-chromium-extension-search-hijacker.md)
@@ -8881,6 +8885,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Adblock for YouTube BadBlocker remote-script injection risk](../ops/adblock-for-youtube-badblocker-remote-script-injection.md)
 - [Perplexity AI-spoofing Chromium extension search hijacker](../ops/perplexity-ai-chromium-extension-search-hijacker.md)
 - [VPN Go browser-extension clipboard stealer](../ops/vpn-go-browser-extension-clipboard-stealer.md)
+
+## browser tampering
+- [ClickFix campaign targets crypto users with an AI coding agent](../ops/clickfix-ai-coding-agent-crypto-users-microsoft-december-2026.md)
 
 ## browser zero-day
 - [Chrome V8 CVE-2026-11645 exploitation](../ops/chrome-v8-cve-2026-11645-exploitation.md)
@@ -9951,6 +9958,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Brevo supply-chain attack](../ops/brevo-third-party-widget-supply-chain-wordpress-plugin-clickfix-sansec-september-2026.md)
 - [CaptiveCrunch Midnight Blizzard hospitality captive-portal campaign](../ops/captivecrunch-midnight-blizzard-hospitality-captive-portal-campaign.md)
 - [ChainScript](../tools/chainscript-rat-polygon-websocket-c2-blackpoint-september-2026.md)
+- [ClickFix campaign targets crypto users with an AI coding agent](../ops/clickfix-ai-coding-agent-crypto-users-microsoft-december-2026.md)
 - [ClickFix CPaaS API-driven payload delivery](../ops/clickfix-cpaas-api-driven-payload-delivery.md)
 - [E4del and PINHOLE RATs use FTP banners as dead drop resolvers](../ops/e4del-pinhole-ftp-banner-dead-drop-resolver-rats.md)
 - [Exposed WebDAV malware delivery lab and CURP campaign](../ops/exposed-webdav-malware-delivery-lab-curp-campaign.md)
@@ -11238,6 +11246,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## cryptocurrency theft
 - [@copilot-mcp/apex macOS infostealer campaign](../ops/copilot-mcp-apex-macos-infostealer.md)
 - [Adform Trackpoint JavaScript supply-chain crypto clipper](../ops/adform-trackpoint-javascript-supply-chain-crypto-clipper.md)
+- [ClickFix campaign targets crypto users with an AI coding agent](../ops/clickfix-ai-coding-agent-crypto-users-microsoft-december-2026.md)
 - [ClickFix moves into the browser: cryptocurrency theft with Google-hosted C2](../ops/talos-clickfix-browser-crypto-theft-google-visualization-api-c2-september-2026.md)
 - [COLDCARD predictable-RNG Bitcoin theft risk](../ops/coldcard-predictable-rng-bitcoin-theft.md)
 - [Exposed WebDAV malware delivery lab and CURP campaign](../ops/exposed-webdav-malware-delivery-lab-curp-campaign.md)
@@ -13154,6 +13163,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## detection
 - [AWS root user password-spraying campaign across 150+ organizations, two fixed user agents…](../ops/aws-root-user-password-spray-campaign-datadog-august-2026.md)
 - [Cisco Secure FMC in-the-wild exploitation: three actor clusters on CVE-2026-20079 / CVE-2026-20316](../ops/talos-fmc-ongoing-exploitation-cve-2026-20079-cve-2026-20316-actor-clusters-september-2026.md)
+- [ClickFix campaign targets crypto users with an AI coding agent](../ops/clickfix-ai-coding-agent-crypto-users-microsoft-december-2026.md)
 - [ClickFix moves into the browser: cryptocurrency theft with Google-hosted C2](../ops/talos-clickfix-browser-crypto-theft-google-visualization-api-c2-september-2026.md)
 - [State of AI-enabled malware, August 2026 (Unit 42)](../patterns/unit42-state-of-ai-enabled-malware-august-2026.md)
 
@@ -14740,6 +14750,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [RedWing mobile MaaS Android bank-fraud operation](../ops/redwing-mobile-maas-android-bank-fraud.md)
 
 ## fake CAPTCHA
+- [ClickFix campaign targets crypto users with an AI coding agent](../ops/clickfix-ai-coding-agent-crypto-users-microsoft-december-2026.md)
 - [ClickFix CPaaS API-driven payload delivery](../ops/clickfix-cpaas-api-driven-payload-delivery.md)
 - [GREYVIBE](../actors/greyvibe.md)
 - [OX Security](../ops/ox-clickfix-phishing-npm-mirror-payload-storage.md)
@@ -21452,6 +21463,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## openclaw
 - [supplychain.local](../ops/supplychain-local-memtensor-npm-pypi-go-worm-aikido-september-2026.md)
 
+## OpenCode
+- [ClickFix campaign targets crypto users with an AI coding agent](../ops/clickfix-ai-coding-agent-crypto-users-microsoft-december-2026.md)
+
 ## opencode
 - [GuardFall AI-agent shell-guard bypass](../patterns/guardfall-ai-agent-shell-guard-bypass.md)
 - [The `opencode2` nine-name platform-binary impersonation fleet](../ops/opencode2-npm-platform-binary-impersonation-fleet-seizure-october-2026.md)
@@ -21650,6 +21664,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CitrixBleed session-hijack wave](../ops/citrixbleed-session-hijack-wave.md)
 - [City Forum: single-IP Salesforce and ServiceNow guest-access scraping](../ops/city-forum-salesforce-servicenow-guest-access-scraping.md)
 - [CL-STA-1062 Southeast Asia government and energy intrusions](../ops/cl-sta-1062-southeast-asia-tinyrct.md)
+- [ClickFix campaign targets crypto users with an AI coding agent](../ops/clickfix-ai-coding-agent-crypto-users-microsoft-december-2026.md)
 - [ClickFix CPaaS API-driven payload delivery](../ops/clickfix-cpaas-api-driven-payload-delivery.md)
 - [ClickFix moves into the browser: cryptocurrency theft with Google-hosted C2](../ops/talos-clickfix-browser-crypto-theft-google-visualization-api-c2-september-2026.md)
 - [Cloudflare Workers remote Spectre attack leaks co-tenant JWT](../ops/cloudflare-workers-spectre-co-located-jwt-leak.md)
@@ -22060,6 +22075,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [City Forum: single-IP Salesforce and ServiceNow guest-access scraping](../ops/city-forum-salesforce-servicenow-guest-access-scraping.md)
 - [CL-STA-1062 Southeast Asia government and energy intrusions](../ops/cl-sta-1062-southeast-asia-tinyrct.md)
 - [CL-STA-1114 Zimbra webmail espionage](../ops/cl-sta-1114-zimbra-webmail-espionage.md)
+- [ClickFix campaign targets crypto users with an AI coding agent](../ops/clickfix-ai-coding-agent-crypto-users-microsoft-december-2026.md)
 - [ClickFix CPaaS API-driven payload delivery](../ops/clickfix-cpaas-api-driven-payload-delivery.md)
 - [ClickFix moves into the browser: cryptocurrency theft with Google-hosted C2](../ops/talos-clickfix-browser-crypto-theft-google-visualization-api-c2-september-2026.md)
 - [Cloudflare Workers remote Spectre attack leaks co-tenant JWT](../ops/cloudflare-workers-spectre-co-located-jwt-leak.md)
@@ -23154,6 +23170,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [ChainDrop keyv / cacheable npm worm](../ops/chaindrop-keyv-cacheable-npm-worm.md)
 - [ChocoPoC](../tools/chocopoc.md)
 - [ChocoPoC fake PoC supply-chain campaign](../ops/chocopoc-fake-poc-supply-chain-campaign.md)
+- [ClickFix campaign targets crypto users with an AI coding agent](../ops/clickfix-ai-coding-agent-crypto-users-microsoft-december-2026.md)
 - [ClickOnce COM hijacking abuse](../patterns/clickonce-com-hijacking-abuse.md)
 - [Deep-Live-Cam (96.6k-star face-swap app) supply-chain compromise](../ops/deep-live-cam-python-dependency-supply-chain-clipboard-hijacker-safedep-september-2026.md)
 - [Flooding Dropper npm campaign](../ops/flooding-dropper-npm-campaign.md)
@@ -25762,6 +25779,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## scheduled task
 - [APT28-linked HOOKEDGE backdoor targets European government and diplomatic organizations](../ops/apt28-hookedge-backdoor-european-gov-diplomatic-august-2026.md)
+- [ClickFix campaign targets crypto users with an AI coding agent](../ops/clickfix-ai-coding-agent-crypto-users-microsoft-december-2026.md)
 - [Counterfeit installers to system compromise](../ops/microsoft-counterfeit-installers-silver-fox-yinhu-fake-download-campaign-september-2026.md)
 - [Crypto Clipper Tor / USB worm](../ops/crypto-clipper-tor-usb-worm.md)
 - [Spark RAT](../tools/spark-rat-cambodia-ardrv-sys-byovd-multi-stage.md)
@@ -26801,6 +26819,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## social engineering
 - [AI-brand impersonation phishing and malvertising](../patterns/ai-brand-impersonation-phishing-malvertising.md)
 - [Chinese-language PhaaS wallet-tokenization ecosystem](../ops/chinese-language-phaas-wallet-tokenization.md)
+- [ClickFix campaign targets crypto users with an AI coding agent](../ops/clickfix-ai-coding-agent-crypto-users-microsoft-december-2026.md)
 - [ClickFix CPaaS API-driven payload delivery](../ops/clickfix-cpaas-api-driven-payload-delivery.md)
 - [ClickFix moves into the browser: cryptocurrency theft with Google-hosted C2](../ops/talos-clickfix-browser-crypto-theft-google-visualization-api-c2-september-2026.md)
 - [Counterfeit installers to system compromise](../ops/microsoft-counterfeit-installers-silver-fox-yinhu-fake-download-campaign-september-2026.md)
