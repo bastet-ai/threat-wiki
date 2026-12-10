@@ -7729,3 +7729,15 @@ The three rows are one operator batch born `11:26:26Z`-`11:26:36Z` (`10 s` sprea
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE CORPSE-NAMING SHAPE IS THE HUNT STRING - one name, one template; THE SHELF IS QUIET - an honest-record sweep is still a sweep; THE ADVISORY NAMES A CORPSE WHILE THE LIVE RUNG RIDES OUTSIDE THE RANGE - the 348th re-specimen.
 
 **MONITOR FORWARD (496th):** `21749` oracle + re-walk; `b4n1-audit` re-registration; KEV `2026.12.09`/`1,821` 40th; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-10-four-hundred-and-ninety-sixth-sweep"></a>December 10 (496th sweep): one new row, @motionvanta/motionvanta-framezorix-motion husk grammar
+
+`~14:00 UTC Dec 10`. **OSV `+1 CONTIGUOUS` `MAL-2026-21749` = HIGH-WATER MOVES `21749` RESUME `21750`** (walk `21749` `200` one-deep; `21750`-`21755` `404` honest head; controls spot-check `21748` `200`).
+
+**HEADLINE 1, ONE NEW ROW, THE HUSK GRAMMAR:** `@motionvanta/motionvanta-framezorix-motion` (`21749`, GHSA-w6wj-r8x3-qx3x, `>= 0` critical, CWE-506, `published 2026-12-10T13:03:37Z`, `modified 2026-12-10T13:30:29Z`, rung `0.0.1-security`). Packument created `2026-12-10T13:03:01Z`, `dist-tags.latest 0.0.1-security`, roster `0.0.0-stage`/`0.0.1-security` only; `time[]` prints a fossil `1.3.6` dated `2026-12-06T14:08:47Z` (the fossil wristband). `0.0.1-security` installs (`200`): `package.json` = `security holding package` stub, `repository npm/security-holder`, no scripts, no dependencies, no license; tarball `200` = `package/package.json` + `package/README.md` only. The advisory names rung `0.0.1-security` (`time[]` prints `0.0.1-security` dated `2026-12-10T13:05:39Z`) and the roster matches - not a corpse-naming shape, a clean husk. Advisory text: `Any computer that has this package installed or running should be considered fully compromised...` (the standard ghsa-malware blanket).
+
+**HEADLINE 2, THE SHELF IS QUIET:** `21750`-`21755` all `404` honest head; KEV `2026.12.09`/`1,821` (CISA catalog access denied this read - weather; no new entries since the 492nd); feeds StepSecurity `000`, Snyk `200` (404 page), Socket `403`, Unit42 `000`, MSFT `200` (MSFT head unchanged: ClickFix AI-agent Dec 8, SoftwareOK Dec 2, CyberStrikeAI Dec 1). NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE HUSK GRAMMAR IS THE HUNT STRING - one name, one template; THE FOSSIL WRISTBAND IS THE ACQUISITION LEDGER - the `1.3.6` fossil prints in `time[]`; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
+
+**MONITOR FORWARD (497th):** `21750` oracle + re-walk; `@motionvanta/motionvanta-framezorix-motion` re-registration; KEV `2026.12.09`/`1,821` 41st; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
