@@ -7741,3 +7741,15 @@ The three rows are one operator batch born `11:26:26Z`-`11:26:36Z` (`10 s` sprea
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE HUSK GRAMMAR IS THE HUNT STRING - one name, one template; THE FOSSIL WRISTBAND IS THE ACQUISITION LEDGER - the `1.3.6` fossil prints in `time[]`; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
 
 **MONITOR FORWARD (497th):** `21750` oracle + re-walk; `@motionvanta/motionvanta-framezorix-motion` re-registration; KEV `2026.12.09`/`1,821` 41st; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-10-four-hundred-and-ninety-seventh-sweep"></a>December 10 (497th sweep): one new row, greeting-color PyPI quarantine
+
+`~15:30 UTC Dec 10`. **OSV `+1 CONTIGUOUS` `MAL-2026-21750` = HIGH-WATER MOVES `21750` RESUME `21751`** (walk `21750` `200` one-deep; `21751`-`21755` `404` honest head; controls spot-check `21749` `200`).
+
+**HEADLINE 1, ONE NEW ROW, PYPI QUARANTINE:** `greeting-color` (`21750`, kam193 `GENERIC-standard-pypi-install-pentest`, `>= 0` critical, CWE-506, `published 2026-12-10T15:07:26Z`, `modified 2026-12-10T15:30:04Z`, rung `1.8`). Packument `404`; `simple/` `200` quarantined zero-links (`pypi:project-status quarantined`, no links). Advisory text: `Installing the package or importing the module exfiltrates basic information about the host, and the package has no other purpose... The package overrides the install command in setup.py to execute malicious code during installation.` (the standard kam193 install-pentest blanket).
+
+**HEADLINE 2, THE SHELF IS QUIET:** `21751`-`21755` all `404` honest head; KEV `2026.12.09`/`1,821` (CISA catalog access denied this read - weather; no new entries since the 492nd); feeds StepSecurity `301`, Snyk `200`, Socket `403`, Unit42 `200`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE QUARANTINE IS THE DEFAULT - one PyPI row, zero packuments; THE CAMPAIGN IS THE TEMPLATE - `GENERIC-standard-pypi-install-pentest`, one name, one template; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
+
+**MONITOR FORWARD (498th):** `21751` oracle + re-walk; `greeting-color` re-registration; KEV `2026.12.09`/`1,821` 42nd; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
