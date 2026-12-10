@@ -7753,3 +7753,15 @@ The three rows are one operator batch born `11:26:26Z`-`11:26:36Z` (`10 s` sprea
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE QUARANTINE IS THE DEFAULT - one PyPI row, zero packuments; THE CAMPAIGN IS THE TEMPLATE - `GENERIC-standard-pypi-install-pentest`, one name, one template; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
 
 **MONITOR FORWARD (498th):** `21751` oracle + re-walk; `greeting-color` re-registration; KEV `2026.12.09`/`1,821` 42nd; `12-01` Puppet `115731`, `12-02` LiteLLM `40217`, `12-09` Danfoss `2025-41450` + MiCollab `133311`.
+
+## <a id="december-10-four-hundred-and-ninety-eighth-sweep"></a>December 10 (498th sweep): OSV quiet, KEV moves +3
+
+`~17:30 UTC Dec 10`. **OSV `QUIET` = HIGH-WATER HOLDS `21750` RESUME `21751`** (walk `21751`-`21755` `404` honest head; controls spot-check `21750` `200`).
+
+**HEADLINE 1, THE SHELF IS QUIET:** `21751`-`21755` all `404` honest head; feeds StepSecurity `301`, Snyk `200`, Socket `403`, Unit42 `301`, MSFT `200` (MSFT head unchanged: ClickFix AI-agent Dec 8, SoftwareOK Dec 2, CyberStrikeAI Dec 1). NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**HEADLINE 2, KEV MOVES:** KEV `2026.12.10`/`1,824` (three new entries since the 497th: `CVE-2026-136858` JetBrains TeamCity authorization bypass through user-controlled key in build-agent registration, CWE-639, due `2026-12-13`, forensic triage yes; `CVE-2026-147577` Fortinet FortiAnalyzer and FortiManager improper authentication, CWE-287, due `2026-12-13`, forensic triage yes; `CVE-2026-0342` Palo Alto PAN-OS improper verification of cryptographic signature in SAML authentication, CWE-347, due `2026-12-24`, forensic triage no). All three carry the BOD 26-04 forensics-triage citation in the notes field. Full capture -> [CISA KEV December 10 page](cisa-kev-jetbrains-fortinet-paloalto-december-10-2026.md).
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE SHELF IS QUIET - an honest-record sweep is still a sweep; THE KEV STREAK IS STILL MOVING - three rows in one day; THE BOD 26-04 TRIAGE CITATION IS THE DEFAULT - every December 10 row carries it.
+
+**MONITOR FORWARD (499th):** `21751` oracle + re-walk; `greeting-color` re-registration; KEV `2026.12.10`/`1,824` 43rd; `12-13` JetBrains + Fortinet deadline; `12-24` Palo Alto deadline.
