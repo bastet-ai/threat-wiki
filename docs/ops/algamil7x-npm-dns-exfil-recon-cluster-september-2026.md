@@ -7789,3 +7789,15 @@ The three rows are one operator batch born `11:26:26Z`-`11:26:36Z` (`10 s` sprea
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE CREDENTIAL-STEALER IS THE HUNT STRING - `ai-persona-sdk` import-time obfuscated payload, AWS `[default]` profile + `ListAccountAliases` probe; THE STAGED LURE IS THE HUNT STRING - `polyfill-babel-plugin-corejs2` blob prefixed with `//`, one-character edit activates it; THE FEED CLIENT IS THE HUNT STRING - `databse-json` polls a hardcoded onrender.com endpoint and passes the response to an undeclared `inline-array`.
 
 **MONITOR FORWARD (500th):** `21757` oracle + re-walk; `ai-persona-sdk` `cache-warm.mjs` re-registration; `polyfill-babel-plugin-corejs2` re-publish; `@highflame/overwatch-linux-x64` `2.4.0` re-registration; `databse-json` re-registration; KEV `2026.12.10`/`1,824` 44th; `12-13` JetBrains + Fortinet deadline; `12-24` Palo Alto deadline.
+
+## <a id="december-10-five-hundredth-sweep"></a>December 10 (500th sweep): KEV moves +1, CVE-2026-105519 Windows IIS path-equivalence
+
+`~21:00 UTC Dec 10`. **OSV `QUIET` = HIGH-WATER HOLDS `21756` RESUME `21757`** (walk `21757`-`21762` `404` honest head; controls spot-check `21756` `200`).
+
+**HEADLINE 1, KEV MOVES:** KEV `2026.12.10`/`1,825` (one new entry since the 499th: `CVE-2026-105519` Microsoft Windows Internet Information Services (IIS) improper resolution of path equivalence - unauthenticated attacker executes code over a network, requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint, CWE-41, due `2026-12-13`, forensic triage yes, ransomware campaign use unknown). Notes cite the MSRC update guide and the out-of-band IIS security update customer guidance.
+
+**HEADLINE 2, THE SHELF IS QUIET:** `21757`-`21762` all `404` honest head; feeds StepSecurity `404`, Snyk `200`, Socket `403`, Unit42 `200`, MSFT `200` (MSFT head unchanged: ClickFix AI-agent Dec 8, SoftwareOK Dec 2, CyberStrikeAI Dec 1). NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE KEV STREAK IS STILL MOVING - a fourth December 10 row; THE IIS PATH-EQUIVALENCE IS THE HUNT STRING - ASP.NET Forms auth + config-based restrictions; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
+
+**MONITOR FORWARD (501st):** `21757` oracle + re-walk; `ai-persona-sdk` `cache-warm.mjs` re-registration; `polyfill-babel-plugin-corejs2` re-publish; `@highflame/overwatch-linux-x64` `2.4.0` re-registration; `databse-json` re-registration; KEV `2026.12.10`/`1,825` 45th; `12-13` JetBrains + Fortinet + Windows IIS deadline; `12-24` Palo Alto deadline.
