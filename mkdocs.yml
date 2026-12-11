@@ -33,6 +33,7 @@ nav:
       - "CONNECTWISE SAAS APPLICATION-IDENTITY COMPROMISE - THE VENDOR SHARED CREDENTIAL AS SUPPLY-CHAIN…": ops/connectwise-saas-application-identities-compromise-m365-tenant-access-october-2026.md
       - "AOMEI BACKUPPER/ANYVIEWER UPDATE-SERVER TAMPERING - THE 5-10-MINUTE EPHEMERAL WINDOW": ops/aomei-backupper-update-server-tampering-unc7017-crossroad-shinyroad-gtig-october-2026.md
       - "CISA KEV DEC 10 TRIO, BOTH DUE DEC 13 (this wiki, KEV JSON 2026.12.10 / 1,824)": ops/cisa-kev-jetbrains-fortinet-paloalto-december-10-2026.md
+      - "Vite dev-server RCE: CVE-2026-140097 (KEV 2026.12.11)": ops/vite-dev-server-rce-cve-2026-140097-kev-december-2026.md
       - "MAROCOLOR PyPI TELEGRAM FILE-STEALER + FORK-BOMB DoS": ops/marocolor-pypi-telegram-file-stealer-fork-bomb-dos-kam193-october-2026.md
       - "CL-UNK-1211 AI-GENERATED-PAYLOAD ESPIONAGE VS GOVERNMENT LINUX INFRA": ops/cl-unk-1211-ai-generated-payloads-linux-government-espionage-unit42-october-2026.md
       - "STORM-3119 YAM STORE + STORM-2990 PHAAS ECOSYSTEM": ops/storm-3119-yam-store-storm-2990-chinese-language-phaas-ecosystem-microsoft-dcu-october-2026.md

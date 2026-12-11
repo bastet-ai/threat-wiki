@@ -2,7 +2,7 @@
 
 **Category:** ops
 **First seen:** 2026-12-10
-**Last verified:** 2026-12-10 (this wiki, KEV JSON pulled ~21:00 UTC, catalog 2026.12.10 / 1,825)
+**Last verified:** 2026-12-11 (this wiki, KEV JSON pulled ~21:30 UTC, catalog 2026.12.11 / 1,826)
 
 ## What happened
 
@@ -21,6 +21,10 @@ CISA moved the KEV catalog on December 10, adding **four rows**, all dated `2026
 2. **The Palo Alto row is the odd one out.** CVE-2026-0342 carries a **2026-12-24** due date (two weeks) and no forensics triage, a different posture than the two compressed rows. It is still a SAML-authentication flaw on an edge firewall, unauthenticated, and the catalog notes cite the vendor advisory at security.paloaltonetworks.com.
 3. **BOD 26-04 triage language appears in every row's notes.** All four rows cite BOD 26-04 and the Forensics Triage Requirements implementation guidance. KEV rows are becoming two-part obligations (deadline + triage), consistent with the October 13 Windows Shell row.
 4. **Vendor advisory citations are live.** JetBrains (blog.jetbrains.com/teamcity/2026/12/cve-2026-136858), Fortinet (fortiguard.com/psirt/FG-IR-26-290), Palo Alto (security.paloaltonetworks.com/CVE-2026-0342), Microsoft (msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519).
+
+## Dec. 11 update: one new row, Vite CVE-2026-140097
+
+CISA added **CVE-2026-140097** (Vite, "Improper Encoding or Escaping of Output Vulnerability", CWE-116) on **2026-12-11**, taking the catalog from 2026.12.10 / 1,825 to **2026.12.11 / 1,826**. Due **2026-12-14**, forensic triage yes, ransomware campaign use unknown. The notes cite GHSA-p4f5-76q4-ffq7 ("Remote code execution using `__vite-browser-external` virtual module", Critical 9.1, submitted with AI assistance, Nov 10, 2026) and the NVD entry. Full capture -> [Vite dev-server RCE page](vite-dev-server-rce-cve-2026-140097-kev-december-2026.md).
 
 ## Monitor forward
 
