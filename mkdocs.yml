@@ -375,6 +375,7 @@ nav:
       - ClickFix CPaaS API-driven payload delivery: ops/clickfix-cpaas-api-driven-payload-delivery.md
       - ClickFix AI coding agent campaign: ops/clickfix-ai-coding-agent-crypto-users-microsoft-december-2026.md
       - DevGating PyPI malware: ops/devgating-pypi-dependency-keyed-malware-island-december-2026.md
+      - "NemesIIS: critical unauthenticated IIS ASP.NET RCE": ops/nemesiis-cve-2026-142748-critical-unauthenticated-iis-aspnet-rce-unit42-december-2026.md
       - Azure CLI LSHIY password-spray campaign: ops/azure-cli-lshiy-password-spray.md
       - Lazarus-linked Rollup polyfill npm malware: ops/lazarus-rollup-polyfill-npm-malware.md
       - Silent Swap Google Notes crypto clipper: ops/silent-swap-google-notes-crypto-clipper.md
