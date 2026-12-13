@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>@piezas/mock-win32-x64 corpse-naming shape (Dec 12 513th)</title>
+<link>https://threat.wiki/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/</link>
+<description>One new row, the corpse-naming shape: @piezas/mock-win32-x64 (21799, GHSA-4vhx-6c2m-55hv, >= 0 critical, CWE-506, published 2026-12-13T02:19:58Z, rung 0.1.0). Packument created 2026-12-07T19:37:01Z, dist-tags.latest 0.0.0-stage, roster 0.0.0-stage only; time[] prints 0.1.0 dated 2026-12-07T19:39:39Z but 0.1.0 direct-dial tarball 404 and 0.1.0 version metadata 404 - the advisory names a corpse while the only installable rung 0.0.0-stage (latest) is a 366 B stub (stub: true, Temporary package placeholder for staged publishing), the 348th corpse-naming shape re-specimen. Shelf: 21800-21802 all 404 honest head; KEV 2026.12.11/1,826 (no new rows since the 508th); feeds StepSecurity 000, Snyk 200, Socket 403, Unit42 200, MSFT 200. NO NEW Shai-Hulud/Mini/TeamPCP. STANDING: QUEUE TWELVE open + disputes 3; zero new filings.</description>
+<pubDate>Sat, 12 Dec 2026 21:30:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/</guid>
+</item>
+<item>
 <title>Convex anonymous-mode RCE + Sparkle delta overwrite + Snipe-IT FMCS + convex-helpers RLS (Dec 12 512th)</title>
 <link>https://threat.wiki/ops/convex-anonymous-mode-rce-sparkle-delta-overwrite-snipe-it-fmcs-convex-helpers-rls-december-2026/</link>
 <description>Five new GitHub Security Advisories (2026-12-12): convex 1.41.0-1.47.0 anonymous-mode dashboard vulnerable to DNS rebinding (GHSA-qw8j-4xj7-6f28, high); convex 1.22.0-1.40.0 anonymous-mode deployments API returns every anonymous deployment's URL and admin key with Access-Control-Allow-Origin: * (GHSA-p8mc-r577-q897, high); Sparkle binary-diff symlink overwrite bypasses the CVE-2026-47121 delta-archive path protection (GHSA-gmj2-gq3j-vqmj, medium); Snipe-IT v8.7.0+ FMCS tenant isolation regression (GHSA-8hq6-r8cw-gqwh, high); convex-helpers default-deny RLS bypass via ID-only database calls (GHSA-wpxp-gqx6-4p5w, medium). Shelf: 21796-21800 all 404 honest head; KEV 2026.12.11/1,826 (no new rows since the 508th); feeds StepSecurity 000, Snyk 200, Socket 403, Unit42 200, MSFT 200. NO NEW Shai-Hulud/Mini/TeamPCP. STANDING: QUEUE TWELVE open + disputes 3; zero new filings.</description>

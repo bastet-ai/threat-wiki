@@ -7987,3 +7987,15 @@ The three rows are one operator batch born `11:26:26Z`-`11:26:36Z` (`10 s` sprea
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE CORPSE-NAMING SHAPE IS THE HUNT STRING - one name, one template; THE QUARANTINE IS THE DEFAULT - two PyPI rows, zero packuments; THE RAILWAY.APP BEACON IS THE HUNT STRING - two packages, one endpoint, one grammar.
 
 **MONITOR FORWARD (512th):** `21799` oracle + re-walk; `@yoonseoklee/lac`/`anthropic-utils`/`claude-utils` re-publish; KEV `2026.12.11`/`1,826` 50th; `12-14` Vite deadline; `12-13` JetBrains + Fortinet + Windows IIS deadline; `12-24` Palo Alto deadline; NemesIIS patch-adoption watch; ShadowWraith/FrostyStash re-publish watch; ARTEX re-publish watch.
+
+## <a id="december-12-five-hundred-and-thirteenth-sweep"></a>December 12 (513th sweep): one new row - npm corpse-naming shape
+
+`~21:30 UTC Dec 12`. **OSV `+1 CONTIGUOUS` `MAL-2026-21799`** = **HIGH-WATER MOVES `21799` RESUME `21800`** (walk `21799` `200` one-deep; `21800`-`21802` `404` honest head; controls spot-check `21798` `200`). KEV `2026.12.11`/`1,826` (no new rows since the 508th; Vite CVE-2026-140097 remains the newest row, due `2026-12-14`). Feeds: StepSecurity `000`, Snyk `200`, Socket `403`, Unit42 `200`, MSFT `200` (MSFT head unchanged: ARTEX Dec 11, Critical ASP.NET/IIS Dec 11, ShadowWraith/FrostyMorph Dec 11, Perception Dec 10, ClickFix AI-agent Dec 8).
+
+**HEADLINE 1, ONE NEW ROW, THE CORPSE-NAMING SHAPE:** `@piezas/mock-win32-x64` (`21799`, GHSA-4vhx-6c2m-55hv, `>= 0` critical, CWE-506, published `2026-12-13T02:19:58Z`, rung `0.1.0`). Packument created `2026-12-07T19:37:01Z`, `dist-tags.latest 0.0.0-stage`, roster `0.0.0-stage` only; `time[]` prints `0.1.0` dated `2026-12-07T19:39:39Z` but `0.1.0` direct-dial tarball `404` and `0.1.0` version metadata `404` - the advisory names a corpse while the only installable rung `0.0.0-stage` (`latest`) is a `366 B` stub (`stub: true`, `Temporary package placeholder for staged publishing`), the 348th corpse-naming shape re-specimen. Advisory text: `Any computer that has this package installed or running should be considered fully compromised...` (the standard ghsa-malware blanket).
+
+**HEADLINE 2, THE SHELF IS QUIET:** `21800`-`21802` all `404` honest head; KEV `2026.12.11`/`1,826` (no new rows since the 508th); feeds StepSecurity `000`, Snyk `200`, Socket `403`, Unit42 `200`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE CORPSE-NAMING SHAPE IS THE HUNT STRING - one name, one template; THE HUSK GRAMMAR IS THE HUNT STRING - one installable rung, one stub; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
+
+**MONITOR FORWARD (513th):** `21800` oracle + re-walk; `@piezas/mock-win32-x64` re-publish; KEV `2026.12.11`/`1,826` 51st; `12-14` Vite deadline; `12-13` JetBrains + Fortinet + Windows IIS deadline; `12-24` Palo Alto deadline; NemesIIS patch-adoption watch; ShadowWraith/FrostyStash re-publish watch; ARTEX re-publish watch.
