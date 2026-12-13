@@ -8,15 +8,15 @@ Threat intelligence notes, group profiles, named-person records, and defensive g
 
 ## Popular this week
 <!-- popular-this-week:auto -->
-_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-05 UTC (33763 of ~814 on-page requests attributable; 89 of 814 path batches ok)._
-- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 624 reads
+_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-06 UTC (33684 of ~814 on-page requests attributable; 89 of 814 path batches ok)._
+- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 608 reads
 - [Pegasus zero-click iMessage exploit confirmed on a Serbian student-movement member; 14+ targets…](/ops/pegasus-imessage-zero-click-serbia-student-movement-citizen-lab-share-september-2026/) — 200 reads
-- [Source index](/notes/source-index/) — 172 reads
+- [Source index](/notes/source-index/) — 167 reads
 - [OPTIMJACK: Optimizely-hosted scripts served a crypto clipper and card skimmer to 186 sites](/ops/optimjack-optimizely-cdn-script-tampering-crypto-clipper-card-skimmer-stepsecurity-november-2026/) — 144 reads
-- [Tag index](/notes/tag-index/) — 137 reads
-- [Fox Tempest](/actors/fox-tempest/) — 134 reads
 - [XZ Utils backdoor](/ops/xz-utils-backdoor/) — 133 reads
-- [Turla](/actors/turla/) — 132 reads
+- [TeamPCP](/actors/teampcp/) — 132 reads
+- [Fox Tempest](/actors/fox-tempest/) — 132 reads
+- [FDMTP](/tools/fdmtp/) — 129 reads
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
