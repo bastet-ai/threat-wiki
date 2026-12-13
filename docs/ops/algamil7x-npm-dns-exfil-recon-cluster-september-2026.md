@@ -8023,3 +8023,15 @@ The three rows are one operator batch born `11:26:26Z`-`11:26:36Z` (`10 s` sprea
 **STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE QUARANTINE IS THE DEFAULT - one PyPI row, zero packuments; THE CORPSE-NAMING SHAPE IS THE HUNT STRING - one name, one template; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
 
 **MONITOR FORWARD (515th):** `21803` oracle + re-walk; `lib-python-v1-1`/`@undefineds.co/xpod-darwin-arm64` re-publish; KEV `2026.12.11`/`1,826` 53rd; `12-14` Vite deadline; `12-13` JetBrains + Fortinet + Windows IIS deadline; `12-24` Palo Alto deadline; NemesIIS patch-adoption watch; ShadowWraith/FrostyStash re-publish watch; ARTEX re-publish watch.
+
+## <a id="december-13-five-hundred-and-sixteenth-sweep"></a>December 13 (516th sweep): one new row - npm corpse-naming shape
+
+`~13:30 UTC Dec 13`. **OSV `+1 CONTIGUOUS` `MAL-2026-21803`** = **HIGH-WATER MOVES `21803` RESUME `21804`** (walk `21803` `200` one-deep; `21804`-`21812` `404` honest head; controls spot-check `21802` `200`). KEV `2026.12.11`/`1,826` (no new rows since the 508th; Vite CVE-2026-140097 remains the newest row, due `2026-12-14`). Feeds: StepSecurity `404`, Snyk `404`, Socket `403`, Unit42 `200`, MSFT `200`.
+
+**HEADLINE 1, ONE NEW ROW, THE CORPSE-NAMING SHAPE:** `@ttsc/graph-darwin-arm64` (`21803`, GHSA-74rj-pf8x-frv3, `>= 0` critical, CWE-506, published `2026-12-13T12:54:10Z`, rung `0.39.8`). Packument created `2026-10-13T03:39:03Z`, `dist-tags.latest 0.40.1`, roster `0.0.0-stage`/`0.31.5`-`0.40.1` (no `0.39.8`); `time[]` prints `0.39.8` dated `2026-12-11T05:45:30Z` but `0.39.8` version metadata `404` and direct-dial tarball `404` - the advisory names a corpse while the live roster rungs ride outside the range (`0.39.9` `2026-12-11T12:08:25Z`, `0.40.0` `2026-12-12T09:57:13Z`, `0.40.1` `2026-12-12T20:51:33Z`), the 351st corpse-naming shape re-specimen. Advisory text: `Any computer that has this package installed or running should be considered fully compromised...` (the standard ghsa-malware blanket).
+
+**HEADLINE 2, THE SHELF IS QUIET:** `21804`-`21812` all `404` honest head; KEV `2026.12.11`/`1,826` (no new rows since the 508th); feeds StepSecurity `404`, Snyk `404`, Socket `403`, Unit42 `200`, MSFT `200`. NO NEW Shai-Hulud/Mini/TeamPCP.
+
+**STANDING:** QUEUE TWELVE open + disputes 3; zero new filings. SELF-CAPTURES x3: THE CORPSE-NAMING SHAPE IS THE HUNT STRING - one name, one template; THE HUSK GRAMMAR IS THE HUNT STRING - one installable rung, one corpse; THE SHELF IS QUIET - an honest-record sweep is still a sweep.
+
+**MONITOR FORWARD (516th):** `21804` oracle + re-walk; `@ttsc/graph-darwin-arm64` re-publish; KEV `2026.12.11`/`1,826` 54th; `12-14` Vite deadline; `12-13` JetBrains + Fortinet + Windows IIS deadline; `12-24` Palo Alto deadline; NemesIIS patch-adoption watch; ShadowWraith/FrostyStash re-publish watch; ARTEX re-publish watch.
