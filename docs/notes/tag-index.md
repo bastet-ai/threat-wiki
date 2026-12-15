@@ -94,7 +94,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [actively-exploited](#actively-exploited) (1)
 - [ActiveX](#activex) (1)
 - [activism](#activism) (1)
-- [actor](#actor) (7)
+- [actor](#actor) (8)
 - [actors](#actors) (14)
 - [ad blocker](#ad-blocker) (1)
 - [AD CS](#ad-cs) (1)
@@ -928,6 +928,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CL-CRI-1192](#cl-cri-1192) (1)
 - [CL-CRI-1264](#cl-cri-1264) (1)
 - [CL-CRI-1274](#cl-cri-1274) (1)
+- [CL-CRI-1316](#cl-cri-1316) (1)
 - [CL-STA-1062](#cl-sta-1062) (3)
 - [CL-STA-1114](#cl-sta-1114) (4)
 - [Clash proxy](#clash-proxy) (1)
@@ -1698,7 +1699,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [data extortion](#data-extortion) (2)
 - [data leak site](#data-leak-site) (3)
 - [data scraping](#data-scraping) (1)
-- [data theft](#data-theft) (11)
+- [data theft](#data-theft) (12)
 - [data-exfiltration](#data-exfiltration) (3)
 - [data-quality](#data-quality) (1)
 - [data-wiping](#data-wiping) (1)
@@ -1919,7 +1920,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [dormant payload](#dormant-payload) (1)
 - [DotNetNuke](#dotnetnuke) (1)
 - [DotnetTool](#dotnettool) (1)
-- [double extortion](#double-extortion) (3)
+- [double extortion](#double-extortion) (4)
 - [double free](#double-free) (1)
 - [downgrade risk](#downgrade-risk) (1)
 - [download inflation](#download-inflation) (1)
@@ -2605,7 +2606,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [GREYVIBE](#greyvibe) (1)
 - [Grok](#grok) (1)
 - [Groovy plugin](#groovy-plugin) (1)
-- [group](#group) (5)
+- [group](#group) (6)
 - [Group Policy](#group-policy) (1)
 - [Group-IB](#group-ib) (3)
 - [groups](#groups) (18)
@@ -2658,7 +2659,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [headless Edge](#headless-edge) (1)
 - [HEADRUSH](#headrush) (1)
 - [Health-ISAC](#health-isac) (1)
-- [healthcare](#healthcare) (4)
+- [healthcare](#healthcare) (5)
 - [heap buffer overflow](#heap-buffer-overflow) (2)
 - [heap disclosure](#heap-disclosure) (1)
 - [heap overflow](#heap-overflow) (1)
@@ -2934,6 +2935,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Israel](#israel) (4)
 - [isTrustedApiRequest](#istrustedapirequest) (1)
 - [IT providers](#it-providers) (1)
+- [IT/OT segmentation](#itot-segmentation) (1)
 - [Italian foreign-policy targeting](#italian-foreign-policy-targeting) (1)
 - [Italy targeting](#italy-targeting) (1)
 - [ITCSD](#itcsd) (1)
@@ -4454,7 +4456,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [random number generator](#random-number-generator) (1)
 - [ransom](#ransom) (1)
 - [Ransom-ISAC](#ransom-isac) (1)
-- [ransomware](#ransomware) (23)
+- [ransomware](#ransomware) (24)
 - [ransomware access](#ransomware-access) (1)
 - [ransomware enablement](#ransomware-enablement) (1)
 - [ransomware-access](#ransomware-access) (1)
@@ -4479,7 +4481,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [rclone](#rclone) (1)
 - [RCS](#rcs) (1)
 - [RDD](#rdd) (1)
-- [RDP](#rdp) (3)
+- [RDP](#rdp) (4)
 - [RDP phishing](#rdp-phishing) (1)
 - [RDP tunneling](#rdp-tunneling) (1)
 - [rdp2tcp](#rdp2tcp) (1)
@@ -5499,6 +5501,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [tooling](#tooling) (6)
 - [tools](#tools) (112)
 - [Tor](#tor) (5)
+- [Tor leak site](#tor-leak-site) (1)
 - [torrent-compromise](#torrent-compromise) (1)
 - [Tortoiseshell](#tortoiseshell) (2)
 - [Total Software Deployment](#total-software-deployment) (1)
@@ -5986,7 +5989,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Wiz Research](#wiz-research) (3)
 - [WLDR agent](#wldr-agent) (2)
 - [WM_COPYDATA IPC](#wm_copydata-ipc) (1)
-- [WMI](#wmi) (1)
+- [WMI](#wmi) (2)
 - [Woodgnat](#woodgnat) (1)
 - [WordlistLoader](#wordlistloader) (1)
 - [WordPress](#wordpress) (16)
@@ -6537,6 +6540,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Pegasus zero-click iMessage exploit confirmed on a Serbian student-movement member; 14+ targets…](../ops/pegasus-imessage-zero-click-serbia-student-movement-citizen-lab-share-september-2026.md)
 
 ## actor
+- [Booba Project](../actors/booba-project.md)
 - [FamousSparrow swaps SparrowDoor for SparroWocky, modular C++ backdoor with embedded open-source…](../ops/famoussparrow-sparrowocky-backdoor-latin-america-eset-september-2026.md)
 - [Mirage Kitten](../actors/mirage-kitten.md)
 - [Mustang Panda](../actors/mustang-panda.md)
@@ -9877,6 +9881,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## CL-CRI-1274
 - [Unit 42 Com vishing extortion waves: Bling Libra, Vortex, Cinder, fake Chrome extension](../ops/unit42-com-affiliate-vishing-extortion-bling-libra-vortex-cinder-november-2026.md)
 
+## CL-CRI-1316
+- [Booba Project](../actors/booba-project.md)
+
 ## CL-STA-1062
 - [CL-STA-1062](../actors/cl-sta-1062.md)
 - [CL-STA-1062 Southeast Asia government and energy intrusions](../ops/cl-sta-1062-southeast-asia-tinyrct.md)
@@ -12810,6 +12817,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## data theft
 - [Accellion FTA exploitation campaign](../ops/accellion-fta-exploitation-campaign.md)
+- [Booba Project](../actors/booba-project.md)
 - [DeadLock ransomware](../tools/deadlock-ransomware.md)
 - [GoSerpent Southeast Asia espionage campaign](../ops/goserpent-southeast-asia-espionage-campaign.md)
 - [Gunra ransomware-as-a-service activity](../ops/gunra-ransomware-raas.md)
@@ -13719,6 +13727,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [NuGet game-cheat DotnetTool pepesoft campaign](../ops/nuget-game-cheat-dotnettool-pepesoft-campaign.md)
 
 ## double extortion
+- [Booba Project](../actors/booba-project.md)
 - [DeadLock ransomware](../tools/deadlock-ransomware.md)
 - [Gunra ransomware-as-a-service activity](../ops/gunra-ransomware-raas.md)
 - [The Gentlemen ransomware](../tools/the-gentlemen-ransomware.md)
@@ -16271,6 +16280,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Wiz "Artifactory Under Attack"](../ops/wiz-artifactory-in-the-wild-cve-2026-42016-42018-82329-september-2026.md)
 
 ## group
+- [Booba Project](../actors/booba-project.md)
 - [HackerBot Claw](../actors/hackerbot-claw.md)
 - [Mirage Kitten](../actors/mirage-kitten.md)
 - [ShinyHunters](../actors/shinyhunters.md)
@@ -16467,6 +16477,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [EvilTokens device-code PhaaS and the Microsoft DCU disruption (Sep 22, 2026)](../ops/eviltokens-device-code-phaas-storm-2992-dcu-disruption-september-2026.md)
 
 ## healthcare
+- [Booba Project](../actors/booba-project.md)
 - [OctLurk and SilkLurk Central Asia espionage campaign](../ops/octlurk-silklurk-central-asia-espionage.md)
 - [Operation Economic Outcast](../ops/operation-economic-outcast-mois-cyber-designations-august-2026.md)
 - [Operation GriefLure Southeast Asia LNK dropper](../ops/operation-grieflure-southeast-asia-lnk-dropper.md)
@@ -17552,6 +17563,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## IT providers
 - [Cavern Manticore](../actors/cavern-manticore.md)
+
+## IT/OT segmentation
+- [Booba Project](../actors/booba-project.md)
 
 ## Italian foreign-policy targeting
 - [STOCKSTAY](../tools/stockstay.md)
@@ -24479,6 +24493,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Anubis ransomware CitrixBleed 2 / RMM / cloudflared intrusions](../ops/anubis-ransomware-citrixbleed2-rmm-cloudflared.md)
 - [Avalon / CrownX malware framework](../ops/avalon-crownx-malware-framework.md)
 - [Berlin state network compromise](../ops/berlin-state-network-rhysida-extortion-august-2026.md)
+- [Booba Project](../actors/booba-project.md)
 - [Brazilian education LockBit, DragonForce, and insider incidents](../ops/brazil-education-lockbit-dragonforce-insider-incidents.md)
 - [Check Point VPN CVE-2026-50751 exploitation](../ops/check-point-vpn-cve-2026-50751-exploitation.md)
 - [Cisco Secure FMC in-the-wild exploitation: three actor clusters on CVE-2026-20079 / CVE-2026-20316](../ops/talos-fmc-ongoing-exploitation-cve-2026-20079-cve-2026-20316-actor-clusters-september-2026.md)
@@ -24641,6 +24656,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [PhantomRaven](../tools/phantomraven-llm-generated-npm-infostealer-bug-bounty-hunter-crowdstrike-september-2026.md)
 
 ## RDP
+- [Booba Project](../actors/booba-project.md)
 - [Brazilian education LockBit, DragonForce, and insider incidents](../ops/brazil-education-lockbit-dragonforce-insider-incidents.md)
 - [GREYVIBE](../actors/greyvibe.md)
 - [Toy Ghouls GenieLocker ransomware activity](../ops/toy-ghouls-genielocker-ransomware.md)
@@ -28769,6 +28785,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [IronWorm npm Rust infostealer campaign](../ops/ironworm-npm-rust-infostealer.md)
 - [Kimwolf v7](../tools/kimwolf-v7.md)
 
+## Tor leak site
+- [Booba Project](../actors/booba-project.md)
+
 ## torrent-compromise
 - [MovieReaper](../tools/moviereaper-torrent-framework-solana-c2-kaspersky-september-2026.md)
 
@@ -30738,6 +30757,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [STOCKSTAY](../tools/stockstay.md)
 
 ## WMI
+- [Booba Project](../actors/booba-project.md)
 - [TELESHIM](../tools/teleshim.md)
 
 ## Woodgnat
