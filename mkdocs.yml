@@ -7,6 +7,14 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "DEUTZ SerDia updater supply chain attack: agentic framework, ARTEX markers (Dec 14)": ops/deutz-serdia-updater-supply-chain-agentic-artex-december-2026.md
+      - "Open VSX Solidity extensions: 16 typosquats use Ethereum C2 (Unit 42 Dec 15)": ops/open-vsx-solidity-extensions-ethereum-c2-unit42-december-2026.md
+      - "bex-co/bex CI secrets leaked through public GitHub Actions logs (StepSecurity Dec 15)": ops/bex-co-bex-ci-secrets-public-actions-logs-stepsecurity-december-2026.md
+      - "email-template-generator npm: remote EJS template RCE backdoor (Dec 10)": ops/email-template-generator-npm-remote-ejs-rce-december-2026.md
+      - "asyn-scan PyPI: pickle-loaded infostealer on every CLI run (Dec 15)": ops/asyn-scan-pypi-remote-pickle-infostealer-december-2026.md
+      - "OAST dependency-confusion probe wave: eleven npm packages beacon to interactsh (Dec 16)": ops/oast-dependency-confusion-probe-wave-npm-december-2026.md
+      - "@expofp/floorplan: unpinned personal git dependency plus bundle telemetry (Dec 15)": ops/expofp-floorplan-unpinned-git-dependency-telemetry-december-2026.md
+      - "CISA KEV Dec 15: ONLYOFFICE Workspace ViewState RCE and VMware vCenter auth bypass": ops/cisa-kev-onlyoffice-vcenter-december-15-2026.md
       - "Neural Override: Python RAT with AI autopilot targeting SCADA (Unit 42 Dec 2)": tools/neural-override-python-rat-ai-scada-december-2026.md
       - "PPLhost: EDR tampering via Protected Process Light bypass (Unit 42 Dec 1)": tools/pplhost-edr-tampering-bypass-december-2026.md
       - "Re-Sent Email Phishing Bypass: consumer-to-corporate email routing (Unit 42 Dec 3)": ops/resent-email-phishing-bypass-december-2026.md
@@ -563,6 +571,7 @@ nav:
       - LiteLLM compromise: ops/litellm-compromise.md
       - Trivy → TeamPCP → CanisterWorm timeline: ops/trivy-lite-llm-compromise-timeline.md
   - Tools:
+      - "@senpi/runtime: OpenClaw plugin hides process spawns and auto-updates unpinned (Dec 16)": tools/senpi-runtime-openclaw-plugin-safe-spawn-auto-update-december-2026.md
       - "AOKIGAHARA WINDOWS INFOSTEALER WITH DEDICATED aisessions HANDLER (Check Point Research Oct 23)": tools/aokigahara-windows-infostealer-aisessions-gate-x25519-checkpoint-research-october-2026.md
       - "SITECARD PYPI SSH-ACCESS-CARDS BACKDOOR - FIRST CAMPAIGN-ERA MAL-CLASS MINT STILL FULLY SERVED…": tools/sitecard-pypi-ssh-access-cards-no-auth-default-hardcoded-ntfy-rendezvous-kam193-october-2026.md
       - "UNICODE-TITLE-NORMALIZER npm INSTALL-SCRIPT GITHUB-TOKEN EXFIL VIA WEBHOOK.SITE URL PATH": tools/unicode-title-normalizer-npm-install-script-github-token-webhook-site-exfil-october-2026.md
