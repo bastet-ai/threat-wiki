@@ -8,15 +8,15 @@ Threat intelligence notes, group profiles, named-person records, and defensive g
 
 ## Popular this week
 <!-- popular-this-week:auto -->
-_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-09 UTC (32607 of ~822 on-page requests attributable; 97 of 822 path batches ok)._
-- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 460 reads
-- [Pegasus zero-click iMessage exploit confirmed on a Serbian student-movement member; 14+ targets…](/ops/pegasus-imessage-zero-click-serbia-student-movement-citizen-lab-share-september-2026/) — 200 reads
-- [OPTIMJACK: Optimizely-hosted scripts served a crypto clipper and card skimmer to 186 sites](/ops/optimjack-optimizely-cdn-script-tampering-crypto-clipper-card-skimmer-stepsecurity-november-2026/) — 144 reads
-- [Source index](/notes/source-index/) — 138 reads
-- [XZ Utils backdoor](/ops/xz-utils-backdoor/) — 133 reads
-- [FDMTP](/tools/fdmtp/) — 129 reads
-- [Showboat](/tools/showboat/) — 126 reads
-- [binding.gyp npm CI/CD worm](/ops/binding-gyp-npm-cicd-worm/) — 126 reads
+_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-09 UTC (32118 of ~831 on-page requests attributable; 831 of 831 path batches ok)._
+- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 365 reads
+- [Source index](/notes/source-index/) — 136 reads
+- [FDMTP](/tools/fdmtp/) — 106 reads
+- [Atomic Arch AUR package hijack](/ops/atomic-arch-aur-package-hijack/) — 106 reads
+- [Seedworm / MuddyWater](/actors/seedworm-muddywater/) — 104 reads
+- [Fox Tempest](/actors/fox-tempest/) — 104 reads
+- [UAC-0226 / SHADOW-EARTH-066](/actors/uac-0226-shadow-earth-066/) — 99 reads
+- [Tag index](/notes/tag-index/) — 98 reads
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
