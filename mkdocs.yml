@@ -7,6 +7,13 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "Neural Override: Python RAT with AI autopilot targeting SCADA (Unit 42 Dec 2)": tools/neural-override-python-rat-ai-scada-december-2026.md
+      - "PPLhost: EDR tampering via Protected Process Light bypass (Unit 42 Dec 1)": tools/pplhost-edr-tampering-bypass-december-2026.md
+      - "Re-Sent Email Phishing Bypass: consumer-to-corporate email routing (Unit 42 Dec 3)": ops/resent-email-phishing-bypass-december-2026.md
+      - "Cryptographic Threat Horizon: Anthropic lattice papers + CIRG (Unit 42 Dec 2)": ops/cryptographic-threat-horizon-december-2026.md
+      - "Incident Response at a Tipping Point: agentic attacks (Unit 42 Dec 1)": ops/incident-response-tipping-point-december-2026.md
+      - "Healthcare Cyberthreat Landscape: agentic AI in healthcare (Unit 42 Dec 9)": ops/healthcare-cyberthreat-landscape-december-2026.md
+      - "Agentic AI Attacks: trends and tactics (Unit 42 Nov 24)": ops/agentic-ai-attacks-trends-december-2026.md
       - "NuGet fake job assessment campaign: 13 packages, osk sideload, Gabriel npm pivot (Nov 26)": ops/nuget-fake-job-assessment-campaign-socket-gabriel-identity-osk-sideload-november-2026.md
       - "CSEC SQUAT-SEPTET": ops/csec-squat-septet-npm-seven-lookalike-ladder-names-holder-sealed-before-advisory-second-october-2026.md
       - "DSH-VM-TESTER + AGENTENACT": ops/dsh-vm-tester-agentenact-npm-excision-follows-advisory-range-unadvised-rungs-live-october-2026.md
