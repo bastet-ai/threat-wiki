@@ -62,3 +62,13 @@ Source: OSV `MAL-2026-21911`, https://api.osv.dev/v1/vulns/MAL-2026-21911 (Amazo
 - Telegram
 - persistence
 - Amazon-Inspector
+
+## Addendum, Dec. 16: port-thread joins the 2026-12-asyn-scan campaign
+
+OSV added `MAL-2026-21929` for PyPI package `port-thread` versions `1.0` and `1.1`, published 2026-12-16T16:38:20Z. kam193 tags it with campaign `2026-12-asyn-scan`, the same campaign as `asyn-scan` itself, with reasons infostealer, files-exfiltration, action-hidden-in-lib-usage, downloads-and-executes-remote-malicious-script, exfiltration-credentials, RAT, persistence and Telegram bot use.
+
+The record describes a package that during usage downloads and runs an infostealer, exfiltrates credential files, executes commands delivered via a Telegram channel, and establishes persistence. At check time `pypi.org/pypi/port-thread/json` returned `404`; the OSV reference is `https://bad-packages.kam193.eu/pypi/package/port-thread`.
+
+Treat `port-thread` as part of the same campaign and apply the same removal and rotation guidance as for `asyn-scan`; check lockfiles and Docker builds for the name.
+
+Source: OSV `MAL-2026-21929`, https://api.osv.dev/v1/vulns/MAL-2026-21929

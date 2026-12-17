@@ -7,6 +7,18 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "Julia CI secrets compromise: reused sealing key exposed ecosystem credentials (Dec 16)": ops/julia-ci-secrets-compromise-reused-sealing-key-december-2026.md
+      - "Shellpanel Dec 2026 wave: hijacked GitHub CI scans the internet for secrets (Dec 16)": ops/shellpanel-github-ci-internet-scanner-campaign-december-2026.md
+      - "FortiWeb CVE-2026-142383: unauthenticated attackers plant backdoor admins (Dec 15)": ops/fortiweb-cve-2026-142383-exploited-backdoor-admins-december-2026.md
+      - "Cisco ASA and FTD CVE-2026-131524: CVSS 10.0 VPN RCE exploited (Dec 15)": ops/cisco-asa-ftd-cve-2026-131524-cvss-10-vpn-rce-december-2026.md
+      - "Drupal JSON:API CVE-2026-154269: restricted data exposed in the wild (Dec 16)": ops/drupal-jsonapi-cve-2026-154269-actively-exploited-december-2026.md
+      - "Barracuda ESG CVE-2026-151754: command injection used for root access (Dec 16)": ops/barracuda-esg-cve-2026-151754-command-injection-exploited-december-2026.md
+      - "US Justice Department alert system breached with ARTEX AI attack tooling (Dec 16)": ops/doj-emergency-alert-system-artex-breach-december-2026.md
+      - "CISA KEV Dec 16: 22 additions including FortiWeb, Cisco ASA and IIS2Bleed": ops/cisa-kev-december-16-2026-batch.md
+      - "The Future of OAuth Threats: agent tokens lack execution intent (Unit 42 Dec 16)": ops/oauth-ai-agents-future-threats-unit42-december-2026.md
+      - "phantom-loc npm cluster: deterministic weekly package names serve proxy browsers (Dec 16)": ops/phantom-loc-npm-web-proxy-carrier-cluster-december-2026.md
+      - "pyhrev PyPI campaign: build backend backdoors host SQLite databases (Dec 16)": ops/pyhrev-pypi-build-backend-backdoor-campaign-december-2026.md
+      - "npm install beacons: bootstrapper-takata DNS exfil and eslint-plugin webhook (Dec 16)": ops/npm-install-beacons-bootstrapper-takata-eslint-plugin-december-2026.md
       - "Redis CI compromise: 27 secret-dumping workflows from two engineer accounts (Dec 14)": ops/redis-ci-account-compromise-secret-dumping-workflows-stepsecurity-december-2026.md
       - "DEUTZ SerDia updater supply chain attack: agentic framework, ARTEX markers (Dec 14)": ops/deutz-serdia-updater-supply-chain-agentic-artex-december-2026.md
       - "Open VSX Solidity extensions: 16 typosquats use Ethereum C2 (Unit 42 Dec 15)": ops/open-vsx-solidity-extensions-ethereum-c2-unit42-december-2026.md

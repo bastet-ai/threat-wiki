@@ -89,7 +89,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [active exploitation](#active-exploitation) (89)
 - [active probing](#active-probing) (1)
 - [active threat](#active-threat) (3)
-- [active-exploitation](#active-exploitation) (3)
+- [active-exploitation](#active-exploitation) (7)
 - [ActiveCampaign](#activecampaign) (1)
 - [actively-exploited](#actively-exploited) (1)
 - [ActiveX](#activex) (1)
@@ -177,7 +177,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [agentic pipeline](#agentic-pipeline) (1)
 - [agentic ransomware](#agentic-ransomware) (1)
 - [agentic threat actor](#agentic-threat-actor) (2)
-- [agentic-AI](#agentic-ai) (2)
+- [agentic-AI](#agentic-ai) (5)
 - [agentic-ai](#agentic-ai) (1)
 - [Agentjacking](#agentjacking) (1)
 - [AGENTPSD](#agentpsd) (2)
@@ -243,6 +243,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [AI-assisted orchestration](#ai-assisted-orchestration) (1)
 - [AI-assisted phishing](#ai-assisted-phishing) (2)
 - [AI-assisted vulnerability discovery](#ai-assisted-vulnerability-discovery) (2)
+- [AI-assisted-attacks](#ai-assisted-attacks) (1)
 - [AI-augmented operations](#ai-augmented-operations) (5)
 - [AI-coding-agent](#ai-coding-agent) (1)
 - [AI-driven-malware](#ai-driven-malware) (1)
@@ -284,7 +285,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Amazon Q Developer](#amazon-q-developer) (1)
 - [Amazon S3](#amazon-s3) (1)
 - [Amazon SES](#amazon-ses) (2)
-- [Amazon-Inspector](#amazon-inspector) (12)
+- [Amazon-Inspector](#amazon-inspector) (15)
 - [amazon-inspector](#amazon-inspector) (2)
 - [amazon-inspector lane](#amazon-inspector-lane) (1)
 - [Amcache](#amcache) (1)
@@ -411,20 +412,20 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [arrayref](#arrayref) (1)
 - [arrest](#arrest) (1)
 - [Artem Dinaburg](#artem-dinaburg) (1)
-- [ARTEX](#artex) (3)
+- [ARTEX](#artex) (5)
 - [artifact repository](#artifact-repository) (1)
 - [Artifact Signing](#artifact-signing) (1)
 - [Artifactory](#artifactory) (4)
 - [arXiv](#arxiv) (1)
 - [AryStinger](#arystinger) (1)
 - [AS32167](#as32167) (1)
-- [ASA](#asa) (1)
+- [ASA](#asa) (2)
 - [ASCII smuggling](#ascii-smuggling) (1)
 - [ASHX](#ashx) (1)
 - [Asia targeting](#asia-targeting) (1)
 - [ASLR bypass](#aslr-bypass) (1)
 - [ASNs](#asns) (1)
-- [ASP.NET](#aspnet) (2)
+- [ASP.NET](#aspnet) (3)
 - [ASP.NET machine keys](#aspnet-machine-keys) (1)
 - [ASP.NET machineKey](#aspnet-machinekey) (1)
 - [ASPX web shells](#aspx-web-shells) (2)
@@ -461,6 +462,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [authentication coercion](#authentication-coercion) (1)
 - [authentication laundering](#authentication-laundering) (1)
 - [authentication stack](#authentication-stack) (2)
+- [authentication-bypass](#authentication-bypass) (1)
 - [authentication-coercion](#authentication-coercion) (1)
 - [Authenticode impersonation](#authenticode-impersonation) (1)
 - [authorization](#authorization) (1)
@@ -489,7 +491,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Avalon](#avalon) (2)
 - [aviation](#aviation) (3)
 - [AVIF](#avif) (2)
-- [AWS](#aws) (9)
+- [AWS](#aws) (10)
 - [AWS CloudTrail](#aws-cloudtrail) (1)
 - [AWS Lambda](#aws-lambda) (1)
 - [AWS S3](#aws-s3) (2)
@@ -515,7 +517,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Babuk](#babuk) (1)
 - [back-end](#back-end) (1)
 - [Backblaze](#backblaze) (1)
-- [backdoor](#backdoor) (30)
+- [backdoor](#backdoor) (31)
 - [backdoor-installer](#backdoor-installer) (1)
 - [Backdoor.Mistic](#backdoormistic) (1)
 - [Backdoor.Turn](#backdoorturn) (1)
@@ -554,7 +556,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [bare socket](#bare-socket) (1)
 - [bare-ip](#bare-ip) (1)
 - [Baron Samedit](#baron-samedit) (1)
-- [Barracuda](#barracuda) (1)
+- [Barracuda](#barracuda) (2)
 - [Base58Check](#base58check) (1)
 - [Base64](#base64) (1)
 - [baseband](#baseband) (1)
@@ -707,6 +709,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [browser-extension](#browser-extension) (2)
 - [browser-extensions](#browser-extensions) (2)
 - [Browser-in-the-middle](#browser-in-the-middle) (1)
+- [browser-payload](#browser-payload) (1)
 - [browser-resident malware](#browser-resident-malware) (3)
 - [browser-security](#browser-security) (1)
 - [browser-session risk](#browser-session-risk) (1)
@@ -728,6 +731,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Bugcrowd](#bugcrowd) (1)
 - [build pipeline](#build-pipeline) (1)
 - [build server](#build-server) (1)
+- [build-backend](#build-backend) (1)
 - [build-time code execution](#build-time-code-execution) (1)
 - [build-time compromise](#build-time-compromise) (3)
 - [build-time execution](#build-time-execution) (1)
@@ -884,7 +888,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Chucky](#chucky) (1)
 - [chunked exfiltration](#chunked-exfiltration) (1)
 - [CI secrets](#ci-secrets) (1)
-- [CI-CD](#ci-cd) (7)
+- [CI-CD](#ci-cd) (9)
 - [ci-cd](#ci-cd) (3)
 - [CI-CD-adjacent](#ci-cd-adjacent) (1)
 - [CI-CD-credentials](#ci-cd-credentials) (1)
@@ -897,10 +901,10 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CircleCI](#circleci) (1)
 - [CIRG](#cirg) (1)
 - [CIS](#cis) (2)
-- [CISA](#cisa) (26)
+- [CISA](#cisa) (27)
 - [CISA ADP](#cisa-adp) (2)
 - [CISA KEV](#cisa-kev) (58)
-- [Cisco](#cisco) (11)
+- [Cisco](#cisco) (13)
 - [Cisco Expressway](#cisco-expressway) (1)
 - [Cisco IOS](#cisco-ios) (1)
 - [Cisco IOS 12.4](#cisco-ios-124) (1)
@@ -1020,7 +1024,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CloudSEK](#cloudsek) (2)
 - [CloudTrail](#cloudtrail) (1)
 - [cluster compromise](#cluster-compromise) (1)
-- [CMS](#cms) (8)
+- [CMS](#cms) (9)
 - [CMS exploitation](#cms-exploitation) (1)
 - [CNA](#cna) (1)
 - [CNAB](#cnab) (2)
@@ -1063,7 +1067,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [command string concatenation](#command-string-concatenation) (1)
 - [command-and-control](#command-and-control) (1)
 - [command-execution](#command-execution) (1)
-- [command-injection](#command-injection) (2)
+- [command-injection](#command-injection) (3)
 - [commercial LLM abuse](#commercial-llm-abuse) (1)
 - [commercial messaging applications](#commercial-messaging-applications) (1)
 - [commit farming](#commit-farming) (1)
@@ -1155,7 +1159,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [COW](#cow) (1)
 - [COWARDDUCK](#cowardduck) (1)
 - [CPaaS](#cpaas) (1)
-- [cPanel](#cpanel) (6)
+- [cPanel](#cpanel) (7)
 - [CPanel](#cpanel) (1)
 - [CPUID](#cpuid) (1)
 - [CRA](#cra) (1)
@@ -1184,6 +1188,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [credential-leak](#credential-leak) (1)
 - [credential-stealer](#credential-stealer) (2)
 - [credential-theft](#credential-theft) (62)
+- [credentials](#credentials) (1)
 - [credit card theft](#credit-card-theft) (1)
 - [crimeware](#crimeware) (1)
 - [criminal infrastructure](#criminal-infrastructure) (1)
@@ -1361,6 +1366,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CVE-2026-12958](#cve-2026-12958) (1)
 - [CVE-2026-129784](#cve-2026-129784) (1)
 - [cve-2026-132092](#cve-2026-132092) (1)
+- [CVE-2026-142748](#cve-2026-142748) (1)
 - [CVE-2026-14494](#cve-2026-14494) (1)
 - [CVE-2026-14894](#cve-2026-14894) (1)
 - [CVE-2026-15409](#cve-2026-15409) (1)
@@ -1771,7 +1777,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Denys Pakizh](#denys-pakizh) (1)
 - [Dependabot](#dependabot) (1)
 - [dependency confusion](#dependency-confusion) (7)
-- [dependency-confusion](#dependency-confusion) (9)
+- [dependency-confusion](#dependency-confusion) (10)
 - [dependency-confusion shaped](#dependency-confusion-shaped) (1)
 - [dependency-confusion-adjacent](#dependency-confusion-adjacent) (1)
 - [deployment_status](#deployment_status) (1)
@@ -1883,7 +1889,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [DNS resolution](#dns-resolution) (1)
 - [DNS threat intelligence](#dns-threat-intelligence) (1)
 - [DNS tunneling](#dns-tunneling) (3)
-- [DNS-exfiltration](#dns-exfiltration) (3)
+- [DNS-exfiltration](#dns-exfiltration) (4)
 - [DNS-over-HTTPS](#dns-over-https) (1)
 - [DNS-tunneling](#dns-tunneling) (2)
 - [dnsapi.dll](#dnsapidll) (1)
@@ -1934,6 +1940,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [DPAPI](#dpapi) (3)
 - [dpapi.dll](#dpapidll) (1)
 - [DPAPILoader](#dpapiloader) (1)
+- [DPoP](#dpop) (1)
 - [DPRK](#dprk) (10)
 - [DPRK APT](#dprk-apt) (1)
 - [DragonForce](#dragonforce) (1)
@@ -1945,7 +1952,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Dropbear](#dropbear) (1)
 - [Dropbox](#dropbox) (3)
 - [dropper](#dropper) (2)
-- [Drupal](#drupal) (1)
+- [Drupal](#drupal) (2)
 - [dsh](#dsh) (1)
 - [DSM](#dsm) (1)
 - [DTLS](#dtls) (1)
@@ -1995,6 +2002,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Edge extension abuse](#edge-extension-abuse) (1)
 - [edge service](#edge-service) (2)
 - [edge services](#edge-services) (1)
+- [edge-exploitation](#edge-exploitation) (3)
 - [edge-service denial of service](#edge-service-denial-of-service) (1)
 - [editor profile import](#editor-profile-import) (1)
 - [EDR](#edr) (2)
@@ -2035,6 +2043,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [email subject](#email-subject) (1)
 - [email template](#email-template) (1)
 - [email theft](#email-theft) (4)
+- [email-security](#email-security) (1)
 - [EmailEvents](#emailevents) (1)
 - [embedded configuration](#embedded-configuration) (1)
 - [embedded Linux](#embedded-linux) (2)
@@ -2184,7 +2193,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [extortion](#extortion) (16)
 - [extortion-adjacent](#extortion-adjacent) (1)
 - [f2fe-s1](#f2fe-s1) (1)
-- [F5](#f5) (2)
+- [F5](#f5) (3)
 - [F5 BIG-IP](#f5-big-ip) (1)
 - [Factory-v3](#factory-v3) (1)
 - [fail-closed](#fail-closed) (1)
@@ -2346,11 +2355,12 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Forms Authentication](#forms-authentication) (1)
 - [FortiClient EMS](#forticlient-ems) (1)
 - [FortiGate](#fortigate) (4)
-- [Fortinet](#fortinet) (6)
+- [Fortinet](#fortinet) (7)
 - [FortiOS](#fortios) (4)
 - [FortiSandbox](#fortisandbox) (1)
 - [FortiSASE](#fortisase) (1)
 - [FortiSwitchManager](#fortiswitchmanager) (1)
+- [FortiWeb](#fortiweb) (2)
 - [Forwardable tickets](#forwardable-tickets) (1)
 - [Fox Tempest](#fox-tempest) (2)
 - [fragmented ClientHello](#fragmented-clienthello) (1)
@@ -2373,7 +2383,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [fscan](#fscan) (1)
 - [Fscan](#fscan) (1)
 - [FTA](#fta) (1)
-- [FTD](#ftd) (1)
+- [FTD](#ftd) (2)
 - [FTP banner](#ftp-banner) (1)
 - [ftp.exe](#ftpexe) (2)
 - [ftrace](#ftrace) (1)
@@ -2482,6 +2492,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [git-dependency](#git-dependency) (1)
 - [git.exe](#gitexe) (1)
 - [Gitea](#gitea) (2)
+- [GitGuardian](#gitguardian) (1)
 - [GitHub](#github) (23)
 - [GitHub abuse](#github-abuse) (3)
 - [GitHub account compromise](#github-account-compromise) (1)
@@ -2505,7 +2516,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [GitHub tokens](#github-tokens) (2)
 - [GitHub tool hosting](#github-tool-hosting) (1)
 - [github-abuse](#github-abuse) (1)
-- [GitHub-Actions](#github-actions) (6)
+- [GitHub-Actions](#github-actions) (7)
 - [github-actions](#github-actions) (2)
 - [GitHub-Advisories](#github-advisories) (4)
 - [github-c2](#github-c2) (1)
@@ -2581,7 +2592,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Google-Cloud-Storage](#google-cloud-storage) (1)
 - [Goose](#goose) (1)
 - [GoSerpent](#goserpent) (1)
-- [government](#government) (9)
+- [government](#government) (10)
 - [government impersonation](#government-impersonation) (1)
 - [government offices](#government-offices) (1)
 - [government services and facilities](#government-services-and-facilities) (1)
@@ -2597,6 +2608,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [GraalVM](#graalvm) (1)
 - [Gradio](#gradio) (1)
 - [gradle](#gradle) (1)
+- [Grafana](#grafana) (1)
 - [Grafana MCP Server](#grafana-mcp-server) (1)
 - [grammar-drift](#grammar-drift) (1)
 - [Grandoreiro](#grandoreiro) (2)
@@ -2791,7 +2803,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [IDE plugins](#ide-plugins) (1)
 - [IDE trust boundary](#ide-trust-boundary) (1)
 - [ide.cfm](#idecfm) (1)
-- [identity](#identity) (7)
+- [identity](#identity) (8)
 - [identity attack](#identity-attack) (1)
 - [identity attacks](#identity-attacks) (1)
 - [identity compromise](#identity-compromise) (2)
@@ -2805,7 +2817,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [IDEs](#ides) (2)
 - [IFEO persistence](#ifeo-persistence) (1)
 - [IIOP](#iiop) (1)
-- [IIS](#iis) (4)
+- [IIS](#iis) (6)
 - [IKE](#ike) (1)
 - [IKEv1](#ikev1) (1)
 - [Ill Bloom](#ill-bloom) (1)
@@ -2866,6 +2878,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Infoblox Threat Intel](#infoblox-threat-intel) (1)
 - [information disclosure](#information-disclosure) (5)
 - [information stealer](#information-stealer) (1)
+- [information-disclosure](#information-disclosure) (1)
 - [infostealer](#infostealer) (39)
 - [infostealer-ambiguity](#infostealer-ambiguity) (1)
 - [infotainment](#infotainment) (1)
@@ -2905,6 +2918,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [internet-facing admin surface](#internet-facing-admin-surface) (1)
 - [internet-facing appliance](#internet-facing-appliance) (2)
 - [internet-facing applications](#internet-facing-applications) (1)
+- [intrusion](#intrusion) (1)
 - [investment scam](#investment-scam) (1)
 - [invisible prompt injection](#invisible-prompt-injection) (1)
 - [InvisibleFerret](#invisibleferret) (1)
@@ -3023,12 +3037,14 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [JSON Web Token](#json-web-token) (1)
 - [JSON-RPC](#json-rpc) (2)
 - [JSON:API](#jsonapi) (1)
+- [JSONAPI](#jsonapi) (1)
 - [jsonata](#jsonata) (1)
 - [JSONKeeper](#jsonkeeper) (1)
 - [JSONL](#jsonl) (1)
 - [JSONPing](#jsonping) (1)
 - [JSP web shell](#jsp-web-shell) (2)
 - [JuicyPotato](#juicypotato) (2)
+- [Julia](#julia) (1)
 - [Jupyter](#jupyter) (1)
 - [Jupyter Notebook](#jupyter-notebook) (1)
 - [JustWatch](#justwatch) (1)
@@ -3067,8 +3083,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [kernel rootkit](#kernel-rootkit) (1)
 - [kernelCTF](#kernelctf) (2)
 - [Kestra](#kestra) (2)
-- [KEV](#kev) (5)
+- [KEV](#kev) (8)
 - [KEV watch](#kev-watch) (1)
+- [key-reuse](#key-reuse) (1)
 - [keychain](#keychain) (1)
 - [Keychain theft](#keychain-theft) (1)
 - [keychain theft](#keychain-theft) (4)
@@ -3171,6 +3188,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [legacy pattern](#legacy-pattern) (1)
 - [legacy software](#legacy-software) (1)
 - [legacy systems](#legacy-systems) (1)
+- [legacy-systems](#legacy-systems) (1)
 - [legal sector](#legal-sector) (1)
 - [LegionRelay](#legionrelay) (1)
 - [legitimate browser traffic](#legitimate-browser-traffic) (1)
@@ -3220,7 +3238,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [living off the land](#living-off-the-land) (2)
 - [living-off-the-land](#living-off-the-land) (2)
 - [living-off-the-land binaries](#living-off-the-land-binaries) (1)
-- [LLM](#llm) (10)
+- [LLM](#llm) (11)
 - [LLM command execution](#llm-command-execution) (1)
 - [LLM gateway](#llm-gateway) (3)
 - [LLM proxy](#llm-proxy) (1)
@@ -3324,6 +3342,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [machine-learning](#machine-learning) (1)
 - [machine-speed attack](#machine-speed-attack) (1)
 - [machine-speed attack chain](#machine-speed-attack-chain) (1)
+- [machineKey](#machinekey) (1)
 - [macOS](#macos) (27)
 - [macOS malware](#macos-malware) (3)
 - [macro](#macro) (1)
@@ -3366,7 +3385,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [malicious releases](#malicious-releases) (2)
 - [malicious signed driver](#malicious-signed-driver) (1)
 - [malicious theme](#malicious-theme) (1)
-- [malicious-package](#malicious-package) (38)
+- [malicious-package](#malicious-package) (41)
 - [malicious-packages-queue](#malicious-packages-queue) (1)
 - [malvertising](#malvertising) (11)
 - [malware](#malware) (71)
@@ -3692,6 +3711,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [NeedyMantis](#needymantis) (1)
 - [Negotiate](#negotiate) (1)
 - [negotiation](#negotiation) (1)
+- [NemesIIS](#nemesiis) (1)
 - [NemoClaw](#nemoclaw) (1)
 - [Neo-reGeorg](#neo-regeorg) (2)
 - [neocloud](#neocloud) (1)
@@ -3728,7 +3748,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [new Function](#new-function) (1)
 - [news-impersonation](#news-impersonation) (1)
 - [NexShield](#nexshield) (1)
-- [Next.js](#nextjs) (2)
+- [Next.js](#nextjs) (3)
 - [NextChat](#nextchat) (1)
 - [Nextcloud](#nextcloud) (1)
 - [Nextcloud Flow](#nextcloud-flow) (1)
@@ -3792,7 +3812,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [November-2026](#november-2026) (1)
 - [NoviSpy](#novispy) (1)
 - [Now Platform](#now-platform) (1)
-- [npm](#npm) (121)
+- [npm](#npm) (123)
 - [npm lifecycle hook](#npm-lifecycle-hook) (3)
 - [npm mirrors](#npm-mirrors) (1)
 - [npm supply-chain](#npm-supply-chain) (1)
@@ -3841,7 +3861,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [oast-beacon](#oast-beacon) (1)
 - [oast.fun](#oastfun) (1)
 - [oastify](#oastify) (3)
-- [OAuth](#oauth) (6)
+- [OAuth](#oauth) (7)
 - [OAuth 2.1](#oauth-21) (1)
 - [OAuth abuse](#oauth-abuse) (4)
 - [OAuth client credentials](#oauth-client-credentials) (1)
@@ -3962,7 +3982,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [OphimCMS](#ophimcms) (1)
 - [opportunistic exploitation](#opportunistic-exploitation) (1)
 - [opportunistic scanning](#opportunistic-scanning) (1)
-- [ops](#ops) (498)
+- [ops](#ops) (511)
 - [OPSEC](#opsec) (1)
 - [OPSEC failure](#opsec-failure) (1)
 - [Opsec failure](#opsec-failure) (1)
@@ -4104,6 +4124,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [path hijacking](#path-hijacking) (1)
 - [path traversal](#path-traversal) (14)
 - [path-hijack](#path-hijack) (1)
+- [path-traversal](#path-traversal) (1)
 - [Patriot Bait](#patriot-bait) (1)
 - [patterns](#patterns) (61)
 - [Paweł Płatek](#pawe-patek) (1)
@@ -4344,7 +4365,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [prompt infection](#prompt-infection) (1)
 - [prompt injection](#prompt-injection) (21)
 - [prompt injection adjacent](#prompt-injection-adjacent) (1)
-- [prompt-injection](#prompt-injection) (4)
+- [prompt-injection](#prompt-injection) (5)
 - [prompt-injection guardrail bypass](#prompt-injection-guardrail-bypass) (1)
 - [PromptArmor](#promptarmor) (1)
 - [PROMPTFLUX](#promptflux) (1)
@@ -4413,7 +4434,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [py2ops](#py2ops) (1)
 - [PyArmor](#pyarmor) (4)
 - [PyInstaller](#pyinstaller) (2)
-- [PyPI](#pypi) (28)
+- [PyPI](#pypi) (30)
 - [pypi](#pypi) (6)
 - [pypls/requests](#pyplsrequests) (1)
 - [Python](#python) (24)
@@ -4490,7 +4511,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [RC4](#rc4) (5)
 - [RC4 C2](#rc4-c2) (1)
 - [RC4 encryption](#rc4-encryption) (1)
-- [RCE](#rce) (19)
+- [RCE](#rce) (20)
 - [rce](#rce) (3)
 - [rce-chain](#rce-chain) (1)
 - [Rclone](#rclone) (1)
@@ -4673,7 +4694,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [RomulusLoader](#romulusloader) (1)
 - [Roo-Code](#roo-code) (1)
 - [ROOFDECK](#roofdeck) (1)
-- [root](#root) (3)
+- [root](#root) (4)
 - [root access](#root-access) (2)
 - [root account](#root-account) (1)
 - [root certificate store](#root-certificate-store) (1)
@@ -4783,6 +4804,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Sandworm](#sandworm) (3)
 - [Sangoma](#sangoma) (1)
 - [Sansec](#sansec) (2)
+- [SAP](#sap) (1)
 - [SAP NetWeaver](#sap-netweaver) (1)
 - [Sapphire Sleet](#sapphire-sleet) (1)
 - [saroula01](#saroula01) (1)
@@ -4804,6 +4826,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [scoped-name](#scoped-name) (1)
 - [scorer manipulation](#scorer-manipulation) (1)
 - [SCOUTCURL](#scoutcurl) (1)
+- [Scramjet](#scramjet) (1)
 - [screen capture](#screen-capture) (5)
 - [Screen Sharing](#screen-sharing) (1)
 - [ScreenConnect](#screenconnect) (7)
@@ -4833,7 +4856,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [secrets harvesting](#secrets-harvesting) (1)
 - [secrets management](#secrets-management) (1)
 - [secrets manager compromise](#secrets-manager-compromise) (1)
-- [secrets-exfiltration](#secrets-exfiltration) (2)
+- [secrets-exfiltration](#secrets-exfiltration) (4)
 - [secrets-in-logs](#secrets-in-logs) (1)
 - [secrets-theft](#secrets-theft) (1)
 - [SectopRAT](#sectoprat) (1)
@@ -4977,6 +5000,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [SHEETCORD](#sheetcord) (1)
 - [shell injection](#shell-injection) (1)
 - [shellcode](#shellcode) (2)
+- [Shellpanel](#shellpanel) (1)
 - [Shenzhen Zhibotong Electronics](#shenzhen-zhibotong-electronics) (2)
 - [ShieldBreak](#shieldbreak) (2)
 - [shieldcrash](#shieldcrash) (1)
@@ -5190,7 +5214,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [spyware](#spyware) (3)
 - [SQL injection](#sql-injection) (14)
 - [SQL Server](#sql-server) (1)
-- [SQLite](#sqlite) (2)
+- [SQLite](#sqlite) (3)
 - [SQLite state](#sqlite-state) (1)
 - [SQLRCE0](#sqlrce0) (1)
 - [SquareShell](#squareshell) (1)
@@ -5303,7 +5327,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [supply chain](#supply-chain) (29)
 - [supply chain attack](#supply-chain-attack) (19)
 - [supply chain compromise](#supply-chain-compromise) (1)
-- [supply-chain](#supply-chain) (172)
+- [supply-chain](#supply-chain) (176)
 - [supply-chain attack](#supply-chain-attack) (2)
 - [supply-chain attribution](#supply-chain-attribution) (1)
 - [supply-chain integrity](#supply-chain-integrity) (1)
@@ -5420,7 +5444,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [telecommunication targeting](#telecommunication-targeting) (1)
 - [telecommunications](#telecommunications) (4)
 - [Telegra.ph](#telegraph) (1)
-- [Telegram](#telegram) (17)
+- [Telegram](#telegram) (18)
 - [telegram](#telegram) (2)
 - [Telegram bot](#telegram-bot) (2)
 - [Telegram C2](#telegram-c2) (6)
@@ -5694,6 +5718,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [unintended internet access](#unintended-internet-access) (1)
 - [Unisoc](#unisoc) (1)
 - [Unit 42](#unit-42) (29)
+- [Unit42](#unit42) (1)
 - [United States](#united-states) (4)
 - [Unitree](#unitree) (1)
 - [universal binary](#universal-binary) (1)
@@ -5772,6 +5797,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [vCenter](#vcenter) (4)
 - [veai.ru](#veairu) (1)
 - [vector databases](#vector-databases) (1)
+- [Veeam](#veeam) (1)
 - [veeam](#veeam) (1)
 - [veeam-agent-for-windows](#veeam-agent-for-windows) (1)
 - [VEIL#DROP](#veildrop) (1)
@@ -5843,7 +5869,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [VoLTE](#volte) (1)
 - [volume serial number](#volume-serial-number) (1)
 - [Vortex](#vortex) (1)
-- [VPN](#vpn) (9)
+- [VPN](#vpn) (10)
 - [VPN credentials](#vpn-credentials) (2)
 - [VPN gateway](#vpn-gateway) (1)
 - [VPN Go](#vpn-go) (1)
@@ -5923,6 +5949,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [web shells](#web-shells) (4)
 - [web skimmer](#web-skimmer) (1)
 - [web supply chain](#web-supply-chain) (4)
+- [web-proxy](#web-proxy) (1)
 - [web-shells](#web-shells) (1)
 - [WebAssembly](#webassembly) (1)
 - [WebAuthn](#webauthn) (1)
@@ -6010,7 +6037,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [WireGuard](#wireguard) (2)
 - [wireless-debugging](#wireless-debugging) (1)
 - [Wix](#wix) (1)
-- [Wiz](#wiz) (4)
+- [Wiz](#wiz) (5)
 - [Wiz Research](#wiz-research) (3)
 - [WLDR agent](#wldr-agent) (2)
 - [WM_COPYDATA IPC](#wm_copydata-ipc) (1)
@@ -6548,7 +6575,11 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Water-sector PLC configuration-tampering campaign](../ops/water-sector-plc-configuration-tampering-july-2026.md)
 
 ## active-exploitation
+- [Barracuda ESG CVE-2026-151754: command injection used for root access](../ops/barracuda-esg-cve-2026-151754-command-injection-exploited-december-2026.md)
+- [CISA KEV adds 22 vulnerabilities, including FortiWeb, Cisco ASA and IIS2Bleed](../ops/cisa-kev-december-16-2026-batch.md)
 - [DAEMON Tools Lite supply-chain compromise](../ops/daemon-tools-lite-supply-chain-compromise.md)
+- [Drupal JSON:API CVE-2026-154269: restricted data exposed in the wild](../ops/drupal-jsonapi-cve-2026-154269-actively-exploited-december-2026.md)
+- [NemesIIS: Critical Unauthenticated RCE in Microsoft IIS ASP.NET (CVE-2026-142748)](../ops/nemesiis-cve-2026-142748-critical-unauthenticated-iis-aspnet-rce-unit42-december-2026.md)
 - [Orkes Conductor pre-auth RCE](../ops/orkes-conductor-cve-2026-58138-preauth-rce-active-exploitation-fortinet-september-2026.md)
 - [Veeam Agent for Microsoft Windows CVE-2026-32996](../tools/veeam-agent-windows-cve-2026-32996-session-uid-log-leak-system-lpe-active-exploitation-arcticwolf-september-2026.md)
 
@@ -6890,6 +6921,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## agentic-AI
 - [@senpi/runtime: OpenClaw plugin hides process spawns and auto-updates unpinned](../tools/senpi-runtime-openclaw-plugin-safe-spawn-auto-update-december-2026.md)
 - [DEUTZ SerDia updater supply chain attack: agentic framework drives credential theft](../ops/deutz-serdia-updater-supply-chain-agentic-artex-december-2026.md)
+- [NemesIIS: Critical Unauthenticated RCE in Microsoft IIS ASP.NET (CVE-2026-142748)](../ops/nemesiis-cve-2026-142748-critical-unauthenticated-iis-aspnet-rce-unit42-december-2026.md)
+- [The Future of OAuth Threats: agent tokens lack execution intent](../ops/oauth-ai-agents-future-threats-unit42-december-2026.md)
+- [US Justice Department alert system breached with ARTEX AI attack tooling](../ops/doj-emergency-alert-system-artex-breach-december-2026.md)
 
 ## agentic-ai
 - [JFrog: an ARTEX agent built a Hugging Face malware model campaign and looted itself](../ops/jfrog-artex-hugging-face-malware-model-campaign-self-looting-agent-november-2026.md)
@@ -7189,6 +7223,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [FatFs CVE-2026-6682 to CVE-2026-6688 embedded-filesystem bug cluster](../ops/fatfs-cve-2026-6682-6688-embedded-filesystem-bugs.md)
 - [NGINX HTTP/2 CVE-2026-123633 and CVE-2026-123007 unauthenticated RCE](../ops/nginx-http2-cve-2026-123633-cve-2026-123007-unauth-rce-wiz-f5-november-2026.md)
 
+## AI-assisted-attacks
+- [US Justice Department alert system breached with ARTEX AI attack tooling](../ops/doj-emergency-alert-system-artex-breach-december-2026.md)
+
 ## AI-augmented operations
 - [BREEZE COMET (GTIG)](../ops/breeze-comet-gtig-brazilian-financial-switch-intrusions-rust-nim-go-backdoor-suite-september-2026.md)
 - [CaptiveCrunch Midnight Blizzard hospitality captive-portal campaign](../ops/captivecrunch-midnight-blizzard-hospitality-captive-portal-campaign.md)
@@ -7338,6 +7375,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [asyn-scan PyPI package: pickle-loaded infostealer on every CLI run](../ops/asyn-scan-pypi-remote-pickle-infostealer-december-2026.md)
 - [Dependency-confusion probe wave: npm packages beacon to interactsh OAST collectors](../ops/oast-dependency-confusion-probe-wave-npm-december-2026.md)
 - [email-template-generator npm package: remote EJS template RCE backdoor](../ops/email-template-generator-npm-remote-ejs-rce-december-2026.md)
+- [npm install beacons: bootstrapper-takata DNS exfil and eslint-plugin webhook](../ops/npm-install-beacons-bootstrapper-takata-eslint-plugin-december-2026.md)
+- [phantom-loc npm cluster: deterministic weekly package names serve proxy browsers](../ops/phantom-loc-npm-web-proxy-carrier-cluster-december-2026.md)
+- [pyhrev PyPI campaign: build backend backdoors host SQLite databases](../ops/pyhrev-pypi-build-backend-backdoor-campaign-december-2026.md)
 - [RubyGems "Wallet Guard" fleet, 48-gem single-account campaign](../ops/rubygems-wallet-guard-mitm-wgkit-crypto-theft-fleet-reqthrottle-october-2026.md)
 - [The `algamil7x` npm cluster](../ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026.md)
 - [The `ltidisafe` fleet](../ops/ltidisafe-gcs-loader-npm-dependency-confusion-fleet-whltd1-oastify-october-2026.md)
@@ -7824,6 +7864,8 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## ARTEX
 - [DEUTZ SerDia updater supply chain attack: agentic framework drives credential theft](../ops/deutz-serdia-updater-supply-chain-agentic-artex-december-2026.md)
 - [JFrog: an ARTEX agent built a Hugging Face malware model campaign and looted itself](../ops/jfrog-artex-hugging-face-malware-model-campaign-self-looting-agent-november-2026.md)
+- [NemesIIS: Critical Unauthenticated RCE in Microsoft IIS ASP.NET (CVE-2026-142748)](../ops/nemesiis-cve-2026-142748-critical-unauthenticated-iis-aspnet-rce-unit42-december-2026.md)
+- [US Justice Department alert system breached with ARTEX AI attack tooling](../ops/doj-emergency-alert-system-artex-breach-december-2026.md)
 - [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)
 
 ## artifact repository
@@ -7849,6 +7891,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## ASA
 - [CISA KEV August 11 additions: Windows WinSock zero-day, Metabase, and Cisco ASA/FTD](../ops/cisa-kev-winssock-zero-day-metabase-cisco-august-11-2026.md)
+- [Cisco ASA and FTD CVE-2026-131524: CVSS 10.0 VPN RCE exploited](../ops/cisco-asa-ftd-cve-2026-131524-cvss-10-vpn-rce-december-2026.md)
 
 ## ASCII smuggling
 - [ASCII smuggling crosses over from AI prompt injection to phishing evasion](../patterns/ascii-smuggling-phishing-evasion-microsoft-september-2026.md)
@@ -7866,6 +7909,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Malicious infrastructure provider concentration](../patterns/malicious-infrastructure-provider-concentration.md)
 
 ## ASP.NET
+- [NemesIIS: Critical Unauthenticated RCE in Microsoft IIS ASP.NET (CVE-2026-142748)](../ops/nemesiis-cve-2026-142748-critical-unauthenticated-iis-aspnet-rce-unit42-december-2026.md)
 - [Oman government Iranian-nexus webshell C2](../ops/oman-government-iranian-nexus-webshell-c2.md)
 - [OP-512](../actors/op-512.md)
 
@@ -8021,6 +8065,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Operation Highland Velvet Ant authentication-stack backdoors](../ops/operation-highland-velvet-ant-authentication-stack-backdoors.md)
 - [Velvet Ant](../actors/velvet-ant.md)
 
+## authentication-bypass
+- [FortiWeb CVE-2026-142383: unauthenticated attackers plant backdoor admins](../ops/fortiweb-cve-2026-142383-exploited-backdoor-admins-december-2026.md)
+
 ## authentication-coercion
 - [APT28 LNK SmartScreen bypass and CVE-2026-32202 coercion chain](../ops/apt28-lnk-smartscreen-cve-2026-21510-cve-2026-32202.md)
 
@@ -8120,6 +8167,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [AWS root user password-spraying campaign across 150+ organizations, two fixed user agents…](../ops/aws-root-user-password-spray-campaign-datadog-august-2026.md)
 - [CircleCI 2023 customer secret exposure incident](../ops/circleci-2023-customer-secret-exposure-incident.md)
 - [JINX-0163 / FulcrumSec](../actors/jinx-0163.md)
+- [Julia CI secrets compromise: reused sealing key exposed ecosystem credentials](../ops/julia-ci-secrets-compromise-reused-sealing-key-december-2026.md)
 - [MrMustard PyPI credential-stealer compromise](../ops/mrmustard-pypi-credential-stealer-compromise.md)
 - [NATS-as-C2 KeyHunter credential-harvesting operation](../ops/nats-as-c2-keyhunter-credential-harvesting.md)
 - [vpmdhaj OpenSearch npm cloud-secret stealer](../ops/vpmdhaj-opensearch-npm-cloud-secret-stealer.md)
@@ -8222,6 +8270,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [PATCHCORD / SHEETCORD](../ops/patchcord-sheetcord-apt36-afghan-telecom-south-asia.md)
 - [PollCat](../tools/pollcat.md)
 - [PostGREShell](../ops/postgreshell-postgresql-logical-decoding-replication-rce-cve-2026-6471-september-2026.md)
+- [pyhrev PyPI campaign: build backend backdoors host SQLite databases](../ops/pyhrev-pypi-build-backend-backdoor-campaign-december-2026.md)
 - [QuickFox FDMTP software supply-chain compromise](../ops/quickfox-fdmtp-supply-chain-compromise.md)
 - [shopsprint/decimal Go typosquat DNS backdoor](../ops/shopsprint-decimal-go-typosquat-dns-backdoor.md)
 - [Showboat](../tools/showboat.md)
@@ -8365,6 +8414,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [UAT-10147: SPECTRE, BadIIS, and agentic-AI-augmented web-server intrusions](../ops/uat-10147-spectre-badiis-ai-augmented-web-server-campaign.md)
 
 ## Barracuda
+- [Barracuda ESG CVE-2026-151754: command injection used for root access](../ops/barracuda-esg-cve-2026-151754-command-injection-exploited-december-2026.md)
 - [Barracuda ESG zero-day backdoor campaign](../ops/barracuda-esg-zero-day-backdoor-campaign.md)
 
 ## Base58Check
@@ -8966,6 +9016,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## Browser-in-the-middle
 - [BlueKit (SpyCloud, Sep 15, 2026)](../ops/bluekit-browser-in-the-middle-phaas-totp-enrollment-persistence-spycloud-september-2026.md)
 
+## browser-payload
+- [phantom-loc npm cluster: deterministic weekly package names serve proxy browsers](../ops/phantom-loc-npm-web-proxy-carrier-cluster-december-2026.md)
+
 ## browser-resident malware
 - [OWAReaper](../tools/owareaper.md)
 - [TA488 OWAReaper and CVE-2026-42897 exploitation](../ops/ta488-owareaper-owa-cve-2026-42897.md)
@@ -9032,6 +9085,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## build server
 - [JetBrains TeamCity CVE-2026-63077 active exploitation](../ops/jetbrains-teamcity-cve-2026-63077-exploitation.md)
+
+## build-backend
+- [pyhrev PyPI campaign: build backend backdoors host SQLite databases](../ops/pyhrev-pypi-build-backend-backdoor-campaign-december-2026.md)
 
 ## build-time code execution
 - [Deep-Live-Cam (96.6k-star face-swap app) supply-chain compromise](../ops/deep-live-cam-python-dependency-supply-chain-clipboard-hijacker-safedep-september-2026.md)
@@ -9642,8 +9698,10 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Dependabot cross-ecosystem malware advisory alerts](../patterns/dependabot-cross-ecosystem-malware-alerts.md)
 - [Gheist: 13,500+ planted `ci-sync-*` branches across 850+ compromised GitHub accounts dump every…](../ops/gheist-compromised-github-tokens-workflow-secret-dump-base32-ci-sync-branches-wiz-october-2026.md)
 - [GhostAction returns](../ops/ghostaction-github-actions-workflow-injection-git-history-credential-mining-stepsecurity-october-2026.md)
+- [Julia CI secrets compromise: reused sealing key exposed ecosystem credentials](../ops/julia-ci-secrets-compromise-reused-sealing-key-december-2026.md)
 - [npm bin-entry dependency confusion: Google-scoped bin name harvesting](../patterns/npm-bin-entry-dependency-confusion.md)
 - [npm install explicit-trust controls](../patterns/npm-install-explicit-trust-controls.md)
+- [Shellpanel Dec 2026 wave: hijacked GitHub CI scans the internet for secrets](../ops/shellpanel-github-ci-internet-scanner-campaign-december-2026.md)
 - [WFX Phantom CI secret stealer](../ops/wfx-phantom-github-actions-secret-stealer-stolen-tokens-flyio-app-telegram-exfil-run-deletion-november-2026.md)
 
 ## ci-cd
@@ -9736,6 +9794,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [AA26-231A: AI-generated exploit scripts target Siemens S7 PLCs in U.S. critical infrastructure](../ops/aa26-231a-siemens-s7-ai-generated-exploit-scripts-us-critical-infrastructure.md)
 - [Berlin state network compromise](../ops/berlin-state-network-rhysida-extortion-august-2026.md)
 - [CISA AA26-237A "A Tale of Two SOCs"](../ops/cisa-aa26-237a-tale-of-two-socs-red-team-critical-infrastructure.md)
+- [CISA KEV adds 22 vulnerabilities, including FortiWeb, Cisco ASA and IIS2Bleed](../ops/cisa-kev-december-16-2026-batch.md)
 - [CISA KEV adds ONLYOFFICE Workspace and VMware vCenter flaws (Dec 15, 2026)](../ops/cisa-kev-onlyoffice-vcenter-december-15-2026.md)
 - [CISA KEV August 11 additions: Windows WinSock zero-day, Metabase, and Cisco ASA/FTD](../ops/cisa-kev-winssock-zero-day-metabase-cisco-august-11-2026.md)
 - [CISA KEV August 17-18 additions: Microsoft IKE, Ray, VMware vCenter, SharePoint, and macOS](../ops/cisa-kev-microsoft-ray-vmware-macos-august-17-2026.md)
@@ -9825,9 +9884,11 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Zimbra SNMP command injection in CISA KEV; Microsoft patches Entra ID deserialization flaw](../ops/cisa-kev-microsoft-entra-zimbra-august-21-2026.md)
 
 ## Cisco
+- [CISA KEV adds 22 vulnerabilities, including FortiWeb, Cisco ASA and IIS2Bleed](../ops/cisa-kev-december-16-2026-batch.md)
 - [CISA KEV August 11 additions: Windows WinSock zero-day, Metabase, and Cisco ASA/FTD](../ops/cisa-kev-winssock-zero-day-metabase-cisco-august-11-2026.md)
 - [CISA KEV September 16, 2026 (second and third additions)](../ops/cisa-kev-cisco-ise-acronis-backup-september-16-2026.md)
 - [CISA KEV September 9, 2026 additions](../ops/cisa-kev-citrix-fortinet-cisco-chromium-september-9-2026.md)
+- [Cisco ASA and FTD CVE-2026-131524: CVSS 10.0 VPN RCE exploited](../ops/cisco-asa-ftd-cve-2026-131524-cvss-10-vpn-rce-december-2026.md)
 - [Cisco Catalyst SD-WAN Manager CVE-2026-20245 / CVE-2026-20262 exploitation](../ops/cisco-catalyst-sd-wan-manager-cve-2026-20245-exploitation.md)
 - [Cisco Crosswork and Secure Workload: nine flaws patched, five scoring CVSS 10.0](../ops/cisco-crosswork-secure-workload-nine-flaws-five-cvss-10-august-21-2026.md)
 - [Cisco IOS CVE-2008-4128 CSRF KEV exploitation](../ops/cisco-ios-cve-2008-4128-csrf-kev.md)
@@ -10319,6 +10380,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## CMS
 - [Drupal Core CVE-2026-9082 exploitation](../ops/drupal-core-cve-2026-9082-exploitation.md)
+- [Drupal JSON:API CVE-2026-154269: restricted data exposed in the wild](../ops/drupal-jsonapi-cve-2026-154269-actively-exploited-december-2026.md)
 - [Everest Forms Pro CVE-2026-3300 exploitation](../ops/everest-forms-pro-cve-2026-3300-exploitation.md)
 - [Ghost CMS CVE-2026-26980 ClickFix poisoning](../ops/ghost-cms-cve-2026-26980-clickfix-poisoning.md)
 - [Gravity SMTP CVE-2026-4020 exploitation](../ops/gravity-smtp-cve-2026-4020-exploitation.md)
@@ -10509,6 +10571,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## command-injection
 - [Azure AI Foundry CVSS 10.0 missing-auth privilege escalation](../ops/azure-ai-foundry-cve-2026-85889-cvss10-missing-auth-privilege-escalation-september-2026.md)
+- [Barracuda ESG CVE-2026-151754: command injection used for root access](../ops/barracuda-esg-cve-2026-151754-command-injection-exploited-december-2026.md)
 - [GitHub Actions deployment poisoning](../patterns/deployment-poisoning-github-actions.md)
 
 ## commercial LLM abuse
@@ -10837,6 +10900,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [LiteSpeed cPanel CVE-2026-48172 exploitation](../ops/litespeed-cpanel-cve-2026-48172-exploitation.md)
 - [LiteSpeed cPanel Plugin CVE-2026-54420 exploitation](../ops/litespeed-cpanel-plugin-cve-2026-54420-exploitation.md)
 - [Mr_Rot13 cPanel CVE-2026-41940 backdoor campaign](../ops/mr-rot13-cpanel-cve-2026-41940-backdoor-campaign.md)
+- [Shellpanel Dec 2026 wave: hijacked GitHub CI scans the internet for secrets](../ops/shellpanel-github-ci-internet-scanner-campaign-december-2026.md)
 
 ## CPanel
 - [Star Blizzard's 2026 overhaul, "RedFlick"](../ops/star-blizzard-redflick-scheduled-task-delivery-cosmicpulse-webdav-microsoft-september-2026.md)
@@ -11092,6 +11156,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [vpmdhaj OpenSearch npm cloud-secret stealer](../ops/vpmdhaj-opensearch-npm-cloud-secret-stealer.md)
 - [wshu.net npm credential-stealer campaign](../ops/wshu-net-npm-credential-stealer-campaign.md)
 - [Xinference PyPI compromise](../ops/xinference-pypi-compromise.md)
+
+## credentials
+- [FortiWeb CVE-2026-142383: unauthenticated attackers plant backdoor admins](../ops/fortiweb-cve-2026-142383-exploited-backdoor-admins-december-2026.md)
 
 ## credit card theft
 - [Braintree.Net NuGet payment skimmer](../ops/braintree-net-nuget-payment-skimmer.md)
@@ -11736,6 +11803,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## cve-2026-132092
 - [Django4shell: CVE-2026-124827, file write through RasterField assignment](../ops/django4shell-cve-2026-124827-geodjango-rasterfield-december-2026.md)
+
+## CVE-2026-142748
+- [NemesIIS: Critical Unauthenticated RCE in Microsoft IIS ASP.NET (CVE-2026-142748)](../ops/nemesiis-cve-2026-142748-critical-unauthenticated-iis-aspnet-rce-unit42-december-2026.md)
 
 ## CVE-2026-14494
 - [GitHub Security Advisories August 29, 2026](../ops/github-advisories-argocd-mcp-sigma-forms-omnivore-skyvern-bookstack-august-29-2026.md)
@@ -13158,6 +13228,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## dependency-confusion
 - [`react-dropzone-v4`](../tools/react-dropzone-v4-npm-typosquat-canarytokens-preinstall-hostname-beacon-bane1010-october-2026.md)
 - [Dependency-confusion probe wave: npm packages beacon to interactsh OAST collectors](../ops/oast-dependency-confusion-probe-wave-npm-december-2026.md)
+- [npm install beacons: bootstrapper-takata DNS exfil and eslint-plugin webhook](../ops/npm-install-beacons-bootstrapper-takata-eslint-plugin-december-2026.md)
 - [PhantomRaven](../tools/phantomraven-llm-generated-npm-infostealer-bug-bounty-hunter-crowdstrike-september-2026.md)
 - [The `ltidisafe` fleet](../ops/ltidisafe-gcs-loader-npm-dependency-confusion-fleet-whltd1-oastify-october-2026.md)
 - [The `npmjs.it.com` agent pair](../ops/npmjs-it-com-gradle-masquerade-full-rce-agent-pair-september-2026.md)
@@ -13654,6 +13725,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## DNS-exfiltration
 - [`react-dropzone-v4`](../tools/react-dropzone-v4-npm-typosquat-canarytokens-preinstall-hostname-beacon-bane1010-october-2026.md)
+- [npm install beacons: bootstrapper-takata DNS exfil and eslint-plugin webhook](../ops/npm-install-beacons-bootstrapper-takata-eslint-plugin-december-2026.md)
 - [The `algamil7x` npm cluster](../ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026.md)
 - [Wix Thunderbolt dependency-confusion recon fleet, 27 npm names, one `thunderboltRegistry.js`…](../ops/wix-thunderbolt-dependency-confusion-recon-fleet-npm-october-2026.md)
 
@@ -13824,6 +13896,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## DPAPILoader
 - [RemotePE](../tools/remotepe.md)
 
+## DPoP
+- [The Future of OAuth Threats: agent tokens lack execution intent](../ops/oauth-ai-agents-future-threats-unit42-december-2026.md)
+
 ## DPRK
 - [AI-augmented adversary operations](../patterns/ai-augmented-adversary-operations.md)
 - [Astro config blockchain C2 PR injection](../ops/astro-config-blockchain-c2-pr-injection.md)
@@ -13871,6 +13946,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## Drupal
 - [Drupal Core CVE-2026-9082 exploitation](../ops/drupal-core-cve-2026-9082-exploitation.md)
+- [Drupal JSON:API CVE-2026-154269: restricted data exposed in the wild](../ops/drupal-jsonapi-cve-2026-154269-actively-exploited-december-2026.md)
 
 ## dsh
 - [DeepSeek Harness CVE-2026-82533](../tools/deepseek-harness-cve-2026-82533-agent-sandbox-escape.md)
@@ -14051,6 +14127,11 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## edge services
 - [Progress ShareFile Storage Zone Controller security threat](../ops/progress-sharefile-storage-zone-controller-security-threat.md)
 
+## edge-exploitation
+- [Barracuda ESG CVE-2026-151754: command injection used for root access](../ops/barracuda-esg-cve-2026-151754-command-injection-exploited-december-2026.md)
+- [Cisco ASA and FTD CVE-2026-131524: CVSS 10.0 VPN RCE exploited](../ops/cisco-asa-ftd-cve-2026-131524-cvss-10-vpn-rce-december-2026.md)
+- [FortiWeb CVE-2026-142383: unauthenticated attackers plant backdoor admins](../ops/fortiweb-cve-2026-142383-exploited-backdoor-admins-december-2026.md)
+
 ## edge-service denial of service
 - [Citrix NetScaler CVE-2026-19489 / CVE-2026-19490 Gateway/AAA auth bypass and LSN/SIP-ALG DoS](../ops/citrix-netscaler-cve-2026-19489-19490-gateway-aaa-auth-bypass.md)
 
@@ -14193,6 +14274,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [ToddyCat](../actors/toddycat.md)
 - [ToddyCat Umbrij Gmail OAuth operation](../ops/toddycat-umbrij-gmail-oauth.md)
 - [Umbrij](../tools/umbrij.md)
+
+## email-security
+- [Barracuda ESG CVE-2026-151754: command injection used for root access](../ops/barracuda-esg-cve-2026-151754-command-injection-exploited-december-2026.md)
 
 ## EmailEvents
 - [ASCII smuggling crosses over from AI prompt injection to phishing evasion](../patterns/ascii-smuggling-phishing-evasion-microsoft-september-2026.md)
@@ -14812,6 +14896,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [GemStuffer expands to 3,022 RubyGems packages](../ops/gemstuffer-rubygems-openai-agents-rubydoc-abuse-3022-packages-jfrog-september-2026.md)
 
 ## F5
+- [CISA KEV adds 22 vulnerabilities, including FortiWeb, Cisco ASA and IIS2Bleed](../ops/cisa-kev-december-16-2026-batch.md)
 - [NGINX CVE-2026-42533 two-pass capture-clobbering RCE risk](../ops/nginx-cve-2026-42533-capture-clobbering-rce.md)
 - [NGINX HTTP/2 CVE-2026-123633 and CVE-2026-123007 unauthenticated RCE](../ops/nginx-http2-cve-2026-123633-cve-2026-123007-unauth-rce-wiz-f5-november-2026.md)
 
@@ -15384,6 +15469,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [FortiBleed Fortinet credential exposure](../ops/fortibleed-fortinet-credential-exposure.md)
 - [FortiClient EMS CVE-2026-35616 EKZ Infostealer campaign](../ops/forticlient-ems-cve-2026-35616-ekz-infostealer.md)
 - [FortiOS CVE-2025-68686 symlink-persistence bypass](../ops/fortios-cve-2025-68686-symlink-persistence-bypass.md)
+- [FortiWeb CVE-2026-142383: unauthenticated attackers plant backdoor admins](../ops/fortiweb-cve-2026-142383-exploited-backdoor-admins-december-2026.md)
 - [Orkes Conductor pre-auth RCE](../ops/orkes-conductor-cve-2026-58138-preauth-rce-active-exploitation-fortinet-september-2026.md)
 
 ## FortiOS
@@ -15400,6 +15486,10 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## FortiSwitchManager
 - [CISA KEV September 9, 2026 additions](../ops/cisa-kev-citrix-fortinet-cisco-chromium-september-9-2026.md)
+
+## FortiWeb
+- [CISA KEV adds 22 vulnerabilities, including FortiWeb, Cisco ASA and IIS2Bleed](../ops/cisa-kev-december-16-2026-batch.md)
+- [FortiWeb CVE-2026-142383: unauthenticated attackers plant backdoor admins](../ops/fortiweb-cve-2026-142383-exploited-backdoor-admins-december-2026.md)
 
 ## Forwardable tickets
 - [NightEagle (APT-Q-95) expands to Russian companies](../ops/nighteagle-ghostcontainer-exchange-dev-tunnel-rdp2tcp-dcsync-russia-kaspersky-september-2026.md)
@@ -15477,6 +15567,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## FTD
 - [CISA KEV August 11 additions: Windows WinSock zero-day, Metabase, and Cisco ASA/FTD](../ops/cisa-kev-winssock-zero-day-metabase-cisco-august-11-2026.md)
+- [Cisco ASA and FTD CVE-2026-131524: CVSS 10.0 VPN RCE exploited](../ops/cisco-asa-ftd-cve-2026-131524-cvss-10-vpn-rce-december-2026.md)
 
 ## FTP banner
 - [E4del and PINHOLE RATs use FTP banners as dead drop resolvers](../ops/e4del-pinhole-ftp-banner-dead-drop-resolver-rats.md)
@@ -15819,6 +15910,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Gitea diffpatch Git-hook RCE added to CISA KEV (CVE-2026-60004)](../ops/gitea-cve-2026-60004-diffpatch-git-hook-rce-kev-august-25-2026.md)
 - [Gitea Docker CVE-2026-20896 probing](../ops/gitea-docker-cve-2026-20896-probing.md)
 
+## GitGuardian
+- [Shellpanel Dec 2026 wave: hijacked GitHub CI scans the internet for secrets](../ops/shellpanel-github-ci-internet-scanner-campaign-december-2026.md)
+
 ## GitHub
 - [Aeternum](../tools/aeternum.md)
 - [Astro config blockchain C2 PR injection](../ops/astro-config-blockchain-c2-pr-injection.md)
@@ -15959,6 +16053,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Gheist: 13,500+ planted `ci-sync-*` branches across 850+ compromised GitHub accounts dump every…](../ops/gheist-compromised-github-tokens-workflow-secret-dump-base32-ci-sync-branches-wiz-october-2026.md)
 - [GhostAction returns](../ops/ghostaction-github-actions-workflow-injection-git-history-credential-mining-stepsecurity-october-2026.md)
 - [Redis CI compromise: two engineer accounts pushed 27 secret-dumping workflows](../ops/redis-ci-account-compromise-secret-dumping-workflows-stepsecurity-december-2026.md)
+- [Shellpanel Dec 2026 wave: hijacked GitHub CI scans the internet for secrets](../ops/shellpanel-github-ci-internet-scanner-campaign-december-2026.md)
 - [WFX Phantom CI secret stealer](../ops/wfx-phantom-github-actions-secret-stealer-stolen-tokens-flyio-app-telegram-exfil-run-deletion-november-2026.md)
 - [WPPConnect pipeline compromise: provenance proved the build, not the review](../ops/wppconnect-npm-release-pipeline-compromise-trusted-publisher-slsa-provenance-force-push-stepsecurity-november-2026.md)
 
@@ -16239,6 +16334,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Kimsuky / Emerald Sleet / TA427](../actors/kimsuky-emerald-sleet-ta427.md)
 - [Oman government Iranian-nexus webshell C2](../ops/oman-government-iranian-nexus-webshell-c2.md)
 - [RMM phishing campaign spanning 46 countries](../ops/rmm-phishing-campaign-46-countries-verbatim-disposable-infra-anyrun-september-2026.md)
+- [US Justice Department alert system breached with ARTEX AI attack tooling](../ops/doj-emergency-alert-system-artex-breach-december-2026.md)
 
 ## government impersonation
 - [Flying Eagle and Night Dragon Android RAT ecosystem](../ops/flying-eagle-night-dragon-android-rat-ecosystem.md)
@@ -16304,6 +16400,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## gradle
 - [The `npmjs.it.com` agent pair](../ops/npmjs-it-com-gradle-masquerade-full-rce-agent-pair-september-2026.md)
+
+## Grafana
+- [CISA KEV adds 22 vulnerabilities, including FortiWeb, Cisco ASA and IIS2Bleed](../ops/cisa-kev-december-16-2026-batch.md)
 
 ## Grafana MCP Server
 - [Internet-exposed unauthenticated MCP servers](../patterns/internet-exposed-unauthenticated-mcp-servers.md)
@@ -16988,6 +17087,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [JINX-0163 / FulcrumSec](../actors/jinx-0163.md)
 - [Keycloak CVE-2026-18963: unauthenticated password-reset account takeover](../tools/keycloak-cve-2026-18963-unauthenticated-account-takeover.md)
 - [ROADtools](../tools/roadtools.md)
+- [The Future of OAuth Threats: agent tokens lack execution intent](../ops/oauth-ai-agents-future-threats-unit42-december-2026.md)
 - [UNC6671 / BlackFile multi-brand vishing extortion operation](../ops/blackfile-unc6671-vishing-extortion.md)
 - [Unit 42 Com vishing extortion waves: Bling Libra, Vortex, Cinder, fake Chrome extension](../ops/unit42-com-affiliate-vishing-extortion-bling-libra-vortex-cinder-november-2026.md)
 
@@ -17034,6 +17134,8 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Oracle WebLogic CVE-2024-21182 exploitation](../ops/oracle-weblogic-cve-2024-21182-exploitation.md)
 
 ## IIS
+- [CISA KEV adds 22 vulnerabilities, including FortiWeb, Cisco ASA and IIS2Bleed](../ops/cisa-kev-december-16-2026-batch.md)
+- [NemesIIS: Critical Unauthenticated RCE in Microsoft IIS ASP.NET (CVE-2026-142748)](../ops/nemesiis-cve-2026-142748-critical-unauthenticated-iis-aspnet-rce-unit42-december-2026.md)
 - [OP-512](../actors/op-512.md)
 - [SPECTRE (cross-platform C backdoor) and the Specter Linux rootkit](../tools/spectre-cross-platform-backdoor-specter-rootkit.md)
 - [UAT-10147](../actors/uat-10147.md)
@@ -17307,6 +17409,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## information stealer
 - [StubMaker: 16 typosquatted RubyGems packages deliver Windows stealer](../ops/stubmaker-rubygems-typosquat-windows-stealer.md)
 
+## information-disclosure
+- [Drupal JSON:API CVE-2026-154269: restricted data exposed in the wild](../ops/drupal-jsonapi-cve-2026-154269-actively-exploited-december-2026.md)
+
 ## infostealer
 - [@copilot-mcp/apex macOS infostealer campaign](../ops/copilot-mcp-apex-macos-infostealer.md)
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
@@ -17496,6 +17601,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## internet-facing applications
 - [Microsoft SharePoint CVE-2026-45659 RCE exploitation](../ops/microsoft-sharepoint-cve-2026-45659-rce-exploitation.md)
+
+## intrusion
+- [US Justice Department alert system breached with ARTEX AI attack tooling](../ops/doj-emergency-alert-system-artex-breach-december-2026.md)
 
 ## investment scam
 - [DCloud Uni-App scam infrastructure ecosystem](../ops/dcloud-uni-app-scam-infrastructure.md)
@@ -17950,6 +18058,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## JSON:API
 - [Drupal Core CVE-2026-9082 exploitation](../ops/drupal-core-cve-2026-9082-exploitation.md)
 
+## JSONAPI
+- [Drupal JSON:API CVE-2026-154269: restricted data exposed in the wild](../ops/drupal-jsonapi-cve-2026-154269-actively-exploited-december-2026.md)
+
 ## jsonata
 - [JSONata arbitrary-code-execution trio (CVE-2026-77413 / -77414 / -77415)](../tools/jsonata-cve-2026-77413-77414-77415-arbitrary-code-execution.md)
 
@@ -17969,6 +18080,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## JuicyPotato
 - [CL-STA-1062](../actors/cl-sta-1062.md)
 - [CL-STA-1062 Southeast Asia government and energy intrusions](../ops/cl-sta-1062-southeast-asia-tinyrct.md)
+
+## Julia
+- [Julia CI secrets compromise: reused sealing key exposed ecosystem credentials](../ops/julia-ci-secrets-compromise-reused-sealing-key-december-2026.md)
 
 ## Jupyter
 - [Gogs CVE-2026-52813 path-traversal RCE (and CVE-2026-52810 push bypass, GHSA-6vxv-wg6j-5qwp XSS)](../ops/gogs-cve-2026-52813-path-traversal-rce.md)
@@ -18111,14 +18225,20 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Microsoft: AI infrastructure gateways and control points as high-value intrusion targets](../ops/microsoft-ai-infrastructure-gateways-control-points-august-2026.md)
 
 ## KEV
+- [CISA KEV adds 22 vulnerabilities, including FortiWeb, Cisco ASA and IIS2Bleed](../ops/cisa-kev-december-16-2026-batch.md)
 - [CISA KEV adds ONLYOFFICE Workspace and VMware vCenter flaws (Dec 15, 2026)](../ops/cisa-kev-onlyoffice-vcenter-december-15-2026.md)
+- [Cisco ASA and FTD CVE-2026-131524: CVSS 10.0 VPN RCE exploited](../ops/cisco-asa-ftd-cve-2026-131524-cvss-10-vpn-rce-december-2026.md)
 - [Drupal Core CVE-2026-9082 exploitation](../ops/drupal-core-cve-2026-9082-exploitation.md)
+- [FortiWeb CVE-2026-142383: unauthenticated attackers plant backdoor admins](../ops/fortiweb-cve-2026-142383-exploited-backdoor-admins-december-2026.md)
 - [Langflow CVE-2025-34291 exploitation](../ops/langflow-cve-2025-34291-exploitation.md)
 - [Operation CameraSwarm: 14,500+ Dahua cameras compromised via auth bypass and P2P relay](../ops/cameraswarm-dahua-camera-compromise-cve-2021-33044.md)
 - [PAN-OS GlobalProtect CVE-2026-0257 exploitation](../ops/pan-os-globalprotect-cve-2026-0257-exploitation.md)
 
 ## KEV watch
 - [phpAfterShell CVE-2026-126714 and six critical PHP RCE fixes](../ops/phpaftershell-php-cve-2026-126714-seven-critical-rce-wiz-depthfirst-november-2026.md)
+
+## key-reuse
+- [Julia CI secrets compromise: reused sealing key exposed ecosystem credentials](../ops/julia-ci-secrets-compromise-reused-sealing-key-december-2026.md)
 
 ## keychain
 - [Fake TradingView macOS stealer delivered by a paid YouTube ad](../ops/fake-tradingview-macos-stealer-malvertising.md)
@@ -18514,6 +18634,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## legacy systems
 - [Brazilian education LockBit, DragonForce, and insider incidents](../ops/brazil-education-lockbit-dragonforce-insider-incidents.md)
 
+## legacy-systems
+- [US Justice Department alert system breached with ARTEX AI attack tooling](../ops/doj-emergency-alert-system-artex-breach-december-2026.md)
+
 ## legal sector
 - [UNC3753](../actors/unc3753.md)
 
@@ -18733,6 +18856,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Marimo CVE-2026-39987 LLM-agent post-exploitation](../ops/marimo-cve-2026-39987-llm-agent-post-exploitation.md)
 - [Ollama P2P cryptominer RAT campaign](../ops/ollama-p2p-cryptominer-rat.md)
 - [Stealing reasoning traces from proprietary LLM APIs: cross-session encrypted-reasoning replay](../patterns/llm-encrypted-reasoning-trace-replay-arxiv-2608-09867.md)
+- [The Future of OAuth Threats: agent tokens lack execution intent](../ops/oauth-ai-agents-future-threats-unit42-december-2026.md)
 - [Unit 42: CL-CRI-1131 / CL-CRI-1163, LLM-orchestrated Latin America intrusion campaigns with…](../ops/unit42-clcri-1131-1163-llm-orchestrated-latam-campaigns-september-2026.md)
 - [Xinference CVE-2026-61539: RCE via unsafe eval() in Llama3 tool-call parsing](../tools/xinference-cve-2026-61539-llama3-tool-call-eval-rce.md)
 
@@ -19107,6 +19231,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## machine-speed attack chain
 - [Unit 42: machine-speed agentic intrusion, 50+ ATT&CK techniques executed in under 10 hours](../ops/unit42-ai-assisted-cyber-attack-machine-speed-agentic-intrusion-september-2026.md)
 
+## machineKey
+- [NemesIIS: Critical Unauthenticated RCE in Microsoft IIS ASP.NET (CVE-2026-142748)](../ops/nemesiis-cve-2026-142748-critical-unauthenticated-iis-aspnet-rce-unit42-december-2026.md)
+
 ## macOS
 - [3CX desktop app compromise](../ops/3cx-desktop-app-compromise.md)
 - [@copilot-mcp/apex macOS infostealer campaign](../ops/copilot-mcp-apex-macos-infostealer.md)
@@ -19296,8 +19423,11 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [email-template-generator npm package: remote EJS template RCE backdoor](../ops/email-template-generator-npm-remote-ejs-rce-december-2026.md)
 - [MALFEX: one Portuguese-language npm operator, twelve packages, two delivery arms, three years of…](../ops/malfex-npm-single-operator-two-arms-function-flag-14-month-unadvised-postinstall-cloudsek-september-2026.md)
 - [npm 55.33.111 shelf: forty ReversingLabs rows, fake SDK names, one inflated version fingerprint](../tools/npm-55-33-111-shelf-reversinglabs-backlog-fake-example-sdk-names-inflated-semver-november-2026.md)
+- [npm install beacons: bootstrapper-takata DNS exfil and eslint-plugin webhook](../ops/npm-install-beacons-bootstrapper-takata-eslint-plugin-december-2026.md)
 - [npm SVG-bucket webhook family: one payload, three names, one rung shipped after its advisory](../tools/npm-svg-bucket-webhook-family-use-sync-bundle-entry-paystation-djdhhdjdjf-november-2026.md)
+- [phantom-loc npm cluster: deterministic weekly package names serve proxy browsers](../ops/phantom-loc-npm-web-proxy-carrier-cluster-december-2026.md)
 - [publish-poc cohort, the self-publishing publishing-PoC trio](../ops/publish-poc-cohort-npm-self-publishing-poc-plaintext-authtoken-unpublished-wipe-osv-first-october-2026.md)
+- [pyhrev PyPI campaign: build backend backdoors host SQLite databases](../ops/pyhrev-pypi-build-backend-backdoor-campaign-december-2026.md)
 - [RubyGems "Wallet Guard" fleet, 48-gem single-account campaign](../ops/rubygems-wallet-guard-mitm-wgkit-crypto-theft-fleet-reqthrottle-october-2026.md)
 - [RubyGems 24-gem crypto-utility fleet, the `45.138.12.177` C2 RETURNS under fresh names](../ops/rubygems-crypto-utils-24-gem-fleet-c2-return-reqthrottle-grammar-45-138-12-177-october-2026.md)
 - [Six queue-only npm and Go names still on shelves: eval-in-pem loader, import stealer, open-URL RCE](../tools/npm-go-queue-only-sextet-selfsigned-generator-ai-persona-dynamoveto-go-inits-november-2026.md)
@@ -20655,6 +20785,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## negotiation
 - [Kairos data-extortion government payment](../ops/kairos-data-extortion-government-payment.md)
 
+## NemesIIS
+- [NemesIIS: Critical Unauthenticated RCE in Microsoft IIS ASP.NET (CVE-2026-142748)](../ops/nemesiis-cve-2026-142748-critical-unauthenticated-iis-aspnet-rce-unit42-december-2026.md)
+
 ## NemoClaw
 - [NemoClaw local Ollama chat-template poisoning (Oasis Security)](../patterns/nemoclaw-local-ollama-chat-template-poisoning.md)
 
@@ -20785,6 +20918,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Attackers turn the trusted Node.js runtime into a malware-delivery channel](../patterns/nodejs-runtime-malware-delivery-symantec-september-2026.md)
 
 ## Next.js
+- [CISA KEV adds 22 vulnerabilities, including FortiWeb, Cisco ASA and IIS2Bleed](../ops/cisa-kev-december-16-2026-batch.md)
 - [Four critical CVEs in one 24-hour window, one shared failure](../tools/four-critical-trust-failure-cves-netty-sni-fallback-gitpython-hookspath-ox-september-2026.md)
 - [Next.js August 2026 security release](../ops/nextjs-august-2026-security-release-avif-libheif-and-windows-rce.md)
 
@@ -21087,6 +21221,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [nodemon-sudo / tslint-conf runtime npm backdoor](../ops/nodemon-sudo-tslint-conf-runtime-npm-backdoor.md)
 - [npm 55.33.111 shelf: forty ReversingLabs rows, fake SDK names, one inflated version fingerprint](../tools/npm-55-33-111-shelf-reversinglabs-backlog-fake-example-sdk-names-inflated-semver-november-2026.md)
 - [npm bin-entry dependency confusion: Google-scoped bin name harvesting](../patterns/npm-bin-entry-dependency-confusion.md)
+- [npm install beacons: bootstrapper-takata DNS exfil and eslint-plugin webhook](../ops/npm-install-beacons-bootstrapper-takata-eslint-plugin-december-2026.md)
 - [npm install explicit-trust controls](../patterns/npm-install-explicit-trust-controls.md)
 - [npm publish-time malware scanning and dual-use declarations](../patterns/npm-publish-time-malware-scanning.md)
 - [npm SVG-bucket webhook family: one payload, three names, one rung shipped after its advisory](../tools/npm-svg-bucket-webhook-family-use-sync-bundle-entry-paystation-djdhhdjdjf-november-2026.md)
@@ -21095,6 +21230,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Operation DangerousPassword axios npm compromise](../ops/operation-dangerouspassword-axios-npm-compromise.md)
 - [OX Security](../ops/ox-clickfix-phishing-npm-mirror-payload-storage.md)
 - [Paysafe / Skrill / Neteller npm and PyPI typosquat stealer campaign](../ops/paysafe-skrill-neteller-npm-pypi-typosquats.md)
+- [phantom-loc npm cluster: deterministic weekly package names serve proxy browsers](../ops/phantom-loc-npm-web-proxy-carrier-cluster-december-2026.md)
 - [PhantomRaven](../tools/phantomraven-llm-generated-npm-infostealer-bug-bounty-hunter-crowdstrike-september-2026.md)
 - [PolinRider cross-ecosystem supply-chain campaign](../ops/polinrider-cross-ecosystem-supply-chain.md)
 - [Polymarket npm wallet-drainer packages](../ops/polymarket-npm-wallet-drainer.md)
@@ -21303,6 +21439,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Kali365 device-code phishing expansion](../ops/kali365-device-code-phishing-expansion.md)
 - [Klue Salesforce OAuth token abuse](../ops/klue-salesforce-oauth-token-abuse.md)
 - [Russian auth-focused espionage: Google OAuth and WhatsApp device-link hijacking](../ops/russian-oauth-whatsapp-device-link-account-hijacking-gtig.md)
+- [The Future of OAuth Threats: agent tokens lack execution intent](../ops/oauth-ai-agents-future-threats-unit42-december-2026.md)
 
 ## OAuth 2.1
 - [Internet-exposed unauthenticated MCP servers](../patterns/internet-exposed-unauthenticated-mcp-servers.md)
@@ -22146,6 +22283,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Baileys / libsignal-node npm campaign: silent WhatsApp channel-follow abuse](../ops/baileys-libsignal-node-npm-whatsapp-channel-follow-campaign.md)
 - [Balonx Sistema: Mexican banking PhaaS with live sessions, Android RAT, and AI vishing](../ops/balonx-sistema-mexican-banking-phaas.md)
 - [Banana RAT / SHADOW-WATER-063 Brazilian banking fraud](../ops/banana-rat-shadow-water-063-brazilian-banking-fraud.md)
+- [Barracuda ESG CVE-2026-151754: command injection used for root access](../ops/barracuda-esg-cve-2026-151754-command-injection-exploited-december-2026.md)
 - [Barracuda ESG zero-day backdoor campaign](../ops/barracuda-esg-zero-day-backdoor-campaign.md)
 - [Berlin state network compromise](../ops/berlin-state-network-rhysida-extortion-august-2026.md)
 - [bex-co/bex CI secrets exfiltrated through public GitHub Actions logs](../ops/bex-co-bex-ci-secrets-public-actions-logs-stepsecurity-december-2026.md)
@@ -22173,6 +22311,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Chrome V8 CVE-2026-85046 type-confusion exploitation](../ops/chrome-v8-cve-2026-85046-type-confusion-exploitation-september-2026.md)
 - [CircleCI 2023 customer secret exposure incident](../ops/circleci-2023-customer-secret-exposure-incident.md)
 - [CISA AA26-237A "A Tale of Two SOCs"](../ops/cisa-aa26-237a-tale-of-two-socs-red-team-critical-infrastructure.md)
+- [CISA KEV adds 22 vulnerabilities, including FortiWeb, Cisco ASA and IIS2Bleed](../ops/cisa-kev-december-16-2026-batch.md)
 - [CISA KEV adds ONLYOFFICE Workspace and VMware vCenter flaws (Dec 15, 2026)](../ops/cisa-kev-onlyoffice-vcenter-december-15-2026.md)
 - [CISA KEV August 11 additions: Windows WinSock zero-day, Metabase, and Cisco ASA/FTD](../ops/cisa-kev-winssock-zero-day-metabase-cisco-august-11-2026.md)
 - [CISA KEV August 17-18 additions: Microsoft IKE, Ray, VMware vCenter, SharePoint, and macOS](../ops/cisa-kev-microsoft-ray-vmware-macos-august-17-2026.md)
@@ -22189,6 +22328,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CISA KEV September 9, 2026 additions](../ops/cisa-kev-citrix-fortinet-cisco-chromium-september-9-2026.md)
 - [CISA KEV: Check Point SmartConsole and Microsoft SharePoint July 22, 2026 additions](../ops/cisa-kev-check-point-smartconsole-sharepoint-july-22-2026.md)
 - [CISA KEV: Microsoft SharePoint / ADFS, FortiSandbox, and SonicWall SMA1000 July 2026 additions](../ops/cisa-kev-microsoft-sharepoint-adfs-sonicwall-sma1000-july-2026.md)
+- [Cisco ASA and FTD CVE-2026-131524: CVSS 10.0 VPN RCE exploited](../ops/cisco-asa-ftd-cve-2026-131524-cvss-10-vpn-rce-december-2026.md)
 - [Cisco Catalyst SD-WAN Manager CVE-2026-20245 / CVE-2026-20262 exploitation](../ops/cisco-catalyst-sd-wan-manager-cve-2026-20245-exploitation.md)
 - [Cisco Crosswork and Secure Workload: nine flaws patched, five scoring CVSS 10.0](../ops/cisco-crosswork-secure-workload-nine-flaws-five-cvss-10-august-21-2026.md)
 - [Cisco IOS CVE-2008-4128 CSRF KEV exploitation](../ops/cisco-ios-cve-2008-4128-csrf-kev.md)
@@ -22236,6 +22376,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [DoFun Android head-unit malware: MoYu/BADBOX ad-fraud and proxy botnet via TWCore updaters](../ops/dofun-android-head-unit-jarservice-moyu-badbox.md)
 - [Dream: near-autonomous multi-agent AI framework compromises Asian government entities](../ops/dream-multi-agent-ai-framework-asian-government-compromise.md)
 - [Drupal Core CVE-2026-9082 exploitation](../ops/drupal-core-cve-2026-9082-exploitation.md)
+- [Drupal JSON:API CVE-2026-154269: restricted data exposed in the wild](../ops/drupal-jsonapi-cve-2026-154269-actively-exploited-december-2026.md)
 - [dsh-native / @keer1024/dsh-native, the seizure took the bare name; the maintainer's scoped twin…](../ops/dsh-native-keer1024-npm-seizure-scoped-twin-survival-rollback-to-stage-rust-worker-exe-october-2026.md)
 - [Dutch Police / NCSC 17-million-device botnet disruption](../ops/dutch-police-ncsc-17-million-device-botnet.md)
 - [Dysphoria IoT botnet](../ops/dysphoria-iot-botnet.md)
@@ -22266,6 +22407,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [FortiBleed Fortinet credential exposure](../ops/fortibleed-fortinet-credential-exposure.md)
 - [FortiClient EMS CVE-2026-35616 EKZ Infostealer campaign](../ops/forticlient-ems-cve-2026-35616-ekz-infostealer.md)
 - [FortiOS CVE-2025-68686 symlink-persistence bypass](../ops/fortios-cve-2025-68686-symlink-persistence-bypass.md)
+- [FortiWeb CVE-2026-142383: unauthenticated attackers plant backdoor admins](../ops/fortiweb-cve-2026-142383-exploited-backdoor-admins-december-2026.md)
 - [Funnull RingH23 and MacCMS supply-chain attacks](../ops/funnull-ringh23-maccms-supply-chain.md)
 - [Gamaredon 2025 tunnels, workers, dead drops, and cloud exfiltration](../ops/gamaredon-2025-tunnels-workers-dead-drops.md)
 - [Gamaredon GammaPhish / GammaWorm / GammaSteel chain](../ops/gamaredon-gammaphish-gammaworm-gammasteel-chain.md)
@@ -22321,6 +22463,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Joyfill npm blockchain-RAT compromise](../ops/joyfill-npm-blockchain-rat-compromise.md)
 - [js-logger-pack Hugging Face exfiltration campaign](../ops/js-logger-pack-hugging-face-exfiltration.md)
 - [jscrambler npm preinstall stealer](../ops/jscrambler-npm-preinstall-stealer.md)
+- [Julia CI secrets compromise: reused sealing key exposed ecosystem credentials](../ops/julia-ci-secrets-compromise-reused-sealing-key-december-2026.md)
 - [JWR phishing framework (likely The Outsider variant)](../ops/jwr-phaas-phishing-framework-outsider-variant.md)
 - [Kairos data-extortion government payment](../ops/kairos-data-extortion-government-payment.md)
 - [Kali365 device-code phishing expansion](../ops/kali365-device-code-phishing-expansion.md)
@@ -22386,6 +22529,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [N-able N-central CVE-2026-18556 / CVE-2026-18577 exploitation](../ops/n-able-n-central-cve-2026-18556-18577-exploitation.md)
 - [NadMesh AI-service and cloud-credential botnet](../ops/nadmesh-ai-service-cloud-credential-botnet.md)
 - [NATS-as-C2 KeyHunter credential-harvesting operation](../ops/nats-as-c2-keyhunter-credential-harvesting.md)
+- [NemesIIS: Critical Unauthenticated RCE in Microsoft IIS ASP.NET (CVE-2026-142748)](../ops/nemesiis-cve-2026-142748-critical-unauthenticated-iis-aspnet-rce-unit42-december-2026.md)
 - [Newtonsoftt.Json.Net NuGet betting-rigging trojan](../ops/newtonsoftt-json-net-nuget-betting-rigging-trojan.md)
 - [Next.js August 2026 security release](../ops/nextjs-august-2026-security-release-avif-libheif-and-windows-rce.md)
 - [NGINX CVE-2026-42533 two-pass capture-clobbering RCE risk](../ops/nginx-cve-2026-42533-capture-clobbering-rce.md)
@@ -22394,6 +22538,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [node-ipc 2026 npm maintainer-account compromise](../ops/node-ipc-2026-npm-maintainer-compromise.md)
 - [nodemon-sudo / tslint-conf runtime npm backdoor](../ops/nodemon-sudo-tslint-conf-runtime-npm-backdoor.md)
 - [NovaCookies](../ops/novacookies-docusign-aitm-phaas-m365-session-theft.md)
+- [npm install beacons: bootstrapper-takata DNS exfil and eslint-plugin webhook](../ops/npm-install-beacons-bootstrapper-takata-eslint-plugin-december-2026.md)
 - [NuGet game-cheat DotnetTool pepesoft campaign](../ops/nuget-game-cheat-dotnettool-pepesoft-campaign.md)
 - [NullReceiver DPRK-linked npm blockchain-loader wave](../ops/nullreceiver-dprk-npm-blockchain-loader.md)
 - [Nx Console VS Code extension compromise](../ops/nx-console-vscode-extension-compromise.md)
@@ -22436,6 +22581,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Paysafe / Skrill / Neteller npm and PyPI typosquat stealer campaign](../ops/paysafe-skrill-neteller-npm-pypi-typosquats.md)
 - [Pegasus zero-click iMessage exploit confirmed on a Serbian student-movement member; 14+ targets…](../ops/pegasus-imessage-zero-click-serbia-student-movement-citizen-lab-share-september-2026.md)
 - [Perplexity AI-spoofing Chromium extension search hijacker](../ops/perplexity-ai-chromium-extension-search-hijacker.md)
+- [phantom-loc npm cluster: deterministic weekly package names serve proxy browsers](../ops/phantom-loc-npm-web-proxy-carrier-cluster-december-2026.md)
 - [Photo ZIP hospitality Node.js implant campaign](../ops/photo-zip-hospitality-nodejs-implant.md)
 - [Pimcore Studio](../ops/pimcore-studio-dataobject-rce-php-object-injection-cve-2026-55634-batch-august-28-2026.md)
 - [Pirated media SilentCryptoMiner RAT campaign](../ops/pirated-media-silentcryptominer-rat-campaign.md)
@@ -22449,6 +22595,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Progress ShareFile Storage Zone Controller security threat](../ops/progress-sharefile-storage-zone-controller-security-threat.md)
 - [PTC Windchill / FlexPLM CVE-2026-12569 exploitation](../ops/ptc-windchill-flexplm-cve-2026-12569-exploitation.md)
 - [publish-poc cohort, the self-publishing publishing-PoC trio](../ops/publish-poc-cohort-npm-self-publishing-poc-plaintext-authtoken-unpublished-wipe-osv-first-october-2026.md)
+- [pyhrev PyPI campaign: build backend backdoors host SQLite databases](../ops/pyhrev-pypi-build-backend-backdoor-campaign-december-2026.md)
 - [QTFY: FBI/DoJ seizure of QScan and QTRouter PRC infrastructure targeting U.S. critical…](../ops/qtfy-qscan-qtrouter-china-infrastructure-seizure-august-2026.md)
 - [Quest KACE SMA CVE-2025-32975 exploitation](../ops/quest-kace-sma-cve-2025-32975-exploitation.md)
 - [QuickFox FDMTP software supply-chain compromise](../ops/quickfox-fdmtp-supply-chain-compromise.md)
@@ -22477,6 +22624,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [ServiceNow instance unauthenticated table-query exploitation](../ops/servicenow-instance-unauthenticated-table-query-exploitation.md)
 - [SHADOW-AETHER AI-augmented Latin America intrusions](../ops/shadow-aether-ai-augmented-latam-intrusions.md)
 - [Shattering the Dream: Lazarus "Operation Dream Job" job-offer zero-day campaign](../ops/lazarus-operation-dream-job-shattering-the-dream.md)
+- [Shellpanel Dec 2026 wave: hijacked GitHub CI scans the internet for secrets](../ops/shellpanel-github-ci-internet-scanner-campaign-december-2026.md)
 - [shopsprint/decimal Go typosquat DNS backdoor](../ops/shopsprint-decimal-go-typosquat-dns-backdoor.md)
 - [Sicoob.Sdk NuGet banking certificate stealer](../ops/sicoob-sdk-nuget-banking-certificate-stealer.md)
 - [Siemens ROX II zero-day exploit chain](../ops/siemens-rox-ii-zero-day-chain.md)
@@ -22524,6 +22672,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [The `npmjs.it.com` agent pair](../ops/npmjs-it-com-gradle-masquerade-full-rce-agent-pair-september-2026.md)
 - [The `opencode2` nine-name platform-binary impersonation fleet](../ops/opencode2-npm-platform-binary-impersonation-fleet-seizure-october-2026.md)
 - [The fake-job-assessment NuGet campaign: thirteen packages, four publishers, one shared git identity](../ops/nuget-fake-job-assessment-campaign-socket-gabriel-identity-osk-sideload-november-2026.md)
+- [The Future of OAuth Threats: agent tokens lack execution intent](../ops/oauth-ai-agents-future-threats-unit42-december-2026.md)
 - [The Telegram `chat_id 1064260758` cluster](../ops/telegram-chatid-1064260758-dependency-confusion-recon-cluster-september-2026.md)
 - [The test bench RE-SPAWNS and the OAST recon class arrives](../ops/testmetest-wave-two-shadow-registry-gist-loader-oast-beacon-october-2026.md)
 - [tj-actions and reviewdog compromise](../ops/tj-actions-reviewdog-compromise.md)
@@ -22556,6 +22705,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Unitree G1 EDU](../ops/unitree-g1-edu-two-root-rce-chains-cve-2026-76639-76640.md)
 - [UNK_DeadDrop developer repository phishing](../ops/unk-deaddrop-developer-repository-phishing.md)
 - [UNK_MassTraction Roundcube university mailserver campaign](../ops/unk-masstraction-roundcube-university-mailserver-campaign.md)
+- [US Justice Department alert system breached with ARTEX AI attack tooling](../ops/doj-emergency-alert-system-artex-breach-december-2026.md)
 - [UTA0533 SonicWall SMA1000 zero-day compromise](../ops/uta0533-sonicwall-sma1000-zero-day-compromise.md)
 - [VEIL#DROP Blogger-hosted PureLogs stealer chain](../ops/veildrop-blogger-purelogs-stealer.md)
 - [VerdantBamboo appliance BRICKSTORM operation](../ops/verdantbamboo-appliance-brickstorm-operation.md)
@@ -23118,6 +23268,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## path-hijack
 - [`jikaya497` npm estate: AES reverse shell, `.ls` PATH hijack, GitHub runner memdump](../tools/jikaya497-npm-estate-aes-reverse-shell-dotls-exec-path-hijack-github-runner-memdump-november-2026.md)
+
+## path-traversal
+- [FortiWeb CVE-2026-142383: unauthenticated attackers plant backdoor admins](../ops/fortiweb-cve-2026-142383-exploited-backdoor-admins-december-2026.md)
 
 ## Patriot Bait
 - [Patriot Bait AI-assisted C2 botnet](../ops/patriot-bait-ai-assisted-c2-botnet.md)
@@ -24149,6 +24302,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [AI-augmented adversary operations](../patterns/ai-augmented-adversary-operations.md)
 - [HackerBot Claw GitHub Actions exploitation campaign](../ops/hackerbot-claw-github-actions-exploitation-campaign.md)
 - [SANDWORM_MODE AI-toolchain npm worm](../ops/sandworm-mode-ai-toolchain-worm.md)
+- [The Future of OAuth Threats: agent tokens lack execution intent](../ops/oauth-ai-agents-future-threats-unit42-december-2026.md)
 - [TrapDoor crypto-stealer cross-ecosystem campaign](../ops/trapdoor-crypto-stealer-cross-ecosystem.md)
 
 ## prompt-injection guardrail bypass
@@ -24403,11 +24557,13 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [ChocoPoC fake PoC supply-chain campaign](../ops/chocopoc-fake-poc-supply-chain-campaign.md)
 - [Dependabot cross-ecosystem malware advisory alerts](../patterns/dependabot-cross-ecosystem-malware-alerts.md)
 - [Glassworm developer supply-chain botnet](../ops/glassworm-developer-supply-chain-botnet.md)
+- [Julia CI secrets compromise: reused sealing key exposed ecosystem credentials](../ops/julia-ci-secrets-compromise-reused-sealing-key-december-2026.md)
 - [LiteLLM compromise](../ops/litellm-compromise.md)
 - [Mandiant IR case study](../ops/mandiant-ai-coding-assistant-session-hijack-shai-hulud-saas-september-2026.md)
 - [Mini Shai-Hulud npm/PyPI worm campaign](../ops/mini-shai-hulud-npm-pypi-worm-campaign.md)
 - [MrMustard PyPI credential-stealer compromise](../ops/mrmustard-pypi-credential-stealer-compromise.md)
 - [Paysafe / Skrill / Neteller npm and PyPI typosquat stealer campaign](../ops/paysafe-skrill-neteller-npm-pypi-typosquats.md)
+- [pyhrev PyPI campaign: build backend backdoors host SQLite databases](../ops/pyhrev-pypi-build-backend-backdoor-campaign-december-2026.md)
 - [Solana FakeFix npm / PyPI developer stealer](../ops/solana-fakefix-npm-pypi-developer-stealer.md)
 - [StepSecurity annual census: 56 open source supply chain attacks (Aug 2025-Aug 2026)](../ops/stepsecurity-state-of-open-source-supply-chain-attacks-2026.md)
 - [TeamPCP: AFP/WAPF/FBI charge two Western Australian men over the Trivy, KICS, and LiteLLM…](../ops/teampcp-afp-wapf-fbi-charged-two-men-august-2026.md)
@@ -24762,6 +24918,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - ["Reported Log4j RCE" is a hardening gap, not a vulnerability](../patterns/log4j-filteredobjectinputstream-ai-agent-bypass-sonatype-2026-006746.md)
 - [Agent localhost control-plane RCE](../patterns/agent-localhost-control-plane-rce.md)
 - [CISA KEV September 8, 2026 additions](../ops/cisa-kev-stylesmuggler-nable-windows-lpe-september-8-2026.md)
+- [Cisco ASA and FTD CVE-2026-131524: CVSS 10.0 VPN RCE exploited](../ops/cisco-asa-ftd-cve-2026-131524-cvss-10-vpn-rce-december-2026.md)
 - [DeepSeek Harness CVE-2026-82533](../tools/deepseek-harness-cve-2026-82533-agent-sandbox-escape.md)
 - [email-template-generator npm package: remote EJS template RCE backdoor](../ops/email-template-generator-npm-remote-ejs-rce-december-2026.md)
 - [Gitea diffpatch Git-hook RCE added to CISA KEV (CVE-2026-60004)](../ops/gitea-cve-2026-60004-diffpatch-git-hook-rce-kev-august-25-2026.md)
@@ -25468,6 +25625,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [TraderTraitor / Jade Sleet](../ops/tradertraitor-jade-sleet-flatroof-roofdeck-macos-terraform-lockfile-lures-india-it-provider-sentinelone-september-2026.md)
 
 ## root
+- [Barracuda ESG CVE-2026-151754: command injection used for root access](../ops/barracuda-esg-cve-2026-151754-command-injection-exploited-december-2026.md)
 - [Cisco Secure Email Gateway CVE-2026-76461](../ops/cisco-secure-email-gateway-cve-2026-76461-sql-injection-root-kev-september-2026.md)
 - [Linux Bad Epoll CVE-2026-46242 local privilege escalation](../ops/linux-bad-epoll-cve-2026-46242-lpe.md)
 - [Linux GhostLock CVE-2026-43499 container escape](../ops/linux-ghostlock-cve-2026-43499-container-escape.md)
@@ -25917,6 +26075,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Brevo supply-chain attack](../ops/brevo-third-party-widget-supply-chain-wordpress-plugin-clickfix-sansec-september-2026.md)
 - [StyleSmuggler (CVE-2026-75650)](../ops/stylesmuggler-magento-adobe-commerce-unauth-rce-zero-day-sansec-september-2026.md)
 
+## SAP
+- [CISA KEV adds 22 vulnerabilities, including FortiWeb, Cisco ASA and IIS2Bleed](../ops/cisa-kev-december-16-2026-batch.md)
+
 ## SAP NetWeaver
 - [CISA KEV November 20, 2026 (VMware vCenter, Apache Roller, SAP NetWeaver, Cisco Expressway)](../ops/cisa-kev-vmware-vcenter-apache-roller-sap-cisco-november-20-2026.md)
 
@@ -26008,6 +26169,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## SCOUTCURL
 - [UAC-0145 ClickFix, SMARTAXE, and COWARDDUCK campaign](../ops/uac-0145-clickfix-smartaxe-cowardduck.md)
+
+## Scramjet
+- [phantom-loc npm cluster: deterministic weekly package names serve proxy browsers](../ops/phantom-loc-npm-web-proxy-carrier-cluster-december-2026.md)
 
 ## screen capture
 - [Fake TradingView macOS stealer delivered by a paid YouTube ad](../ops/fake-tradingview-macos-stealer-malvertising.md)
@@ -26125,7 +26289,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## secrets-exfiltration
 - [bex-co/bex CI secrets exfiltrated through public GitHub Actions logs](../ops/bex-co-bex-ci-secrets-public-actions-logs-stepsecurity-december-2026.md)
+- [Julia CI secrets compromise: reused sealing key exposed ecosystem credentials](../ops/julia-ci-secrets-compromise-reused-sealing-key-december-2026.md)
 - [Redis CI compromise: two engineer accounts pushed 27 secret-dumping workflows](../ops/redis-ci-account-compromise-secret-dumping-workflows-stepsecurity-december-2026.md)
+- [Shellpanel Dec 2026 wave: hijacked GitHub CI scans the internet for secrets](../ops/shellpanel-github-ci-internet-scanner-campaign-december-2026.md)
 
 ## secrets-in-logs
 - [Veeam Agent for Microsoft Windows CVE-2026-32996](../tools/veeam-agent-windows-cve-2026-32996-session-uid-log-leak-system-lpe-active-exploitation-arcticwolf-september-2026.md)
@@ -26628,6 +26794,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## shellcode
 - [GoCaracal: Dark Caracal's Go malware framework with an Ethereum smart-contract C2 fallback](../tools/gocaracal-dark-caracal-ethereum-smart-contract-c2-fallback.md)
 - [MovieReaper](../tools/moviereaper-torrent-framework-solana-c2-kaspersky-september-2026.md)
+
+## Shellpanel
+- [Shellpanel Dec 2026 wave: hijacked GitHub CI scans the internet for secrets](../ops/shellpanel-github-ci-internet-scanner-campaign-december-2026.md)
 
 ## Shenzhen Zhibotong Electronics
 - [ENDLESSDOORS implant in Zbtlink router firmware](../ops/endlessdoors-zbtlink-router-firmware-implant.md)
@@ -27425,6 +27594,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## SQLite
 - [LangGraph checkpointer and namespace trust boundaries](../patterns/langgraph-checkpointer-injection-rce.md)
 - [LLM-slop false CVEs: AI-generated vulnerability advisories poisoning NVD / CISA](../patterns/llm-slop-false-cves-sqlite-batch.md)
+- [pyhrev PyPI campaign: build backend backdoors host SQLite databases](../ops/pyhrev-pypi-build-backend-backdoor-campaign-december-2026.md)
 
 ## SQLite state
 - [LabubaRAT](../tools/labubarat.md)
@@ -27947,6 +28117,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [JINX-0164 crypto developer infrastructure campaign](../ops/jinx-0164-crypto-developer-infrastructure-campaign.md)
 - [Joyfill npm blockchain-RAT compromise](../ops/joyfill-npm-blockchain-rat-compromise.md)
 - [js-logger-pack Hugging Face exfiltration campaign](../ops/js-logger-pack-hugging-face-exfiltration.md)
+- [Julia CI secrets compromise: reused sealing key exposed ecosystem credentials](../ops/julia-ci-secrets-compromise-reused-sealing-key-december-2026.md)
 - [Klue Salesforce OAuth token abuse](../ops/klue-salesforce-oauth-token-abuse.md)
 - [Laravel-Lang Composer tag-rewrite compromise](../ops/laravel-lang-composer-tag-rewrite-compromise.md)
 - [Lazarus-linked Rollup polyfill npm malware](../ops/lazarus-rollup-polyfill-npm-malware.md)
@@ -27967,6 +28138,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [node-ipc 2026 npm maintainer-account compromise](../ops/node-ipc-2026-npm-maintainer-compromise.md)
 - [npm 55.33.111 shelf: forty ReversingLabs rows, fake SDK names, one inflated version fingerprint](../tools/npm-55-33-111-shelf-reversinglabs-backlog-fake-example-sdk-names-inflated-semver-november-2026.md)
 - [npm bin-entry dependency confusion: Google-scoped bin name harvesting](../patterns/npm-bin-entry-dependency-confusion.md)
+- [npm install beacons: bootstrapper-takata DNS exfil and eslint-plugin webhook](../ops/npm-install-beacons-bootstrapper-takata-eslint-plugin-december-2026.md)
 - [npm install explicit-trust controls](../patterns/npm-install-explicit-trust-controls.md)
 - [npm publish-time malware scanning and dual-use declarations](../patterns/npm-publish-time-malware-scanning.md)
 - [npm SVG-bucket webhook family: one payload, three names, one rung shipped after its advisory](../tools/npm-svg-bucket-webhook-family-use-sync-bundle-entry-paystation-djdhhdjdjf-november-2026.md)
@@ -27977,6 +28149,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Operation DangerousPassword axios npm compromise](../ops/operation-dangerouspassword-axios-npm-compromise.md)
 - [Operation Muck and Load GitHub lure network](../ops/operation-muck-and-load-github-lure-network.md)
 - [Phantom squatting: AI-hallucinated domains](../patterns/phantom-squatting-ai-hallucinated-domains.md)
+- [phantom-loc npm cluster: deterministic weekly package names serve proxy browsers](../ops/phantom-loc-npm-web-proxy-carrier-cluster-december-2026.md)
 - [PhantomRaven](../tools/phantomraven-llm-generated-npm-infostealer-bug-bounty-hunter-crowdstrike-september-2026.md)
 - [Plugin4Shell](../patterns/plugin4shell-agent-plugin-sha-pinning-bypass-air-september-2026.md)
 - [PolinRider cross-ecosystem supply-chain campaign](../ops/polinrider-cross-ecosystem-supply-chain.md)
@@ -27994,6 +28167,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [RubyGems solana-keypair: extconf.rb credential stealer at gem install](../ops/rubygems-solana-keypair-extconf-build-time-credential-stealer-webhook-site-november-2026.md)
 - [SANDWORM_MODE AI-toolchain npm worm](../ops/sandworm-mode-ai-toolchain-worm.md)
 - [ScarCruft Yanbian game-platform supply-chain attack](../ops/scarcruft-yanbian-game-platform-supply-chain.md)
+- [Shellpanel Dec 2026 wave: hijacked GitHub CI scans the internet for secrets](../ops/shellpanel-github-ci-internet-scanner-campaign-december-2026.md)
 - [shopsprint/decimal Go typosquat DNS backdoor](../ops/shopsprint-decimal-go-typosquat-dns-backdoor.md)
 - [Sicoob.Sdk NuGet banking certificate stealer](../ops/sicoob-sdk-nuget-banking-certificate-stealer.md)
 - [simonecorsi/mawesome GitHub Action compromise](../ops/simonecorsi-mawesome-github-action-compromise.md)
@@ -28459,6 +28633,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Neural Override](../tools/neural-override-python-rat-ai-scada-december-2026.md)
 - [NovaCookies](../ops/novacookies-docusign-aitm-phaas-m365-session-theft.md)
 - [NuGet game-cheat DotnetTool pepesoft campaign](../ops/nuget-game-cheat-dotnettool-pepesoft-campaign.md)
+- [pyhrev PyPI campaign: build backend backdoors host SQLite databases](../ops/pyhrev-pypi-build-backend-backdoor-campaign-december-2026.md)
 - [Starland RAT](../tools/starland-rat.md)
 - [The Telegram `chat_id 1064260758` cluster](../ops/telegram-chatid-1064260758-dependency-confusion-recon-cluster-september-2026.md)
 - [UAC-0226 / SHADOW-EARTH-066](../actors/uac-0226-shadow-earth-066.md)
@@ -29663,6 +29838,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Unit 42: post-exploitation workload-identity spoofing in SPIFFE/SPIRE, cgroup-selector…](../patterns/unit42-spiffe-spire-cgroup-workload-identity-spoofing-spooffe-september-2026.md)
 - [Vidar / XMRig Factory-v3 malvertising campaign](../ops/vidar-xmrig-factory-v3-malvertising-campaign.md)
 
+## Unit42
+- [The Future of OAuth Threats: agent tokens lack execution intent](../ops/oauth-ai-agents-future-threats-unit42-december-2026.md)
+
 ## United States
 - [RMM phishing campaign spanning 46 countries](../ops/rmm-phishing-campaign-46-countries-verbatim-disposable-infra-anyrun-september-2026.md)
 - [Seedworm / MuddyWater](../actors/seedworm-muddywater.md)
@@ -29937,6 +30115,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## vector databases
 - [ENCFORGE](../tools/encforge.md)
 
+## Veeam
+- [CISA KEV adds 22 vulnerabilities, including FortiWeb, Cisco ASA and IIS2Bleed](../ops/cisa-kev-december-16-2026-batch.md)
+
 ## veeam
 - [Veeam Agent for Microsoft Windows CVE-2026-32996](../tools/veeam-agent-windows-cve-2026-32996-session-uid-log-leak-system-lpe-active-exploitation-arcticwolf-september-2026.md)
 
@@ -30188,6 +30369,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## VPN
 - [Berlin state network compromise](../ops/berlin-state-network-rhysida-extortion-august-2026.md)
 - [Check Point VPN CVE-2026-50751 exploitation](../ops/check-point-vpn-cve-2026-50751-exploitation.md)
+- [Cisco ASA and FTD CVE-2026-131524: CVSS 10.0 VPN RCE exploited](../ops/cisco-asa-ftd-cve-2026-131524-cvss-10-vpn-rce-december-2026.md)
 - [Citrix NetScaler CVE-2026-19489 / CVE-2026-19490 Gateway/AAA auth bypass and LSN/SIP-ALG DoS](../ops/citrix-netscaler-cve-2026-19489-19490-gateway-aaa-auth-bypass.md)
 - [Citrix NetScaler CVE-2026-8451 memory overread](../ops/citrix-netscaler-cve-2026-8451-memory-overread.md)
 - [First VPN](../tools/first-vpn.md)
@@ -30545,6 +30727,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Adform Trackpoint JavaScript supply-chain crypto clipper](../ops/adform-trackpoint-javascript-supply-chain-crypto-clipper.md)
 - [Brevo supply-chain attack](../ops/brevo-third-party-widget-supply-chain-wordpress-plugin-clickfix-sansec-september-2026.md)
 - [Funnull RingH23 and MacCMS supply-chain attacks](../ops/funnull-ringh23-maccms-supply-chain.md)
+
+## web-proxy
+- [phantom-loc npm cluster: deterministic weekly package names serve proxy browsers](../ops/phantom-loc-npm-web-proxy-carrier-cluster-december-2026.md)
 
 ## web-shells
 - [OP-512](../actors/op-512.md)
@@ -30940,6 +31125,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## Wiz
 - [Gheist: 13,500+ planted `ci-sync-*` branches across 850+ compromised GitHub accounts dump every…](../ops/gheist-compromised-github-tokens-workflow-secret-dump-base32-ci-sync-branches-wiz-october-2026.md)
+- [NemesIIS: Critical Unauthenticated RCE in Microsoft IIS ASP.NET (CVE-2026-142748)](../ops/nemesiis-cve-2026-142748-critical-unauthenticated-iis-aspnet-rce-unit42-december-2026.md)
 - [Wiz "Off Guard"](../ops/wiz-litellm-off-guard-mcp-bypass-rce-cloud-compromise-september-2026.md)
 - [Wiz Threat Research: inside 90 days of attacks on AI infrastructure](../ops/wiz-ai-infrastructure-honeypot-90-day-attack-telemetry.md)
 - [Wiz: agentic offensive frameworks in the wild, ARTEX-Harvester and leaked operator consoles](../ops/wiz-agentic-offensive-frameworks-artex-harvester-cyberstrikeai-exposed-consoles-november-2026.md)

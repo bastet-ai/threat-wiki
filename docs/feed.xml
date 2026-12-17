@@ -2,6 +2,27 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>Julia CI secrets compromise + Shellpanel CI scanner + phantom-loc proxy cluster + pyhrev PyPI backdoor (Dec 17)</title>
+<link>https://threat.wiki/ops/julia-ci-secrets-compromise-reused-sealing-key-december-2026/</link>
+<description>Julia's reused CI sealing key exposed 4 AWS IAM keys, 2 PyPI publishing tokens, an SSH deploy key and a Cloudflare R2 key after a leak in SciML benchmarks output. Shellpanel's hijacked GitHub CI ran TOOLKIT v2 scanners, exploiting 1,167 cPanel servers and collecting 195,501 credentials in 627 logged runs. An npm proxy-browser cluster derives weekly package names from the phantom-loc-v1 seed and routes traffic through operator Wisp relays. A malicious PyPI PEP 517 build backend (pyhrev99-102) backdoors host SQLite databases and harvests Telegram bot tokens.</description>
+<pubDate>Thu, 17 Dec 2026 02:35:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/julia-ci-secrets-compromise-reused-sealing-key-december-2026/</guid>
+</item>
+<item>
+<title>FortiWeb and Cisco ASA/FTD exploited + Drupal JSON:API + Barracuda ESG + KEV 22 additions (Dec 17)</title>
+<link>https://threat.wiki/ops/fortiweb-cve-2026-142383-exploited-backdoor-admins-december-2026/</link>
+<description>FortiWeb CVE-2026-142383 plants backdoor admin accounts that survive patching; Cisco ASA/FTD CVE-2026-131524 (CVSS 10.0) gives root RCE over the VPN web server; Drupal JSON:API CVE-2026-154269 exposes restricted data unauthenticated; Barracuda ESG CVE-2026-151754 gives root and erases logs. CISA KEV moved to 2026.12.16/1,850 with 22 additions including IIS2Bleed CVE-2026-145705, FortiWeb, Cisco ASA, Next.js middleware bypass and old Apple/Adobe/Liferay/Argo CD CVEs.</description>
+<pubDate>Thu, 17 Dec 2026 02:35:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/fortiweb-cve-2026-142383-exploited-backdoor-admins-december-2026/</guid>
+</item>
+<item>
+<title>Unit 42 OAuth agent threats + DOJ ARTEX breach + Wiz NemesIIS aftermath (Dec 17)</title>
+<link>https://threat.wiki/ops/oauth-ai-agents-future-threats-unit42-december-2026/</link>
+<description>Unit 42 argues OAuth agent tokens encode capability but not execution intent, so indirect prompt injection can hijack agent checkout flows even with DPoP. Gambit Security found attackers' own logs on an ARTEX server tied to a US Justice Department emergency-alert-system breach. Wiz's agentless scan found compiled NemesIIS payloads on 6,000+ cloud VMs and recorded an agentic operator reaching code execution on 570 servers in under 90 minutes.</description>
+<pubDate>Thu, 17 Dec 2026 02:35:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/oauth-ai-agents-future-threats-unit42-december-2026/</guid>
+</item>
+<item>
 <title>Redis CI compromise: two engineer accounts pushed 27 secret-dumping workflows (Dec 16)</title>
 <link>https://threat.wiki/ops/redis-ci-account-compromise-secret-dumping-workflows-stepsecurity-december-2026/</link>
 <description>StepSecurity traced a December 14 CI compromise in which two Redis engineers' GitHub accounts pushed 27 commits to nine Redis repositories in 15 minutes: a probe, nine payloads that hex-dumped toJSON(secrets) into public job logs between I27620B_/I27620E_ markers, and 17 that committed base64 secrets back to a throwaway branch via the contents API. Payload jobs named no environment, reaching AWS, GitHub App private keys, Redis Cloud API, PyPI, Docker Hub and crates.io credentials; a memtier_benchmark job also entered the unprotected Build environment that on Dec 8 imported the private key signing packages.redis.io (fingerprint 5431 8FA4 052D 1E61 A6B6 F7BB 5F43 49D6 BF53 AA0C). The same workflow template appeared in the December 15 bex-co/beancount-io attack. No index, image, crate or PyPI release has changed since.</description>
