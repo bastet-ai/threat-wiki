@@ -888,7 +888,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [ci-cd](#ci-cd) (3)
 - [CI-CD-adjacent](#ci-cd-adjacent) (1)
 - [CI-CD-credentials](#ci-cd-credentials) (1)
-- [CI/CD](#cicd) (46)
+- [CI/CD](#cicd) (47)
 - [CI/CD abuse](#cicd-abuse) (1)
 - [CI/CD compromise](#cicd-compromise) (1)
 - [CI/CD credential theft](#cicd-credential-theft) (2)
@@ -2505,7 +2505,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [GitHub tokens](#github-tokens) (2)
 - [GitHub tool hosting](#github-tool-hosting) (1)
 - [github-abuse](#github-abuse) (1)
-- [GitHub-Actions](#github-actions) (5)
+- [GitHub-Actions](#github-actions) (6)
 - [github-actions](#github-actions) (2)
 - [GitHub-Advisories](#github-advisories) (4)
 - [github-c2](#github-c2) (1)
@@ -3962,7 +3962,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [OphimCMS](#ophimcms) (1)
 - [opportunistic exploitation](#opportunistic-exploitation) (1)
 - [opportunistic scanning](#opportunistic-scanning) (1)
-- [ops](#ops) (497)
+- [ops](#ops) (498)
 - [OPSEC](#opsec) (1)
 - [OPSEC failure](#opsec-failure) (1)
 - [Opsec failure](#opsec-failure) (1)
@@ -4542,7 +4542,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [RedC2 4.0](#redc2-40) (1)
 - [REDCap](#redcap) (2)
 - [RedFlick](#redflick) (1)
-- [Redis](#redis) (5)
+- [Redis](#redis) (6)
 - [Redis backdoor](#redis-backdoor) (1)
 - [RediSearch](#redisearch) (1)
 - [RedShell](#redshell) (1)
@@ -4833,7 +4833,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [secrets harvesting](#secrets-harvesting) (1)
 - [secrets management](#secrets-management) (1)
 - [secrets manager compromise](#secrets-manager-compromise) (1)
-- [secrets-exfiltration](#secrets-exfiltration) (1)
+- [secrets-exfiltration](#secrets-exfiltration) (2)
 - [secrets-in-logs](#secrets-in-logs) (1)
 - [secrets-theft](#secrets-theft) (1)
 - [SectopRAT](#sectoprat) (1)
@@ -5005,6 +5005,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [signed-binary](#signed-binary) (1)
 - [signed-binary abuse](#signed-binary-abuse) (1)
 - [SignedInfo](#signedinfo) (1)
+- [signing-key](#signing-key) (1)
 - [Silent Ransom Group](#silent-ransom-group) (1)
 - [Silent Swap](#silent-swap) (1)
 - [silent-patch](#silent-patch) (1)
@@ -5253,7 +5254,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [steganographic PNG](#steganographic-png) (1)
 - [steganography](#steganography) (7)
 - [StegoAd](#stegoad) (1)
-- [StepSecurity](#stepsecurity) (7)
+- [StepSecurity](#stepsecurity) (8)
 - [Still Audio](#still-audio) (1)
 - [Still Sync](#still-sync) (1)
 - [Still Toolkit](#still-toolkit) (1)
@@ -5302,7 +5303,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [supply chain](#supply-chain) (29)
 - [supply chain attack](#supply-chain-attack) (19)
 - [supply chain compromise](#supply-chain-compromise) (1)
-- [supply-chain](#supply-chain) (171)
+- [supply-chain](#supply-chain) (172)
 - [supply-chain attack](#supply-chain-attack) (2)
 - [supply-chain attribution](#supply-chain-attribution) (1)
 - [supply-chain integrity](#supply-chain-integrity) (1)
@@ -9692,6 +9693,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [oob.moika.tech dependency-confusion environment stealer](../ops/oob-moika-dependency-confusion-env-stealer.md)
 - [Open VSX evil-twin extension campaign](../ops/open-vsx-evil-twin-extension-campaign.md)
 - [Operation DangerousPassword axios npm compromise](../ops/operation-dangerouspassword-axios-npm-compromise.md)
+- [Redis CI compromise: two engineer accounts pushed 27 secret-dumping workflows](../ops/redis-ci-account-compromise-secret-dumping-workflows-stepsecurity-december-2026.md)
 - [Rust supply-chain attack: arrayref 0.3.10 and the proc-macro1 typosquat](../ops/arrayref-proc-macro1-rust-crate-supply-chain-attack.md)
 - [SANDWORM_MODE AI-toolchain npm worm](../ops/sandworm-mode-ai-toolchain-worm.md)
 - [simonecorsi/mawesome GitHub Action compromise](../ops/simonecorsi-mawesome-github-action-compromise.md)
@@ -15956,6 +15958,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [bex-co/bex CI secrets exfiltrated through public GitHub Actions logs](../ops/bex-co-bex-ci-secrets-public-actions-logs-stepsecurity-december-2026.md)
 - [Gheist: 13,500+ planted `ci-sync-*` branches across 850+ compromised GitHub accounts dump every…](../ops/gheist-compromised-github-tokens-workflow-secret-dump-base32-ci-sync-branches-wiz-october-2026.md)
 - [GhostAction returns](../ops/ghostaction-github-actions-workflow-injection-git-history-credential-mining-stepsecurity-october-2026.md)
+- [Redis CI compromise: two engineer accounts pushed 27 secret-dumping workflows](../ops/redis-ci-account-compromise-secret-dumping-workflows-stepsecurity-december-2026.md)
 - [WFX Phantom CI secret stealer](../ops/wfx-phantom-github-actions-secret-stealer-stolen-tokens-flyio-app-telegram-exfil-run-deletion-november-2026.md)
 - [WPPConnect pipeline compromise: provenance proved the build, not the review](../ops/wppconnect-npm-release-pipeline-compromise-trusted-publisher-slsa-provenance-force-push-stepsecurity-november-2026.md)
 
@@ -22450,6 +22453,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Quest KACE SMA CVE-2025-32975 exploitation](../ops/quest-kace-sma-cve-2025-32975-exploitation.md)
 - [QuickFox FDMTP software supply-chain compromise](../ops/quickfox-fdmtp-supply-chain-compromise.md)
 - [React Server Components Flight RCE: CVE-2026-126187](../ops/react-server-components-flight-rce-cve-2026-126187-typed-array-deserialization-november-2026.md)
+- [Redis CI compromise: two engineer accounts pushed 27 secret-dumping workflows](../ops/redis-ci-account-compromise-secret-dumping-workflows-stepsecurity-december-2026.md)
 - [RedWing mobile MaaS Android bank-fraud operation](../ops/redwing-mobile-maas-android-bank-fraud.md)
 - [REF6045 / SCMBANKER Mexican banking fraud](../ops/ref6045-scmbanker-mexican-banking-fraud.md)
 - [RMM phishing campaign spanning 46 countries](../ops/rmm-phishing-campaign-46-countries-verbatim-disposable-infra-anyrun-september-2026.md)
@@ -24956,6 +24960,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [GigaWiper](../tools/gigawiper.md)
 - [LangGraph checkpointer and namespace trust boundaries](../patterns/langgraph-checkpointer-injection-rce.md)
 - [NadMesh AI-service and cloud-credential botnet](../ops/nadmesh-ai-service-cloud-credential-botnet.md)
+- [Redis CI compromise: two engineer accounts pushed 27 secret-dumping workflows](../ops/redis-ci-account-compromise-secret-dumping-workflows-stepsecurity-december-2026.md)
 - [TeamPCP](../actors/teampcp.md)
 
 ## Redis backdoor
@@ -26120,6 +26125,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## secrets-exfiltration
 - [bex-co/bex CI secrets exfiltrated through public GitHub Actions logs](../ops/bex-co-bex-ci-secrets-public-actions-logs-stepsecurity-december-2026.md)
+- [Redis CI compromise: two engineer accounts pushed 27 secret-dumping workflows](../ops/redis-ci-account-compromise-secret-dumping-workflows-stepsecurity-december-2026.md)
 
 ## secrets-in-logs
 - [Veeam Agent for Microsoft Windows CVE-2026-32996](../tools/veeam-agent-windows-cve-2026-32996-session-uid-log-leak-system-lpe-active-exploitation-arcticwolf-september-2026.md)
@@ -26715,6 +26721,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## SignedInfo
 - [Citrix NetScaler CVE-2026-8452(?)](../ops/citrix-netscaler-cve-2026-8452-preauth-rce-watchtowr.md)
+
+## signing-key
+- [Redis CI compromise: two engineer accounts pushed 27 secret-dumping workflows](../ops/redis-ci-account-compromise-secret-dumping-workflows-stepsecurity-december-2026.md)
 
 ## Silent Ransom Group
 - [UNC3753](../actors/unc3753.md)
@@ -27655,6 +27664,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [GhostAction returns](../ops/ghostaction-github-actions-workflow-injection-git-history-credential-mining-stepsecurity-october-2026.md)
 - [jscrambler npm preinstall stealer](../ops/jscrambler-npm-preinstall-stealer.md)
 - [MrMustard PyPI credential-stealer compromise](../ops/mrmustard-pypi-credential-stealer-compromise.md)
+- [Redis CI compromise: two engineer accounts pushed 27 secret-dumping workflows](../ops/redis-ci-account-compromise-secret-dumping-workflows-stepsecurity-december-2026.md)
 - [StepSecurity annual census: 56 open source supply chain attacks (Aug 2025-Aug 2026)](../ops/stepsecurity-state-of-open-source-supply-chain-attacks-2026.md)
 - [WFX Phantom CI secret stealer](../ops/wfx-phantom-github-actions-secret-stealer-stolen-tokens-flyio-app-telegram-exfil-run-deletion-november-2026.md)
 - [WPPConnect pipeline compromise: provenance proved the build, not the review](../ops/wppconnect-npm-release-pipeline-compromise-trusted-publisher-slsa-provenance-force-push-stepsecurity-november-2026.md)
@@ -27976,6 +27986,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Product-instructed commands over unclaimed package names: `npx ubiquiti-agents-link-mcp@latest`](../patterns/product-instructed-npx-command-unclaimed-package-name-squat-september-2026.md)
 - [publish-poc cohort, the self-publishing publishing-PoC trio](../ops/publish-poc-cohort-npm-self-publishing-poc-plaintext-authtoken-unpublished-wipe-osv-first-october-2026.md)
 - [QuickFox FDMTP software supply-chain compromise](../ops/quickfox-fdmtp-supply-chain-compromise.md)
+- [Redis CI compromise: two engineer accounts pushed 27 secret-dumping workflows](../ops/redis-ci-account-compromise-secret-dumping-workflows-stepsecurity-december-2026.md)
 - [RubyGems "Wallet Guard" fleet, 48-gem single-account campaign](../ops/rubygems-wallet-guard-mitm-wgkit-crypto-theft-fleet-reqthrottle-october-2026.md)
 - [RubyGems API key CDN cache leak and .yardopts RubyDoc worker execution](../ops/rubygems-api-key-cdn-cache-leak-yardopts-rubydoc-worker-execution-rubyhack.md)
 - [RubyGems pocake trio: payment-name gems stealing AWS IAM creds via IMDS at install and require](../tools/rubygems-pocake-imds-credential-stealer-gmo-family-november-2026.md)

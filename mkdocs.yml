@@ -7,6 +7,7 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "Redis CI compromise: 27 secret-dumping workflows from two engineer accounts (Dec 14)": ops/redis-ci-account-compromise-secret-dumping-workflows-stepsecurity-december-2026.md
       - "DEUTZ SerDia updater supply chain attack: agentic framework, ARTEX markers (Dec 14)": ops/deutz-serdia-updater-supply-chain-agentic-artex-december-2026.md
       - "Open VSX Solidity extensions: 16 typosquats use Ethereum C2 (Unit 42 Dec 15)": ops/open-vsx-solidity-extensions-ethereum-c2-unit42-december-2026.md
       - "bex-co/bex CI secrets leaked through public GitHub Actions logs (StepSecurity Dec 15)": ops/bex-co-bex-ci-secrets-public-actions-logs-stepsecurity-december-2026.md
