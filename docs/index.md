@@ -8,15 +8,15 @@ Threat intelligence notes, group profiles, named-person records, and defensive g
 
 ## Popular this week
 <!-- popular-this-week:auto -->
-_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-10 UTC (32102 of ~832 on-page requests attributable; 82 of 832 path batches ok)._
-- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 436 reads
-- [Source index](/notes/source-index/) — 119 reads
+_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-11 UTC (31750 of ~848 on-page requests attributable; 98 of 848 path batches ok)._
+- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 597 reads
+- [Source index](/notes/source-index/) — 112 reads
 - [FDMTP](/tools/fdmtp/) — 106 reads
-- [Atomic Arch AUR package hijack](/ops/atomic-arch-aur-package-hijack/) — 100 reads
-- [Seedworm / MuddyWater](/actors/seedworm-muddywater/) — 97 reads
-- [TeamPCP](/actors/teampcp/) — 96 reads
 - [OpenAI Codex issue-labeler chain: prompt injection to npm publish keys](/ops/openai-codex-issue-labeler-prompt-injection-sandbox-escape-coreclr-memory-cache-poisoning-npm-publish-chain-depi-november-2026/) — 95 reads
-- [UAC-0226 / SHADOW-EARTH-066](/actors/uac-0226-shadow-earth-066/) — 95 reads
+- [Fail2Install: Drupal anonymous installer reopen to RCE, KEV'd Nov 24](/ops/drupal-fail2install-installer-reinstall-rce-cve-2026-132165-kev-november-2026/) — 94 reads
+- [ROADtools](/tools/roadtools/) — 92 reads
+- [Fast16](/tools/fast16/) — 90 reads
+- [STOCKSTAY](/tools/stockstay/) — 88 reads
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
