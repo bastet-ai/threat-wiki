@@ -7,6 +7,10 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "Dep-refresh PyPI cluster: import-time remote job C2 in three packages (Dec 17)": ops/dep-refresh-pypi-import-time-remote-job-cluster-december-2026.md
+      - "setarekadivar1 npm fleet: 36 packages redirect mobile visitors to loan pages (Dec 17)": ops/setarekadivar1-npm-mobile-loan-redirect-fleet-december-2026.md
+      - "Go module malware: slv copy, go-rpc dropper, guuidx loader, dynamoveto npm (Dec 17)": ops/go-module-malware-slv-gorpc-guuuidx-dynamoveto-november-2026.md
+      - "CISA KEV Dec 17: PingAM username collision privilege escalation, Barracuda and Drupal": ops/cisa-kev-december-17-2026-pingam.md
       - "Julia CI secrets compromise: reused sealing key exposed ecosystem credentials (Dec 16)": ops/julia-ci-secrets-compromise-reused-sealing-key-december-2026.md
       - "Shellpanel Dec 2026 wave: hijacked GitHub CI scans the internet for secrets (Dec 16)": ops/shellpanel-github-ci-internet-scanner-campaign-december-2026.md
       - "FortiWeb CVE-2026-142383: unauthenticated attackers plant backdoor admins (Dec 15)": ops/fortiweb-cve-2026-142383-exploited-backdoor-admins-december-2026.md

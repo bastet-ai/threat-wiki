@@ -285,7 +285,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Amazon Q Developer](#amazon-q-developer) (1)
 - [Amazon S3](#amazon-s3) (1)
 - [Amazon SES](#amazon-ses) (2)
-- [Amazon-Inspector](#amazon-inspector) (15)
+- [Amazon-Inspector](#amazon-inspector) (16)
 - [amazon-inspector](#amazon-inspector) (2)
 - [amazon-inspector lane](#amazon-inspector-lane) (1)
 - [Amcache](#amcache) (1)
@@ -709,7 +709,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [browser-extension](#browser-extension) (2)
 - [browser-extensions](#browser-extensions) (2)
 - [Browser-in-the-middle](#browser-in-the-middle) (1)
-- [browser-payload](#browser-payload) (1)
+- [browser-payload](#browser-payload) (2)
 - [browser-resident malware](#browser-resident-malware) (3)
 - [browser-security](#browser-security) (1)
 - [browser-session risk](#browser-session-risk) (1)
@@ -901,7 +901,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CircleCI](#circleci) (1)
 - [CIRG](#cirg) (1)
 - [CIS](#cis) (2)
-- [CISA](#cisa) (27)
+- [CISA](#cisa) (28)
 - [CISA ADP](#cisa-adp) (2)
 - [CISA KEV](#cisa-kev) (58)
 - [Cisco](#cisco) (13)
@@ -1018,6 +1018,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Cloudflare Turnstile](#cloudflare-turnstile) (1)
 - [Cloudflare WARP](#cloudflare-warp) (1)
 - [Cloudflare Workers](#cloudflare-workers) (10)
+- [Cloudflare-Workers](#cloudflare-workers) (1)
 - [cloudflare-workers](#cloudflare-workers) (1)
 - [cloudflared](#cloudflared) (2)
 - [CloudLinux](#cloudlinux) (1)
@@ -1192,7 +1193,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [credit card theft](#credit-card-theft) (1)
 - [crimeware](#crimeware) (1)
 - [criminal infrastructure](#criminal-infrastructure) (1)
-- [critical](#critical) (2)
+- [critical](#critical) (3)
 - [Critical cyber capability](#critical-cyber-capability) (1)
 - [critical framing](#critical-framing) (1)
 - [critical infrastructure](#critical-infrastructure) (13)
@@ -1951,7 +1952,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [DroneLink](#dronelink) (1)
 - [Dropbear](#dropbear) (1)
 - [Dropbox](#dropbox) (3)
-- [dropper](#dropper) (2)
+- [dropper](#dropper) (3)
 - [Drupal](#drupal) (2)
 - [dsh](#dsh) (1)
 - [DSM](#dsm) (1)
@@ -2534,7 +2535,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Gmail](#gmail) (5)
 - [gmo-payment](#gmo-payment) (1)
 - [gmo-payment-carrier](#gmo-payment-carrier) (1)
-- [Go](#go) (9)
+- [Go](#go) (10)
 - [go](#go) (3)
 - [Go backdoor](#go-backdoor) (1)
 - [Go loader](#go-loader) (1)
@@ -2832,6 +2833,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Imperial Kitten](#imperial-kitten) (1)
 - [impersonation](#impersonation) (4)
 - [implant](#implant) (1)
+- [import-time](#import-time) (1)
 - [import-time execution](#import-time-execution) (6)
 - [import-time-execution](#import-time-execution) (1)
 - [importer lag](#importer-lag) (1)
@@ -3083,7 +3085,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [kernel rootkit](#kernel-rootkit) (1)
 - [kernelCTF](#kernelctf) (2)
 - [Kestra](#kestra) (2)
-- [KEV](#kev) (8)
+- [KEV](#kev) (9)
 - [KEV watch](#kev-watch) (1)
 - [key-reuse](#key-reuse) (1)
 - [keychain](#keychain) (1)
@@ -3262,6 +3264,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [loadlib2](#loadlib2) (1)
 - [LoadLibrary](#loadlibrary) (1)
 - [LOADLOOP](#loadloop) (1)
+- [loan-scam](#loan-scam) (1)
 - [local API](#local-api) (1)
 - [local exploit](#local-exploit) (2)
 - [local inference](#local-inference) (1)
@@ -3385,7 +3388,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [malicious releases](#malicious-releases) (2)
 - [malicious signed driver](#malicious-signed-driver) (1)
 - [malicious theme](#malicious-theme) (1)
-- [malicious-package](#malicious-package) (41)
+- [malicious-package](#malicious-package) (44)
 - [malicious-packages-queue](#malicious-packages-queue) (1)
 - [malvertising](#malvertising) (11)
 - [malware](#malware) (71)
@@ -3812,7 +3815,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [November-2026](#november-2026) (1)
 - [NoviSpy](#novispy) (1)
 - [Now Platform](#now-platform) (1)
-- [npm](#npm) (123)
+- [npm](#npm) (125)
 - [npm lifecycle hook](#npm-lifecycle-hook) (3)
 - [npm mirrors](#npm-mirrors) (1)
 - [npm supply-chain](#npm-supply-chain) (1)
@@ -3982,7 +3985,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [OphimCMS](#ophimcms) (1)
 - [opportunistic exploitation](#opportunistic-exploitation) (1)
 - [opportunistic scanning](#opportunistic-scanning) (1)
-- [ops](#ops) (511)
+- [ops](#ops) (515)
 - [OPSEC](#opsec) (1)
 - [OPSEC failure](#opsec-failure) (1)
 - [Opsec failure](#opsec-failure) (1)
@@ -4213,6 +4216,8 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [PII theft](#pii-theft) (1)
 - [Pimcore](#pimcore) (1)
 - [Pimcore Studio](#pimcore-studio) (1)
+- [Ping Identity](#ping-identity) (1)
+- [PingAM](#pingam) (1)
 - [pinggy.io](#pinggyio) (1)
 - [PINHOLE](#pinhole) (1)
 - [PINK](#pink) (1)
@@ -4332,7 +4337,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [private-key theft](#private-key-theft) (1)
 - [private-repository-c2](#private-repository-c2) (1)
 - [privilege escalation](#privilege-escalation) (20)
-- [privilege-escalation](#privilege-escalation) (2)
+- [privilege-escalation](#privilege-escalation) (3)
 - [privileged proxy](#privileged-proxy) (1)
 - [Privileged Remote Access](#privileged-remote-access) (1)
 - [priyashareek](#priyashareek) (1)
@@ -4434,7 +4439,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [py2ops](#py2ops) (1)
 - [PyArmor](#pyarmor) (4)
 - [PyInstaller](#pyinstaller) (2)
-- [PyPI](#pypi) (30)
+- [PyPI](#pypi) (31)
 - [pypi](#pypi) (6)
 - [pypls/requests](#pyplsrequests) (1)
 - [Python](#python) (24)
@@ -4616,7 +4621,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Remote Utilities](#remote-utilities) (2)
 - [remote-access](#remote-access) (2)
 - [remote-access-trojan](#remote-access-trojan) (3)
-- [remote-code-execution](#remote-code-execution) (2)
+- [remote-code-execution](#remote-code-execution) (3)
 - [remote-dynamic-dependency](#remote-dynamic-dependency) (1)
 - [remote-template](#remote-template) (1)
 - [Remotely](#remotely) (1)
@@ -5327,7 +5332,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [supply chain](#supply-chain) (29)
 - [supply chain attack](#supply-chain-attack) (19)
 - [supply chain compromise](#supply-chain-compromise) (1)
-- [supply-chain](#supply-chain) (176)
+- [supply-chain](#supply-chain) (178)
 - [supply-chain attack](#supply-chain-attack) (2)
 - [supply-chain attribution](#supply-chain-attribution) (1)
 - [supply-chain integrity](#supply-chain-integrity) (1)
@@ -5566,6 +5571,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [traffic manipulation](#traffic-manipulation) (1)
 - [traffic-distribution-system](#traffic-distribution-system) (1)
 - [traffic-fraud](#traffic-fraud) (1)
+- [traffic-redirect](#traffic-redirect) (1)
 - [Trail of Bits](#trail-of-bits) (2)
 - [training data](#training-data) (1)
 - [transaction authority](#transaction-authority) (1)
@@ -5636,7 +5642,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [TypeConfuseDelegate](#typeconfusedelegate) (1)
 - [TypeScript](#typescript) (2)
 - [typosquat](#typosquat) (15)
-- [typosquatting](#typosquatting) (20)
+- [typosquatting](#typosquatting) (21)
 - [U+E0000](#ue0000) (1)
 - [U.S. critical infrastructure](#us-critical-infrastructure) (1)
 - [UAC](#uac) (1)
@@ -7373,6 +7379,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [@senpi/runtime: OpenClaw plugin hides process spawns and auto-updates unpinned](../tools/senpi-runtime-openclaw-plugin-safe-spawn-auto-update-december-2026.md)
 - [`@leadstack/crm-connect` (npm): the installer that plants a root Telegram agent](../ops/leadstack-crm-connect-npm-root-agent-installer-telegram-rce-72-62-1-108-november-2026.md)
 - [asyn-scan PyPI package: pickle-loaded infostealer on every CLI run](../ops/asyn-scan-pypi-remote-pickle-infostealer-december-2026.md)
+- [Dep-refresh PyPI cluster: import-time remote job C2 across three packages](../ops/dep-refresh-pypi-import-time-remote-job-cluster-december-2026.md)
 - [Dependency-confusion probe wave: npm packages beacon to interactsh OAST collectors](../ops/oast-dependency-confusion-probe-wave-npm-december-2026.md)
 - [email-template-generator npm package: remote EJS template RCE backdoor](../ops/email-template-generator-npm-remote-ejs-rce-december-2026.md)
 - [npm install beacons: bootstrapper-takata DNS exfil and eslint-plugin webhook](../ops/npm-install-beacons-bootstrapper-takata-eslint-plugin-december-2026.md)
@@ -9018,6 +9025,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## browser-payload
 - [phantom-loc npm cluster: deterministic weekly package names serve proxy browsers](../ops/phantom-loc-npm-web-proxy-carrier-cluster-december-2026.md)
+- [setarekadivar1 npm fleet: 36 packages redirect mobile visitors to loan pages](../ops/setarekadivar1-npm-mobile-loan-redirect-fleet-december-2026.md)
 
 ## browser-resident malware
 - [OWAReaper](../tools/owareaper.md)
@@ -9801,6 +9809,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CISA KEV August 26, 2026 additions](../ops/cisa-kev-citrix-sql-server-august-26-2026.md)
 - [CISA KEV August 27, 2026 additions](../ops/cisa-kev-owncloud-linux-artifactory-august-27-2026.md)
 - [CISA KEV August 4 additions: N-central, Tomcat, and Langflow](../ops/cisa-kev-n-central-tomcat-langflow-august-4-2026.md)
+- [CISA KEV Dec 17: PingAM username collision privilege escalation, Barracuda and Drupal](../ops/cisa-kev-december-17-2026-pingam.md)
 - [CISA KEV November 18, 2026 (LiteLLM, Apache Axis, REDCap, Synology)](../ops/cisa-kev-litellm-axis-redcap-synology-november-18-2026.md)
 - [CISA KEV November 20, 2026 (VMware vCenter, Apache Roller, SAP NetWeaver, Cisco Expressway)](../ops/cisa-kev-vmware-vcenter-apache-roller-sap-cisco-november-20-2026.md)
 - [CISA KEV September 10-11, 2026 additions](../ops/cisa-kev-screenconnect-artifactory-gitlab-mikrotik-september-10-11-2026.md)
@@ -10357,6 +10366,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Polymarket npm wallet-drainer packages](../ops/polymarket-npm-wallet-drainer.md)
 - [StegoAd Edge extension steganography campaign](../ops/stegoad-edge-extension-steganography-campaign.md)
 - [workerd / Cloudflare Code Mode](../tools/workerd-code-mode-sandbox-escape-cross-tenant-heap-swipe.md)
+
+## Cloudflare-Workers
+- [Dep-refresh PyPI cluster: import-time remote job C2 across three packages](../ops/dep-refresh-pypi-import-time-remote-job-cluster-december-2026.md)
 
 ## cloudflare-workers
 - [`ticket-symbol-stream-native` (npm): the manifest URL is the payload, served by a Workers receiver](../tools/ticket-symbol-stream-native-npm-direct-url-dependency-cloudflare-workers-receiver-depx-research-november-2026.md)
@@ -11171,6 +11183,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## critical
 - [CISA KEV adds ONLYOFFICE Workspace and VMware vCenter flaws (Dec 15, 2026)](../ops/cisa-kev-onlyoffice-vcenter-december-15-2026.md)
+- [CISA KEV Dec 17: PingAM username collision privilege escalation, Barracuda and Drupal](../ops/cisa-kev-december-17-2026-pingam.md)
 - [Cosmos EVM vesting-account balance overflow exploited across six chains](../ops/cosmos-evm-vesting-balance-overflow-exploited-august-2026.md)
 
 ## Critical cyber capability
@@ -13942,6 +13955,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## dropper
 - [`devready-doctor` (PyPI): a `.pth` startup-hook dropper that stays silent until one env var is set](../tools/devready-doctor-pypi-pth-startup-hook-dropper-env-var-arm-kam193-november-2026.md)
+- [Go module malware: slv copy, go-rpc dropper, guuidx loader and npm dynamoveto backdoor](../ops/go-module-malware-slv-gorpc-guuuidx-dynamoveto-november-2026.md)
 - [procwire / routecraft npm Windows dropper](../ops/procwire-routecraft-npm-windows-dropper.md)
 
 ## Drupal
@@ -16123,6 +16137,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## Go
 - [BufferZoneCorp RubyGems / Go module CI poisoning](../ops/bufferzonecorp-ruby-go-ci-poisoning.md)
 - [Gitea diffpatch Git-hook RCE added to CISA KEV (CVE-2026-60004)](../ops/gitea-cve-2026-60004-diffpatch-git-hook-rce-kev-august-25-2026.md)
+- [Go module malware: slv copy, go-rpc dropper, guuidx loader and npm dynamoveto backdoor](../ops/go-module-malware-slv-gorpc-guuuidx-dynamoveto-november-2026.md)
 - [GoCaracal: Dark Caracal's Go malware framework with an Ethereum smart-contract C2 fallback](../tools/gocaracal-dark-caracal-ethereum-smart-contract-c2-fallback.md)
 - [Ollama P2P cryptominer RAT campaign](../ops/ollama-p2p-cryptominer-rat.md)
 - [Operation Muck and Load GitHub lure network](../ops/operation-muck-and-load-github-lure-network.md)
@@ -17193,6 +17208,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## implant
 - [BINDCLOAK](../tools/bindcloak.md)
 
+## import-time
+- [Dep-refresh PyPI cluster: import-time remote job C2 across three packages](../ops/dep-refresh-pypi-import-time-remote-job-cluster-december-2026.md)
+
 ## import-time execution
 - [Joyfill npm blockchain-RAT compromise](../ops/joyfill-npm-blockchain-rat-compromise.md)
 - [Lazarus-linked Rollup polyfill npm malware](../ops/lazarus-rollup-polyfill-npm-malware.md)
@@ -18227,6 +18245,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## KEV
 - [CISA KEV adds 22 vulnerabilities, including FortiWeb, Cisco ASA and IIS2Bleed](../ops/cisa-kev-december-16-2026-batch.md)
 - [CISA KEV adds ONLYOFFICE Workspace and VMware vCenter flaws (Dec 15, 2026)](../ops/cisa-kev-onlyoffice-vcenter-december-15-2026.md)
+- [CISA KEV Dec 17: PingAM username collision privilege escalation, Barracuda and Drupal](../ops/cisa-kev-december-17-2026-pingam.md)
 - [Cisco ASA and FTD CVE-2026-131524: CVSS 10.0 VPN RCE exploited](../ops/cisco-asa-ftd-cve-2026-131524-cvss-10-vpn-rce-december-2026.md)
 - [Drupal Core CVE-2026-9082 exploitation](../ops/drupal-core-cve-2026-9082-exploitation.md)
 - [FortiWeb CVE-2026-142383: unauthenticated attackers plant backdoor admins](../ops/fortiweb-cve-2026-142383-exploited-backdoor-admins-december-2026.md)
@@ -18954,6 +18973,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## LOADLOOP
 - [UAC-0145 ClickFix, SMARTAXE, and COWARDDUCK campaign](../ops/uac-0145-clickfix-smartaxe-cowardduck.md)
 
+## loan-scam
+- [setarekadivar1 npm fleet: 36 packages redirect mobile visitors to loan pages](../ops/setarekadivar1-npm-mobile-loan-redirect-fleet-december-2026.md)
+
 ## local API
 - [DeepSeek Harness CVE-2026-82533](../tools/deepseek-harness-cve-2026-82533-agent-sandbox-escape.md)
 
@@ -19418,9 +19440,11 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [`robdotty` npm six-name cohort, every published version is a one-line `require()` shim whose ONLY…](../tools/robdotty-flexmr-offregistry-url-deps-creditslib-npm-october-2026.md)
 - [`ticket-symbol-stream-native` (npm): the manifest URL is the payload, served by a Workers receiver](../tools/ticket-symbol-stream-native-npm-direct-url-dependency-cloudflare-workers-receiver-depx-research-november-2026.md)
 - [asyn-scan PyPI package: pickle-loaded infostealer on every CLI run](../ops/asyn-scan-pypi-remote-pickle-infostealer-december-2026.md)
+- [Dep-refresh PyPI cluster: import-time remote job C2 across three packages](../ops/dep-refresh-pypi-import-time-remote-job-cluster-december-2026.md)
 - [DirtyBlanket](../ops/dirtyblanket-npm-express-clone-linux-worm-wayback-codeberg-aur-chaos-tor-safedep-september-2026.md)
 - [dsh-native / @keer1024/dsh-native, the seizure took the bare name; the maintainer's scoped twin…](../ops/dsh-native-keer1024-npm-seizure-scoped-twin-survival-rollback-to-stage-rust-worker-exe-october-2026.md)
 - [email-template-generator npm package: remote EJS template RCE backdoor](../ops/email-template-generator-npm-remote-ejs-rce-december-2026.md)
+- [Go module malware: slv copy, go-rpc dropper, guuidx loader and npm dynamoveto backdoor](../ops/go-module-malware-slv-gorpc-guuuidx-dynamoveto-november-2026.md)
 - [MALFEX: one Portuguese-language npm operator, twelve packages, two delivery arms, three years of…](../ops/malfex-npm-single-operator-two-arms-function-flag-14-month-unadvised-postinstall-cloudsek-september-2026.md)
 - [npm 55.33.111 shelf: forty ReversingLabs rows, fake SDK names, one inflated version fingerprint](../tools/npm-55-33-111-shelf-reversinglabs-backlog-fake-example-sdk-names-inflated-semver-november-2026.md)
 - [npm install beacons: bootstrapper-takata DNS exfil and eslint-plugin webhook](../ops/npm-install-beacons-bootstrapper-takata-eslint-plugin-december-2026.md)
@@ -19430,6 +19454,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [pyhrev PyPI campaign: build backend backdoors host SQLite databases](../ops/pyhrev-pypi-build-backend-backdoor-campaign-december-2026.md)
 - [RubyGems "Wallet Guard" fleet, 48-gem single-account campaign](../ops/rubygems-wallet-guard-mitm-wgkit-crypto-theft-fleet-reqthrottle-october-2026.md)
 - [RubyGems 24-gem crypto-utility fleet, the `45.138.12.177` C2 RETURNS under fresh names](../ops/rubygems-crypto-utils-24-gem-fleet-c2-return-reqthrottle-grammar-45-138-12-177-october-2026.md)
+- [setarekadivar1 npm fleet: 36 packages redirect mobile visitors to loan pages](../ops/setarekadivar1-npm-mobile-loan-redirect-fleet-december-2026.md)
 - [Six queue-only npm and Go names still on shelves: eval-in-pem loader, import stealer, open-URL RCE](../tools/npm-go-queue-only-sextet-selfsigned-generator-ai-persona-dynamoveto-go-inits-november-2026.md)
 - [The `*-testmetest` npm wave](../ops/testmetest-npm-binding-gyp-worm-test-wave-hostage-wipe-october-2026.md)
 - [The `@accenturecodefoundry` scope squat](../ops/accenturecodefoundry-npm-fake-scope-hex-hostname-username-exfil-azurewebsites-october-2026.md)
@@ -21192,6 +21217,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [forge-jsxy](../tools/forge-jsxy.md)
 - [GitHub / Packagist postinstall hook campaign](../ops/github-packagist-postinstall-hook-campaign.md)
 - [Glassworm developer supply-chain botnet](../ops/glassworm-developer-supply-chain-botnet.md)
+- [Go module malware: slv copy, go-rpc dropper, guuidx loader and npm dynamoveto backdoor](../ops/go-module-malware-slv-gorpc-guuuidx-dynamoveto-november-2026.md)
 - [Graphalgo crosses ecosystems](../ops/graphalgo-go-terraform-cross-ecosystem-spread-aikido-september-2026.md)
 - [GSUT `@gsutevil/hta-stage` HTA/WSH MSI loader + `hta-ui` Banco do Brasil landing templates](../tools/gsut-hta-stage-loader-banco-do-brasil-landing-templates-npm-september-2026.md)
 - [html-to-gutenberg / fetch-page-assets VS Code blockchain stealer](../ops/html-to-gutenberg-fetch-page-assets-vscode-blockchain-stealer.md)
@@ -21242,6 +21268,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [RedC2 4.0 (RedShell Linux beacon) and the trojanized-npm delivery wave](../tools/redc2.md)
 - [SANDWORM_MODE AI-toolchain npm worm](../ops/sandworm-mode-ai-toolchain-worm.md)
 - [Sentry MCP Agentjacking](../patterns/sentry-mcp-agentjacking.md)
+- [setarekadivar1 npm fleet: 36 packages redirect mobile visitors to loan pages](../ops/setarekadivar1-npm-mobile-loan-redirect-fleet-december-2026.md)
 - [Six queue-only npm and Go names still on shelves: eval-in-pem loader, import stealer, open-URL RCE](../tools/npm-go-queue-only-sextet-selfsigned-generator-ai-persona-dynamoveto-go-inits-november-2026.md)
 - [SlugFest](../patterns/slugfest-npm-trusted-publishing-github-slug-reclaim-bloom-october-2026.md)
 - [Solana FakeFix npm / PyPI developer stealer](../ops/solana-fakefix-npm-pypi-developer-stealer.md)
@@ -22318,6 +22345,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CISA KEV August 26, 2026 additions](../ops/cisa-kev-citrix-sql-server-august-26-2026.md)
 - [CISA KEV August 27, 2026 additions](../ops/cisa-kev-owncloud-linux-artifactory-august-27-2026.md)
 - [CISA KEV August 4 additions: N-central, Tomcat, and Langflow](../ops/cisa-kev-n-central-tomcat-langflow-august-4-2026.md)
+- [CISA KEV Dec 17: PingAM username collision privilege escalation, Barracuda and Drupal](../ops/cisa-kev-december-17-2026-pingam.md)
 - [CISA KEV November 18, 2026 (LiteLLM, Apache Axis, REDCap, Synology)](../ops/cisa-kev-litellm-axis-redcap-synology-november-18-2026.md)
 - [CISA KEV November 20, 2026 (VMware vCenter, Apache Roller, SAP NetWeaver, Cisco Expressway)](../ops/cisa-kev-vmware-vcenter-apache-roller-sap-cisco-november-20-2026.md)
 - [CISA KEV September 10-11, 2026 additions](../ops/cisa-kev-screenconnect-artifactory-gitlab-mikrotik-september-10-11-2026.md)
@@ -22368,6 +22396,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [DarkSword / GHOSTBLADE iOS exploit infrastructure](../ops/darksword-ghostblade-ios-exploit-infrastructure.md)
 - [DCloud Uni-App scam infrastructure ecosystem](../ops/dcloud-uni-app-scam-infrastructure.md)
 - [Deep-Live-Cam (96.6k-star face-swap app) supply-chain compromise](../ops/deep-live-cam-python-dependency-supply-chain-clipboard-hijacker-safedep-september-2026.md)
+- [Dep-refresh PyPI cluster: import-time remote job C2 across three packages](../ops/dep-refresh-pypi-import-time-remote-job-cluster-december-2026.md)
 - [Dependency-confusion probe wave: npm packages beacon to interactsh OAST collectors](../ops/oast-dependency-confusion-probe-wave-npm-december-2026.md)
 - [DEUTZ SerDia updater supply chain attack: agentic framework drives credential theft](../ops/deutz-serdia-updater-supply-chain-agentic-artex-december-2026.md)
 - [DirtyBlanket](../ops/dirtyblanket-npm-express-clone-linux-worm-wayback-codeberg-aur-chaos-tor-safedep-september-2026.md)
@@ -22425,6 +22454,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [GitLab GraphQL CVE-2026-19478 / CVE-2026-19650 critical patch](../ops/gitlab-graphql-cve-2026-19478-19650-critical-patch.md)
 - [GitLab Oj notebook-diff authenticated RCE chain](../ops/gitlab-oj-notebook-diff-authenticated-rce.md)
 - [Glassworm developer supply-chain botnet](../ops/glassworm-developer-supply-chain-botnet.md)
+- [Go module malware: slv copy, go-rpc dropper, guuidx loader and npm dynamoveto backdoor](../ops/go-module-malware-slv-gorpc-guuuidx-dynamoveto-november-2026.md)
 - [GodDamn ransomware PoisonX BYOVD activity](../ops/goddamn-ransomware-poisonx-byovd.md)
 - [Gogs CVE-2026-52813 path-traversal RCE (and CVE-2026-52810 push bypass, GHSA-6vxv-wg6j-5qwp XSS)](../ops/gogs-cve-2026-52813-path-traversal-rce.md)
 - [Google GTG](../ops/google-gtg-undercover-analyst-teampcp-infiltration-labscon-september-2026.md)
@@ -22622,6 +22652,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [ServiceNow AI Platform August 27, 2026 advisory](../ops/servicenow-ai-platform-august-27-2026-three-cvss-10-unauthenticated-flaws.md)
 - [ServiceNow AI Platform CVE-2026-6875 exploitation](../ops/servicenow-ai-platform-cve-2026-6875-exploitation.md)
 - [ServiceNow instance unauthenticated table-query exploitation](../ops/servicenow-instance-unauthenticated-table-query-exploitation.md)
+- [setarekadivar1 npm fleet: 36 packages redirect mobile visitors to loan pages](../ops/setarekadivar1-npm-mobile-loan-redirect-fleet-december-2026.md)
 - [SHADOW-AETHER AI-augmented Latin America intrusions](../ops/shadow-aether-ai-augmented-latam-intrusions.md)
 - [Shattering the Dream: Lazarus "Operation Dream Job" job-offer zero-day campaign](../ops/lazarus-operation-dream-job-shattering-the-dream.md)
 - [Shellpanel Dec 2026 wave: hijacked GitHub CI scans the internet for secrets](../ops/shellpanel-github-ci-internet-scanner-campaign-december-2026.md)
@@ -23705,6 +23736,12 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## Pimcore Studio
 - [Pimcore Studio](../ops/pimcore-studio-dataobject-rce-php-object-injection-cve-2026-55634-batch-august-28-2026.md)
 
+## Ping Identity
+- [CISA KEV Dec 17: PingAM username collision privilege escalation, Barracuda and Drupal](../ops/cisa-kev-december-17-2026-pingam.md)
+
+## PingAM
+- [CISA KEV Dec 17: PingAM username collision privilege escalation, Barracuda and Drupal](../ops/cisa-kev-december-17-2026-pingam.md)
+
 ## pinggy.io
 - [`mrcl2suhail` (PyPI), a bare-socket reverse shell inside a document-integrity costume](../tools/mrcl2suhail-pypi-bare-socket-reverse-shell-pinggy-tunnel-november-2026.md)
 
@@ -24171,6 +24208,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## privilege-escalation
 - [Azure AI Foundry CVSS 10.0 missing-auth privilege escalation](../ops/azure-ai-foundry-cve-2026-85889-cvss10-missing-auth-privilege-escalation-september-2026.md)
+- [CISA KEV Dec 17: PingAM username collision privilege escalation, Barracuda and Drupal](../ops/cisa-kev-december-17-2026-pingam.md)
 - [Veeam Agent for Microsoft Windows CVE-2026-32996](../tools/veeam-agent-windows-cve-2026-32996-session-uid-log-leak-system-lpe-active-exploitation-arcticwolf-september-2026.md)
 
 ## privileged proxy
@@ -24555,6 +24593,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [binding.gyp npm CI/CD worm](../ops/binding-gyp-npm-cicd-worm.md)
 - [ChocoPoC](../tools/chocopoc.md)
 - [ChocoPoC fake PoC supply-chain campaign](../ops/chocopoc-fake-poc-supply-chain-campaign.md)
+- [Dep-refresh PyPI cluster: import-time remote job C2 across three packages](../ops/dep-refresh-pypi-import-time-remote-job-cluster-december-2026.md)
 - [Dependabot cross-ecosystem malware advisory alerts](../patterns/dependabot-cross-ecosystem-malware-alerts.md)
 - [Glassworm developer supply-chain botnet](../ops/glassworm-developer-supply-chain-botnet.md)
 - [Julia CI secrets compromise: reused sealing key exposed ecosystem credentials](../ops/julia-ci-secrets-compromise-reused-sealing-key-december-2026.md)
@@ -25352,6 +25391,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [The `npmjs.it.com` agent pair](../ops/npmjs-it-com-gradle-masquerade-full-rce-agent-pair-september-2026.md)
 
 ## remote-code-execution
+- [Dep-refresh PyPI cluster: import-time remote job C2 across three packages](../ops/dep-refresh-pypi-import-time-remote-job-cluster-december-2026.md)
 - [httpx Ruby gem: Oj object-mode deserialization RCE (CVE-2026-129784)](../ops/httpx-ruby-gem-oj-object-mode-deserialization-rce-cve-2026-129784-jfrog-november-2026.md)
 - [Unbound DNSSEC validator](../tools/unbound-dnssec-dnskey-compression-pointer-heap-overflow-cve-2026-81642-nlnetlabs-september-2026.md)
 
@@ -28098,6 +28138,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [GitHub Actions deployment poisoning](../patterns/deployment-poisoning-github-actions.md)
 - [GitHub Actions OIDC subject-claim collisions](../patterns/github-actions-oidc-subject-claim-collisions.md)
 - [Glassworm developer supply-chain botnet](../ops/glassworm-developer-supply-chain-botnet.md)
+- [Go module malware: slv copy, go-rpc dropper, guuidx loader and npm dynamoveto backdoor](../ops/go-module-malware-slv-gorpc-guuuidx-dynamoveto-november-2026.md)
 - [Google GTG](../ops/google-gtg-undercover-analyst-teampcp-infiltration-labscon-september-2026.md)
 - [Graphalgo crosses ecosystems](../ops/graphalgo-go-terraform-cross-ecosystem-spread-aikido-september-2026.md)
 - [GSUT `@gsutevil/hta-stage` HTA/WSH MSI loader + `hta-ui` Banco do Brasil landing templates](../tools/gsut-hta-stage-loader-banco-do-brasil-landing-templates-npm-september-2026.md)
@@ -28167,6 +28208,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [RubyGems solana-keypair: extconf.rb credential stealer at gem install](../ops/rubygems-solana-keypair-extconf-build-time-credential-stealer-webhook-site-november-2026.md)
 - [SANDWORM_MODE AI-toolchain npm worm](../ops/sandworm-mode-ai-toolchain-worm.md)
 - [ScarCruft Yanbian game-platform supply-chain attack](../ops/scarcruft-yanbian-game-platform-supply-chain.md)
+- [setarekadivar1 npm fleet: 36 packages redirect mobile visitors to loan pages](../ops/setarekadivar1-npm-mobile-loan-redirect-fleet-december-2026.md)
 - [Shellpanel Dec 2026 wave: hijacked GitHub CI scans the internet for secrets](../ops/shellpanel-github-ci-internet-scanner-campaign-december-2026.md)
 - [shopsprint/decimal Go typosquat DNS backdoor](../ops/shopsprint-decimal-go-typosquat-dns-backdoor.md)
 - [Sicoob.Sdk NuGet banking certificate stealer](../ops/sicoob-sdk-nuget-banking-certificate-stealer.md)
@@ -29200,6 +29242,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## traffic-fraud
 - [Chrome live-wallpaper extension ad-fraud network](../ops/chrome-live-wallpaper-extension-ad-fraud.md)
 
+## traffic-redirect
+- [setarekadivar1 npm fleet: 36 packages redirect mobile visitors to loan pages](../ops/setarekadivar1-npm-mobile-loan-redirect-fleet-december-2026.md)
+
 ## Trail of Bits
 - [State divergence enables unauthorized access: Provenance marker module anyone-can-pass check](../patterns/provenance-marker-state-divergence-access-control.md)
 - [VMs won't contain cyber-capable agents: GPT-5.6-Cyber escapes QEMU/KVM three times](../patterns/vms-wont-contain-cyber-capable-agents-trail-of-bits.md)
@@ -29466,6 +29511,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Deep-Live-Cam (96.6k-star face-swap app) supply-chain compromise](../ops/deep-live-cam-python-dependency-supply-chain-clipboard-hijacker-safedep-september-2026.md)
 - [faster-axios / turbo-axios Epsilon Stealer npm campaign](../ops/faster-axios-turbo-axios-epsilon-stealer.md)
 - [Funnull RingH23 and MacCMS supply-chain attacks](../ops/funnull-ringh23-maccms-supply-chain.md)
+- [Go module malware: slv copy, go-rpc dropper, guuidx loader and npm dynamoveto backdoor](../ops/go-module-malware-slv-gorpc-guuuidx-dynamoveto-november-2026.md)
 - [Hunt.io global smishing infrastructure campaign](../ops/huntio-global-smishing-government-postal-telecom.md)
 - [Lazarus-linked Rollup polyfill npm malware](../ops/lazarus-rollup-polyfill-npm-malware.md)
 - [Microsoft Teams external-chat phishing](../patterns/microsoft-teams-external-chat-phishing.md)
