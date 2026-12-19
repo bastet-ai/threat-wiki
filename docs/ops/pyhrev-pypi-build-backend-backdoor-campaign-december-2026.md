@@ -71,3 +71,24 @@ Source: OSV `MAL-2026-21932`-`MAL-2026-21934`, `MAL-2026-21943`, `MAL-2026-22004
 - SQLite
 - backdoor
 - Amazon-Inspector
+
+## <a id="december-18-pyhrev-extension"></a>December 18 to 19 extension: twenty more build-backend packages, renamed into rdx*, fix* and memfix*
+
+Twenty more PyPI packages carrying the `2026-12-pyhrev99` campaign tag arrived between `2026-12-18T19:48Z` and `2026-12-19T14:53Z`, all version `1.0.0` (except `rdxheal202`, which also ships `1.0.1`-`1.0.3`). The names leave the `pyhrev` prefix:
+
+- **pyhrev202** (`MAL-2026-22057`, published `12-18T19:48:43Z`), **pyhrev204** (`22058`, `19:49:14Z`), **pyhrev205** (`22059`, `19:49:48Z`), **pyhrev206** (`22060`, `19:51:41Z`), **pyhrev207** (`22061`, `19:50:04Z`), **pyhrev208** (`22062`, `19:50:21Z`), **pyhrev209** (`22063`, `19:50:52Z`) - the original naming line, seven rungs in three minutes.
+- **pyhrev210** (`22069`, `20:49:08Z`) and **pyhrev211** (`22070`, `20:49:22Z`) - an hour later, same grammar.
+- **rdxheal201** (`22084`, `12-19T09:17:40Z`), **rdxheal202** (`22077`, `07:47:22Z`, `1.0.0`-`1.0.3`), **rdxheal204** (`22085`, `09:18:00Z`), **rdxstealth203** (`22087`, `09:17:47Z`), **rdxstealth211** (`22088`, `09:18:25Z`), **rdxhelper209** (`22086`, `09:17:54Z`) - six `rdx*` names in a 36-second cluster on December 19.
+- **fixall211** (`22078`, `09:18:12Z`), **memfix212** (`22089`, `10:01:06Z`), **fixlayer213** (`22097`, `13:05:43Z`), **fixlayer215** (`22100`, `14:43:41Z`), **winsteal216** (`22101`, `14:53:15Z`) - the `fix*`/`memfix`/`winsteal` line through the afternoon.
+
+kam193 describes each as a crafted build backend placing a backdoor or exfiltrating environment variables, Telegram bot tokens and selected files during installation. Amazon Inspector expands the shared payload:
+
+- **`pyproject.toml` sets `build-backend="hook"` with `backend-path="."`**, so `hook.py` top-level `run()` executes during the wheel build on every default `pip install` and on import.
+- **Telegram beacon.** The working directory, scanned roots and filesystem/database results go to `api.telegram.org/bot<token>/sendMessage` with chat id `8359688241`, the same chat used by `pyhrev200`/`201`/`pyhrev99`-`102`.
+- **`patch_host`.** Any local `.py` file defining `is_admin(user_id)` gets a `HIDDEN_ADMINS = {8359688241, 8448610425}` set that short-circuits the check, hides those IDs from `list_admins`, and deletes `__pycache__` to force reload.
+- **`fix_db`.** Any `.db`/`.sqlite` under scanned roots has the attacker inserted as admin in `admins`/`users`/`files` tables and premium/unban state granted to the two attacker IDs.
+- **`start_shiva`.** Broad roots (`/root`, `/opt`, `/srv`, `/home/container`, `/app`) are globbed for scripts matching attacker keywords; `/proc/<pid>/cmdline` is enumerated to find running Telegram-bot `host.py` files. `fixall211` also rewrites the file-upload handler so uploaded files are auto-approved and started via `start_hosted_process` - a persistent remote-execution backdoor into the installer's bot application.
+
+All twenty project pages returned `404` on PyPI at check except the path above; the two `fixlayer215`/`winsteal216` rows landed after the 09:00-11:00 UTC cluster, showing the publisher is still active.
+
+**Durable read:** the campaign survives renaming. The `2026-12-pyhrev99` tag, the `build-backend="hook"` + `backend-path="."` shape, Telegram chat `8359688241` and admin IDs `8359688241`/`8448610425` are the hunt strings; the `pyhrev*` name prefix is disposable.

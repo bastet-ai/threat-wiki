@@ -7,6 +7,15 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "Crypto-wallet PyPI fleet: 14 packages steal keys and POST to b1twallet.org (Dec 18)": ops/cryptowallet-pypi-stealer-fleet-b1twallet-december-2026.md
+      - "CryRaster npm: SVG logo hides a 64 MB installer and CryBound RAT (Dec 18)": ops/cryraster-npm-svg-stego-crybound-rat-december-2026.md
+      - "CISA KEV Dec 18: eight Mitel MiCollab flaws and two Acronis plugin bugs": ops/cisa-kev-december-18-2026-micollab-acronis.md
+      - "Node.js CVE-2026-143945: JSON.parse use-after-free can crash or run code (Dec 17)": ops/nodejs-v8-json-parser-use-after-free-cve-2026-143945-december-2026.md
+      - "The Com identity-centric extortion: cloud lateral movement from stolen sessions": ops/the-com-identity-centric-extortion-cloud-lateral-movement-unit42-december-2026.md
+      - "qorin-ui PyPI cluster: install-time wallet stealer with Polygon contract C2 (Dec 19)": ops/qorin-ui-pypi-build-time-wallet-stealer-cluster-december-2026.md
+      - "create-shopnex-app npm: postinstall sends the installer npm token to a Worker (Dec 17)": ops/create-shopnex-app-npm-token-exfil-december-2026.md
+      - "npm and PyPI Dec 18 shelf batch: husks, GHSA mirrors and a pentest cohort": ops/december-18-2026-npm-pypi-mixed-shelf-batch.md
+      - "RubyGems: ErisRubyBackend eval server and rgsectest path-traversal fixture (Dec 17)": ops/rubygems-december-2026-erisrubybackend-eval-server-rgsectest-traversal.md
       - "Dep-refresh PyPI cluster: import-time remote job C2 in three packages (Dec 17)": ops/dep-refresh-pypi-import-time-remote-job-cluster-december-2026.md
       - "setarekadivar1 npm fleet: 36 packages redirect mobile visitors to loan pages (Dec 17)": ops/setarekadivar1-npm-mobile-loan-redirect-fleet-december-2026.md
       - "Go module malware: slv copy, go-rpc dropper, guuidx loader, dynamoveto npm (Dec 17)": ops/go-module-malware-slv-gorpc-guuuidx-dynamoveto-november-2026.md
