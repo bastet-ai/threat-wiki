@@ -7,6 +7,13 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "HashiCorp CI bots and HCP Terraform access: seven payload waves in 12 repos (Dec 5-9)": ops/hashicorp-ci-bots-hcp-terraform-unauthorized-access-december-2026.md
+      - "Fivetran Terraform provider CI theft: six payloads left in commits and artifacts (Dec 8-9)": ops/fivetran-terraform-provider-ci-secret-theft-stepsecurity-december-2026.md
+      - "massimotest2028 PR attack: gemini-cli CI secrets and Vercel/Netlify previews (Dec 18-19)": ops/massimotest2028-pull-request-ci-attack-gemini-cli-vercel-netlify-december-2026.md
+      - "T-Mobile npm cluster: 37 packages depend on a mutable paste.rs URL (Dec 20)": ops/tmobile-dependency-confusion-paste-rs-npm-cluster-december-2026.md
+      - "PyPI CI-helper cluster: four .pth packages give a remote shell at install (Dec 21)": ops/pypi-ci-helper-pth-remote-shell-cluster-december-2026.md
+      - "crates.io rogue batch: three OAST beacon crates and a poll-loop loader (Dec 19-21)": ops/crates-io-rogue-crate-batch-issuer-node-numkeys-tessera-december-2026.md
+      - "npm and PyPI Dec 20-21 shelf batch: husks, version corpses and canaries": ops/december-20-2026-npm-pypi-shelf-batch.md
       - "Crypto-wallet PyPI fleet: 14 packages steal keys and POST to b1twallet.org (Dec 18)": ops/cryptowallet-pypi-stealer-fleet-b1twallet-december-2026.md
       - "CryRaster npm: SVG logo hides a 64 MB installer and CryBound RAT (Dec 18)": ops/cryraster-npm-svg-stego-crybound-rat-december-2026.md
       - "CISA KEV Dec 18: eight Mitel MiCollab flaws and two Acronis plugin bugs": ops/cisa-kev-december-18-2026-micollab-acronis.md
