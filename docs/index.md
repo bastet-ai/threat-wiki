@@ -8,10 +8,10 @@ Threat intelligence notes, group profiles, named-person records, and defensive g
 
 ## Popular this week
 <!-- popular-this-week:auto -->
-_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-15 UTC (30887 of ~864 on-page requests attributable; 89 of 864 path batches ok)._
-- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 747 reads
-- [Booba Project](/actors/booba-project/) — 117 reads
-- [Source index](/notes/source-index/) — 112 reads
+_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-16 UTC (31324 of ~871 on-page requests attributable; 96 of 871 path batches ok)._
+- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 771 reads
+- [Booba Project](/actors/booba-project/) — 132 reads
+- [Source index](/notes/source-index/) — 114 reads
 - [FDMTP](/tools/fdmtp/) — 106 reads
 - [OpenAI Codex issue-labeler chain: prompt injection to npm publish keys](/ops/openai-codex-issue-labeler-prompt-injection-sandbox-escape-coreclr-memory-cache-poisoning-npm-publish-chain-depi-november-2026/) — 95 reads
 - [Fail2Install: Drupal anonymous installer reopen to RCE, KEV'd Nov 24](/ops/drupal-fail2install-installer-reinstall-rce-cve-2026-132165-kev-november-2026/) — 94 reads
