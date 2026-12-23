@@ -231,7 +231,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [AI workflow](#ai-workflow) (1)
 - [AI zero-day](#ai-zero-day) (1)
 - [ai-abuse](#ai-abuse) (1)
-- [ai-agent](#ai-agent) (2)
+- [ai-agent](#ai-agent) (3)
 - [ai-agent-supply-chain](#ai-agent-supply-chain) (1)
 - [AI-assisted](#ai-assisted) (1)
 - [AI-assisted C2](#ai-assisted-c2) (1)
@@ -1194,7 +1194,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [credential theft](#credential-theft) (92)
 - [credential-leak](#credential-leak) (1)
 - [credential-stealer](#credential-stealer) (2)
-- [credential-theft](#credential-theft) (64)
+- [credential-theft](#credential-theft) (65)
 - [credentials](#credentials) (1)
 - [credit card theft](#credit-card-theft) (1)
 - [crimeware](#crimeware) (1)
@@ -2530,8 +2530,8 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [GitHub tokens](#github-tokens) (2)
 - [GitHub tool hosting](#github-tool-hosting) (1)
 - [github-abuse](#github-abuse) (1)
+- [github-actions](#github-actions) (3)
 - [GitHub-Actions](#github-actions) (10)
-- [github-actions](#github-actions) (2)
 - [GitHub-Advisories](#github-advisories) (4)
 - [GitHub-Artifacts](#github-artifacts) (1)
 - [github-c2](#github-c2) (1)
@@ -4005,7 +4005,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [operational resilience](#operational-resilience) (1)
 - [operational security](#operational-security) (1)
 - [operational technology](#operational-technology) (2)
-- [operations](#operations) (366)
+- [operations](#operations) (367)
 - [operator lockout](#operator-lockout) (1)
 - [operator-continuity](#operator-continuity) (1)
 - [operator-linked shell](#operator-linked-shell) (2)
@@ -4013,7 +4013,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [OphimCMS](#ophimcms) (1)
 - [opportunistic exploitation](#opportunistic-exploitation) (1)
 - [opportunistic scanning](#opportunistic-scanning) (1)
-- [ops](#ops) (538)
+- [ops](#ops) (539)
 - [OPSEC](#opsec) (1)
 - [OPSEC failure](#opsec-failure) (1)
 - [Opsec failure](#opsec-failure) (1)
@@ -5023,7 +5023,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [ShadowPad](#shadowpad) (4)
 - [Shadowserver](#shadowserver) (1)
 - [Shadowserver Foundation](#shadowserver-foundation) (1)
-- [Shai-Hulud](#shai-hulud) (15)
+- [Shai-Hulud](#shai-hulud) (16)
 - [shai-hulud-lineage](#shai-hulud-lineage) (1)
 - [SHARDLOADER](#shardloader) (2)
 - [SHARE Foundation](#share-foundation) (1)
@@ -5374,7 +5374,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [supply chain](#supply-chain) (29)
 - [supply chain attack](#supply-chain-attack) (19)
 - [supply chain compromise](#supply-chain-compromise) (1)
-- [supply-chain](#supply-chain) (190)
+- [supply-chain](#supply-chain) (191)
 - [supply-chain attack](#supply-chain-attack) (2)
 - [supply-chain attribution](#supply-chain-attribution) (1)
 - [supply-chain integrity](#supply-chain-integrity) (1)
@@ -6121,7 +6121,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [World Cup](#world-cup) (1)
 - [world-readable-log](#world-readable-log) (1)
 - [world-writable socket](#world-writable-socket) (1)
-- [worm](#worm) (21)
+- [worm](#worm) (22)
 - [worm-like propagation](#worm-like-propagation) (1)
 - [WP Maps Pro](#wp-maps-pro) (1)
 - [WP Squared](#wp-squared) (1)
@@ -7240,6 +7240,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## ai-agent
 - [`@leadstack/crm-connect` (npm): the installer that plants a root Telegram agent](../ops/leadstack-crm-connect-npm-root-agent-installer-telegram-rce-72-62-1-108-november-2026.md)
+- [AI Hulud Shai-Hulud variant poisoning AI agent config files](../ops/ai-hulud-shai-hulud-agent-config-poisoning.md)
 - [HackerBot Claw](../actors/hackerbot-claw.md)
 
 ## ai-agent-supply-chain
@@ -11213,6 +11214,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [`caspian-client` (PyPI): fake Sentry reporter exfiltrates env, polls a bare IP for commands](../tools/caspian-client-pypi-fake-sentry-telemetry-bare-ip-poller-201-79-44-36-november-2026.md)
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
 - [actions-cool GitHub Actions tag compromise](../ops/actions-cool-github-actions-tag-compromise.md)
+- [AI Hulud Shai-Hulud variant poisoning AI agent config files](../ops/ai-hulud-shai-hulud-agent-config-poisoning.md)
 - [APT29](../actors/apt29-cozy-bear-midnight-blizzard.md)
 - [Atomic Arch AUR package hijack](../ops/atomic-arch-aur-package-hijack.md)
 - [binding.gyp npm CI/CD worm](../ops/binding-gyp-npm-cicd-worm.md)
@@ -16202,6 +16204,11 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## github-abuse
 - [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
 
+## github-actions
+- [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
+- [AI Hulud Shai-Hulud variant poisoning AI agent config files](../ops/ai-hulud-shai-hulud-agent-config-poisoning.md)
+- [supplychain.local](../ops/supplychain-local-memtensor-npm-pypi-go-worm-aikido-september-2026.md)
+
 ## GitHub-Actions
 - [bex-co/bex CI secrets exfiltrated through public GitHub Actions logs](../ops/bex-co-bex-ci-secrets-public-actions-logs-stepsecurity-december-2026.md)
 - [Fivetran CI secret theft: six payloads and a Go init() exfiltrator (Dec 8-9)](../ops/fivetran-terraform-provider-ci-secret-theft-stepsecurity-december-2026.md)
@@ -16213,10 +16220,6 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Shellpanel Dec 2026 wave: hijacked GitHub CI scans the internet for secrets](../ops/shellpanel-github-ci-internet-scanner-campaign-december-2026.md)
 - [WFX Phantom CI secret stealer](../ops/wfx-phantom-github-actions-secret-stealer-stolen-tokens-flyio-app-telegram-exfil-run-deletion-november-2026.md)
 - [WPPConnect pipeline compromise: provenance proved the build, not the review](../ops/wppconnect-npm-release-pipeline-compromise-trusted-publisher-slsa-provenance-force-push-stepsecurity-november-2026.md)
-
-## github-actions
-- [`fontcase` (PyPI)](../ops/fontcase-pypi-github-staged-infostealer-font-atlas-costume-unicodeces-kam193-october-2026.md)
-- [supplychain.local](../ops/supplychain-local-memtensor-npm-pypi-go-worm-aikido-september-2026.md)
 
 ## GitHub-Advisories
 - [The `@pkgship` frp binary-mirror scope](../tools/pkgship-frp-binary-mirror-scope-frpc-linux-arm64-osv-17922-ghsa-753f-october-2026.md)
@@ -22115,6 +22118,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Adblock for YouTube BadBlocker remote-script injection risk](../ops/adblock-for-youtube-badblocker-remote-script-injection.md)
 - [Adobe ColdFusion APSB26-68 CVE bonanza](../ops/adobe-coldfusion-apsb26-68-cve-bonanza.md)
 - [AI chatbot and SEO poisoning GPU-cryptojacking campaign](../ops/ai-chatbot-seo-poisoning-gpu-cryptojacking.md)
+- [AI Hulud Shai-Hulud variant poisoning AI agent config files](../ops/ai-hulud-shai-hulud-agent-config-poisoning.md)
 - [AI token-jacking transfer-station abuse](../ops/ai-token-jacking-transfer-station-abuse.md)
 - [Alibaba developer-targeted distributed npm RAT campaign](../ops/alibaba-developer-targeted-distributed-npm-rat.md)
 - [Amazon Q CVE-2026-12957 MCP auto-execution](../ops/amazon-q-cve-2026-12957-mcp-auto-execution.md)
@@ -22515,6 +22519,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Agentic AI Attacks: Trends and Tactics](../ops/agentic-ai-attacks-trends-december-2026.md)
 - [Agentic offensive frameworks at internet scale: 12,551 ARTEX hosts, 38 platforms](../ops/agentic-offensive-frameworks-internet-scale-unit42-microsoft-december-2026.md)
 - [AI chatbot and SEO poisoning GPU-cryptojacking campaign](../ops/ai-chatbot-seo-poisoning-gpu-cryptojacking.md)
+- [AI Hulud Shai-Hulud variant poisoning AI agent config files](../ops/ai-hulud-shai-hulud-agent-config-poisoning.md)
 - [AI token-jacking transfer-station abuse](../ops/ai-token-jacking-transfer-station-abuse.md)
 - [Alibaba developer-targeted distributed npm RAT campaign](../ops/alibaba-developer-targeted-distributed-npm-rat.md)
 - [Amazon Q CVE-2026-12957 MCP auto-execution](../ops/amazon-q-cve-2026-12957-mcp-auto-execution.md)
@@ -27054,6 +27059,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## Shai-Hulud
 - [@7nohe/openapi-react-query-codegen npm compromise via exposed publishing workflow (Aug 28, 2026)](../ops/7nohe-openapi-react-query-codegen-npm-compromised-august-2026.md)
+- [AI Hulud Shai-Hulud variant poisoning AI agent config files](../ops/ai-hulud-shai-hulud-agent-config-poisoning.md)
 - [AI scanner anti-analysis](../patterns/ai-scanner-anti-analysis.md)
 - [AI token-jacking transfer-station abuse](../ops/ai-token-jacking-transfer-station-abuse.md)
 - [binding.gyp npm CI/CD worm](../ops/binding-gyp-npm-cicd-worm.md)
@@ -28422,6 +28428,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [`ticket-symbol-stream-native` (npm): the manifest URL is the payload, served by a Workers receiver](../tools/ticket-symbol-stream-native-npm-direct-url-dependency-cloudflare-workers-receiver-depx-research-november-2026.md)
 - [actions-cool GitHub Actions tag compromise](../ops/actions-cool-github-actions-tag-compromise.md)
 - [Agent skill marketplace poisoning](../patterns/agent-skill-marketplace-poisoning.md)
+- [AI Hulud Shai-Hulud variant poisoning AI agent config files](../ops/ai-hulud-shai-hulud-agent-config-poisoning.md)
 - [AI scanner anti-analysis](../patterns/ai-scanner-anti-analysis.md)
 - [AI token-jacking transfer-station abuse](../ops/ai-token-jacking-transfer-station-abuse.md)
 - [AI-augmented adversary operations](../patterns/ai-augmented-adversary-operations.md)
@@ -31650,6 +31657,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [ParaShells, Parallels Desktop for Mac local privilege escalation](../tools/parashells-parallels-desktop-appliance-extract-argument-injection-root-cve-2026-90894.md)
 
 ## worm
+- [AI Hulud Shai-Hulud variant poisoning AI agent config files](../ops/ai-hulud-shai-hulud-agent-config-poisoning.md)
 - [binding.gyp npm CI/CD worm](../ops/binding-gyp-npm-cicd-worm.md)
 - [Bitwarden / Checkmarx Shai-Hulud Third Coming campaign](../ops/bitwarden-checkmarx-shai-hulud-third-coming.md)
 - [CanisterWorm](../tools/canisterworm.md)
