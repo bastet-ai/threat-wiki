@@ -18,6 +18,7 @@ nav:
       - "npm and PyPI Dec 20-21 shelf batch: husks, version corpses and canaries": ops/december-20-2026-npm-pypi-shelf-batch.md
       - "Crypto-wallet PyPI fleet: 14 packages steal keys and POST to b1twallet.org (Dec 18)": ops/cryptowallet-pypi-stealer-fleet-b1twallet-december-2026.md
       - "CryRaster npm: SVG logo hides a 64 MB installer and CryBound RAT (Dec 18)": ops/cryraster-npm-svg-stego-crybound-rat-december-2026.md
+      - "CISA KEV Dec 23: Quantum CatDV admin account creation and Movable Type RCE": ops/cisa-kev-december-23-2026-quantum-catdv-movable-type.md
       - "CISA KEV Dec 18: eight Mitel MiCollab flaws and two Acronis plugin bugs": ops/cisa-kev-december-18-2026-micollab-acronis.md
       - "Node.js CVE-2026-143945: JSON.parse use-after-free can crash or run code (Dec 17)": ops/nodejs-v8-json-parser-use-after-free-cve-2026-143945-december-2026.md
       - "The Com identity-centric extortion: cloud lateral movement from stolen sessions": ops/the-com-identity-centric-extortion-cloud-lateral-movement-unit42-december-2026.md

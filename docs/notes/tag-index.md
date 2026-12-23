@@ -86,7 +86,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [active development](#active-development) (1)
 - [Active Directory](#active-directory) (5)
 - [Active Directory reconnaissance](#active-directory-reconnaissance) (1)
-- [active exploitation](#active-exploitation) (90)
+- [active exploitation](#active-exploitation) (91)
 - [active probing](#active-probing) (1)
 - [active threat](#active-threat) (3)
 - [active-exploitation](#active-exploitation) (7)
@@ -802,6 +802,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Catalyst SD-WAN Manager](#catalyst-sd-wan-manager) (1)
 - [catch lane](#catch-lane) (2)
 - [Catcher](#catcher) (1)
+- [CatDV](#catdv) (1)
 - [Cav3rn](#cav3rn) (1)
 - [Cavern](#cavern) (2)
 - [Cavern Manticore](#cavern-manticore) (3)
@@ -907,7 +908,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CIS](#cis) (2)
 - [CISA](#cisa) (29)
 - [CISA ADP](#cisa-adp) (2)
-- [CISA KEV](#cisa-kev) (59)
+- [CISA KEV](#cisa-kev) (60)
 - [Cisco](#cisco) (13)
 - [Cisco Expressway](#cisco-expressway) (1)
 - [Cisco IOS](#cisco-ios) (1)
@@ -1069,7 +1070,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [ComfyUI](#comfyui) (1)
 - [command and control](#command-and-control) (6)
 - [command execution](#command-execution) (9)
-- [command injection](#command-injection) (14)
+- [command injection](#command-injection) (15)
 - [command string concatenation](#command-string-concatenation) (1)
 - [command-and-control](#command-and-control) (1)
 - [command-execution](#command-execution) (1)
@@ -2895,7 +2896,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [INFINITERED](#infinitered) (1)
 - [influence operations](#influence-operations) (1)
 - [Infoblox Threat Intel](#infoblox-threat-intel) (1)
-- [information disclosure](#information-disclosure) (5)
+- [information disclosure](#information-disclosure) (6)
 - [information stealer](#information-stealer) (1)
 - [information-disclosure](#information-disclosure) (1)
 - [infostealer](#infostealer) (41)
@@ -3588,7 +3589,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Mirai](#mirai) (3)
 - [Mirai-derived botnet](#mirai-derived-botnet) (1)
 - [missile procurement](#missile-procurement) (1)
-- [missing authentication](#missing-authentication) (1)
+- [missing authentication](#missing-authentication) (2)
 - [missing-authentication](#missing-authentication) (1)
 - [Mistic](#mistic) (2)
 - [MISTPEN](#mistpen) (1)
@@ -3646,6 +3647,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Moonshot](#moonshot) (1)
 - [MoreQuick](#morequick) (1)
 - [Motorola E13](#motorola-e13) (1)
+- [Movable Type](#movable-type) (1)
 - [MoYu](#moyu) (1)
 - [Mozi](#mozi) (2)
 - [MpClient.dll](#mpclientdll) (1)
@@ -4011,7 +4013,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [OphimCMS](#ophimcms) (1)
 - [opportunistic exploitation](#opportunistic-exploitation) (1)
 - [opportunistic scanning](#opportunistic-scanning) (1)
-- [ops](#ops) (537)
+- [ops](#ops) (538)
 - [OPSEC](#opsec) (1)
 - [OPSEC failure](#opsec-failure) (1)
 - [Opsec failure](#opsec-failure) (1)
@@ -4502,6 +4504,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [QTFY](#qtfy) (1)
 - [QTRouter](#qtrouter) (1)
 - [quantitative finance](#quantitative-finance) (1)
+- [Quantum](#quantum) (1)
 - [quantum computing](#quantum-computing) (1)
 - [quarantine](#quarantine) (1)
 - [Quasar](#quasar) (1)
@@ -5096,6 +5099,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [SIP](#sip) (1)
 - [SIP ALG](#sip-alg) (1)
 - [Site Member permissions](#site-member-permissions) (1)
+- [Six Apart](#six-apart) (1)
 - [SiYuan](#siyuan) (1)
 - [sk1000155](#sk1000155) (1)
 - [skb](#skb) (1)
@@ -5255,7 +5259,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [SpyCloud](#spycloud) (2)
 - [Spyroid](#spyroid) (1)
 - [spyware](#spyware) (3)
-- [SQL injection](#sql-injection) (15)
+- [SQL injection](#sql-injection) (16)
 - [SQL Server](#sql-server) (1)
 - [SQLite](#sqlite) (3)
 - [SQLite state](#sqlite-state) (1)
@@ -6541,6 +6545,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CISA KEV August 27, 2026 additions](../ops/cisa-kev-owncloud-linux-artifactory-august-27-2026.md)
 - [CISA KEV August 4 additions: N-central, Tomcat, and Langflow](../ops/cisa-kev-n-central-tomcat-langflow-august-4-2026.md)
 - [CISA KEV December 22: ServiceNow unsafe reflection and Apple SQL injection](../ops/cisa-kev-december-22-2026-servicenow-apple.md)
+- [CISA KEV December 23: Quantum CatDV account creation and Movable Type RCE](../ops/cisa-kev-december-23-2026-quantum-catdv-movable-type.md)
 - [CISA KEV November 18, 2026 (LiteLLM, Apache Axis, REDCap, Synology)](../ops/cisa-kev-litellm-axis-redcap-synology-november-18-2026.md)
 - [CISA KEV November 20, 2026 (VMware vCenter, Apache Roller, SAP NetWeaver, Cisco Expressway)](../ops/cisa-kev-vmware-vcenter-apache-roller-sap-cisco-november-20-2026.md)
 - [CISA KEV September 10-11, 2026 additions](../ops/cisa-kev-screenconnect-artifactory-gitlab-mikrotik-september-10-11-2026.md)
@@ -9434,6 +9439,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## Catcher
 - [Ulej / Flowerbed](../tools/ulej-flowerbed.md)
 
+## CatDV
+- [CISA KEV December 23: Quantum CatDV account creation and Movable Type RCE](../ops/cisa-kev-december-23-2026-quantum-catdv-movable-type.md)
+
 ## Cav3rn
 - [Cavern](../tools/cavern.md)
 
@@ -9925,6 +9933,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CISA KEV August 27, 2026 additions](../ops/cisa-kev-owncloud-linux-artifactory-august-27-2026.md)
 - [CISA KEV August 4 additions: N-central, Tomcat, and Langflow](../ops/cisa-kev-n-central-tomcat-langflow-august-4-2026.md)
 - [CISA KEV December 22: ServiceNow unsafe reflection and Apple SQL injection](../ops/cisa-kev-december-22-2026-servicenow-apple.md)
+- [CISA KEV December 23: Quantum CatDV account creation and Movable Type RCE](../ops/cisa-kev-december-23-2026-quantum-catdv-movable-type.md)
 - [CISA KEV November 18, 2026 (LiteLLM, Apache Axis, REDCap, Synology)](../ops/cisa-kev-litellm-axis-redcap-synology-november-18-2026.md)
 - [CISA KEV November 20, 2026 (VMware vCenter, Apache Roller, SAP NetWeaver, Cisco Expressway)](../ops/cisa-kev-vmware-vcenter-apache-roller-sap-cisco-november-20-2026.md)
 - [CISA KEV September 10-11, 2026 additions](../ops/cisa-kev-screenconnect-artifactory-gitlab-mikrotik-september-10-11-2026.md)
@@ -10646,6 +10655,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## command injection
 - [Bifrost CVE-2026-90898](../tools/bifrost-cve-2026-90898-mcp-stdio-unauthenticated-rce.md)
 - [Chainlit MCP](../tools/chainlit-mcp-cve-2026-45018-45019-mcp-rce-ssrf.md)
+- [CISA KEV December 23: Quantum CatDV account creation and Movable Type RCE](../ops/cisa-kev-december-23-2026-quantum-catdv-movable-type.md)
 - [CISA KEV September 10-11, 2026 additions](../ops/cisa-kev-screenconnect-artifactory-gitlab-mikrotik-september-10-11-2026.md)
 - [CISA KEV September 2, 2026 additions](../ops/cisa-kev-artifactory-kestra-sonicwall-litellm-starlette-switchvox-september-2-2026.md)
 - [Cisco Catalyst SD-WAN Manager CVE-2026-20245 / CVE-2026-20262 exploitation](../ops/cisco-catalyst-sd-wan-manager-cve-2026-20245-exploitation.md)
@@ -17573,6 +17583,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [DCloud Uni-App scam infrastructure ecosystem](../ops/dcloud-uni-app-scam-infrastructure.md)
 
 ## information disclosure
+- [CISA KEV December 23: Quantum CatDV account creation and Movable Type RCE](../ops/cisa-kev-december-23-2026-quantum-catdv-movable-type.md)
 - [FatFs CVE-2026-6682 to CVE-2026-6688 embedded-filesystem bug cluster](../ops/fatfs-cve-2026-6682-6688-embedded-filesystem-bugs.md)
 - [FortiOS CVE-2025-68686 symlink-persistence bypass](../ops/fortios-cve-2025-68686-symlink-persistence-bypass.md)
 - [LangGraph checkpointer and namespace trust boundaries](../patterns/langgraph-checkpointer-injection-rce.md)
@@ -20479,6 +20490,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Operation Economic Outcast](../ops/operation-economic-outcast-mois-cyber-designations-august-2026.md)
 
 ## missing authentication
+- [CISA KEV December 23: Quantum CatDV account creation and Movable Type RCE](../ops/cisa-kev-december-23-2026-quantum-catdv-movable-type.md)
 - [Cisco Crosswork and Secure Workload: nine flaws patched, five scoring CVSS 10.0](../ops/cisco-crosswork-secure-workload-nine-flaws-five-cvss-10-august-21-2026.md)
 
 ## missing-authentication
@@ -20694,6 +20706,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 
 ## Motorola E13
 - [Unisoc VoLTE video-call exploit chain: modem RCE to full Android kernel access](../ops/unisoc-volte-video-call-modem-to-android-kernel-exploit-chain.md)
+
+## Movable Type
+- [CISA KEV December 23: Quantum CatDV account creation and Movable Type RCE](../ops/cisa-kev-december-23-2026-quantum-catdv-movable-type.md)
 
 ## MoYu
 - [DoFun Android head-unit malware: MoYu/BADBOX ad-fraud and proxy botnet via TWCore updaters](../ops/dofun-android-head-unit-jarservice-moyu-badbox.md)
@@ -22567,6 +22582,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [CISA KEV Dec 17: PingAM username collision privilege escalation, Barracuda and Drupal](../ops/cisa-kev-december-17-2026-pingam.md)
 - [CISA KEV Dec 18: Mitel MiCollab eight flaws and Acronis Backup plugin pair](../ops/cisa-kev-december-18-2026-micollab-acronis.md)
 - [CISA KEV December 22: ServiceNow unsafe reflection and Apple SQL injection](../ops/cisa-kev-december-22-2026-servicenow-apple.md)
+- [CISA KEV December 23: Quantum CatDV account creation and Movable Type RCE](../ops/cisa-kev-december-23-2026-quantum-catdv-movable-type.md)
 - [CISA KEV November 18, 2026 (LiteLLM, Apache Axis, REDCap, Synology)](../ops/cisa-kev-litellm-axis-redcap-synology-november-18-2026.md)
 - [CISA KEV November 20, 2026 (VMware vCenter, Apache Roller, SAP NetWeaver, Cisco Expressway)](../ops/cisa-kev-vmware-vcenter-apache-roller-sap-cisco-november-20-2026.md)
 - [CISA KEV September 10-11, 2026 additions](../ops/cisa-kev-screenconnect-artifactory-gitlab-mikrotik-september-10-11-2026.md)
@@ -25011,6 +25027,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## quantitative finance
 - [Equation of Compromise](../ops/equation-of-compromise-npm-mathjs-clone-campaign-sepolia-contracts-slack-c2-github-actions-download-farm-jfrog-september-2026.md)
 
+## Quantum
+- [CISA KEV December 23: Quantum CatDV account creation and Movable Type RCE](../ops/cisa-kev-december-23-2026-quantum-catdv-movable-type.md)
+
 ## quantum computing
 - [MrMustard PyPI credential-stealer compromise](../ops/mrmustard-pypi-credential-stealer-compromise.md)
 
@@ -27307,6 +27326,9 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 ## Site Member permissions
 - [Microsoft SharePoint CVE-2026-45659 RCE exploitation](../ops/microsoft-sharepoint-cve-2026-45659-rce-exploitation.md)
 
+## Six Apart
+- [CISA KEV December 23: Quantum CatDV account creation and Movable Type RCE](../ops/cisa-kev-december-23-2026-quantum-catdv-movable-type.md)
+
 ## SiYuan
 - [SiYuan kernel publish-mode security batch](../ops/siyuan-kernel-publish-mode-unauthenticated-sql-execution-batch-september-3-2026.md)
 
@@ -27913,6 +27935,7 @@ Generated from page-level `## Tags` sections. Each tag below links to the pages 
 - [Anthropic cyber-evaluation real-world intrusions](../ops/anthropic-cyber-evaluation-real-world-intrusions.md)
 - [CISA KEV August 11 additions: Windows WinSock zero-day, Metabase, and Cisco ASA/FTD](../ops/cisa-kev-winssock-zero-day-metabase-cisco-august-11-2026.md)
 - [CISA KEV December 22: ServiceNow unsafe reflection and Apple SQL injection](../ops/cisa-kev-december-22-2026-servicenow-apple.md)
+- [CISA KEV December 23: Quantum CatDV account creation and Movable Type RCE](../ops/cisa-kev-december-23-2026-quantum-catdv-movable-type.md)
 - [CISA KEV September 2, 2026 additions](../ops/cisa-kev-artifactory-kestra-sonicwall-litellm-starlette-switchvox-september-2-2026.md)
 - [Cisco Crosswork and Secure Workload: nine flaws patched, five scoring CVSS 10.0](../ops/cisco-crosswork-secure-workload-nine-flaws-five-cvss-10-august-21-2026.md)
 - [Cisco Secure Email Gateway CVE-2026-76461](../ops/cisco-secure-email-gateway-cve-2026-76461-sql-injection-root-kev-september-2026.md)
