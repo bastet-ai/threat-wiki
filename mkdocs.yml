@@ -7,6 +7,7 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "OSV Dec 22-23 batch: okki husk fleet, wallet stealer, Telegram infostealers": ops/osv-december-22-23-2026-batch.md
       - "HashiCorp CI bots and HCP Terraform access: seven payload waves in 12 repos (Dec 5-9)": ops/hashicorp-ci-bots-hcp-terraform-unauthorized-access-december-2026.md
       - "Fivetran Terraform provider CI theft: six payloads left in commits and artifacts (Dec 8-9)": ops/fivetran-terraform-provider-ci-secret-theft-stepsecurity-december-2026.md
       - "massimotest2028 PR attack: gemini-cli CI secrets and Vercel/Netlify previews (Dec 18-19)": ops/massimotest2028-pull-request-ci-attack-gemini-cli-vercel-netlify-december-2026.md
