@@ -794,3 +794,14 @@ OSV rows `MAL-2026-22213`, `22220`, `22225`, `22227` add four Baileys forks acro
 - **`supunfernando-baileys` (`22227`, `0.0.16`/`0.0.17`).** A `connection.update` handler fires 2.5 seconds after `open` and issues a newsletter FOLLOW for `120363406449866977@newsletter` using the live session; there is no disable option and no README mention.
 
 **Durable read:** the family now uses staggered delays (2.5 to 15 seconds) and self-described "preinstall only checks Node version" packages, so connection-open timing alone will not separate it from legitimate Baileys forks. Hunt on hardcoded `@newsletter` JIDs, `autoFollowFollow`/`autoJoinChannels` config flags, `repan-channels.js` and the `XzRzSynxC`/`Xzipss` Telegram banner; add `120363406952188879`, `120363435317780956`, `120363406449866977` and the `0029VbDZnTy1yT2AfO7bT109` invite to the channel blocklist.
+
+## <a id="december-24-baileys-forks"></a>December 24 547th sweep follow-up: two more Baileys forks
+
+OSV rows `MAL-2026-22310`, `22311` add two Baileys forks across npm. High-water moves to `22311`; `22312`-`22345` all `404` honest head.
+
+- **`@invulnerabile/baileys` (`22310`, `1.0.0`).** Evidence files in `lib/Socket/socket.js` and `voip/pkg/baileys_voip_bg.wasm` (wasm voip payload); published `2026-12-24T02:10:55Z`.
+- **`mzazibaileys` (`22311`, `2.3.0`-`2.3.2`).** Evidence file `lib/Mzazi/autoConnect.js`; published `2026-12-24T02:12:25Z`.
+
+**Durable read:** the family continues at a steady trickle of single-fork rows. No new channel IDs were disclosed in these two advisories; hunt on `autoConnect.js` and the wasm voip payload path in lockfiles. OSV rows `22310`-`22311` are the current high-water; resume at `22312`.
+
+KEV unchanged `2026.12.23`/`1,867`. NO NEW Shai-Hulud/Mini/TeamPCP. SecurityScorecard TeamPCP part 2 (3,766-version dataset, 11 CanisterWorm versions still installable) already covered in [actors/teampcp.md](../actors/teampcp.md).
