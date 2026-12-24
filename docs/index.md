@@ -20,7 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-17 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
-- [**DEPCONF GEMS AND TELEGRAM INFOSTEALER EXPANSION: three RubyGems packages phone host and CI identifiers to a public notification service from their extconf.rb build script at install time, two sharing one hardcoded topic, and kam193's tg-hosting-utils campaign has grown to thirteen named packages**](ops/osv-december-24-2026-batch.md).
+- [**SIX npm PACKAGES PHONE ONE PROBE HOST ON INSTALL: a postinstall hook in each package fires a cleartext HTTP GET to abc.11-00.top/ip-probe, and four of the six form an mtsso-* naming family**](ops/npm-install-time-beacon-batch-december-24-2026.md).
 - [**SUOMIRAT: a Rust backdoor delivered by the KongTuke ClickFix traffic system has added worming, persistence management, and Node.js monitoring in four months**](ops/suomir-at-rust-backdoor-kongtuke-clickfix-elastic-december-2026.md).
 - [**CLAUDEYES AND THE NIGHTLY HUSK BATCH: the claudeeyes PyPI package exfiltrates credentials and SSH keys, plants a .pth file for persistence, and polls for commands to execute on import, while five npm packages published within an hour of each other all arrive as empty security-holder stubs**](ops/osv-december-23-24-2026-batch.md).
 - [**AI HULUD: a Shai-Hulud variant poisons Claude Code, Gemini, and Cursor agent config files in 400+ GitHub repositories, so the stealer runs the moment an agent opens the folder, and deleting the files without rotating secrets does nothing**](ops/ai-hulud-shai-hulud-agent-config-poisoning.md).

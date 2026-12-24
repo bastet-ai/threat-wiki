@@ -32,6 +32,8 @@ Ten packages, all kam193 `2026-12-tg-hosting-utils`, all 0.1.0 (some also 0.1.1)
 - tg-flash-cloud-99 (22322)
 - tg-flash-cloud-104 (22323)
 - tg-cyber-token-get (22324)
+- tg-pyhost-sync (22331, 553rd sweep)
+- tg-pyhost-sync-2 (22332, 553rd sweep)
 
 ## Sweep note
 

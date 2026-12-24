@@ -11,6 +11,7 @@ nav:
       - "OSV Dec 22-23 batch: okki husk fleet, wallet stealer, Telegram infostealers": ops/osv-december-22-23-2026-batch.md
       - "OSV Dec 23-24 batch: claudeeyes import-time RAT and six npm husks": ops/osv-december-23-24-2026-batch.md
       - "OSV Dec 24 batch: depconf gems and tg-hosting-utils install-time exfil": ops/osv-december-24-2026-batch.md
+      - "npm install-time beacon batch calling abc.11-00.top/ip-probe": ops/npm-install-time-beacon-batch-december-24-2026.md
       - "HashiCorp CI bots and HCP Terraform access: seven payload waves in 12 repos (Dec 5-9)": ops/hashicorp-ci-bots-hcp-terraform-unauthorized-access-december-2026.md
       - "Fivetran Terraform provider CI theft: six payloads left in commits and artifacts (Dec 8-9)": ops/fivetran-terraform-provider-ci-secret-theft-stepsecurity-december-2026.md
       - "massimotest2028 PR attack: gemini-cli CI secrets and Vercel/Netlify previews (Dec 18-19)": ops/massimotest2028-pull-request-ci-attack-gemini-cli-vercel-netlify-december-2026.md
