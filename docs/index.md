@@ -8,15 +8,15 @@ Threat intelligence notes, group profiles, named-person records, and defensive g
 
 ## Popular this week
 <!-- popular-this-week:auto -->
-_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-16 UTC (31324 of ~871 on-page requests attributable; 96 of 871 path batches ok)._
-- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 771 reads
-- [Booba Project](/actors/booba-project/) — 132 reads
-- [Source index](/notes/source-index/) — 114 reads
+_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-17 UTC (31519 of ~876 on-page requests attributable; 76 of 876 path batches ok)._
+- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 689 reads
+- [Source index](/notes/source-index/) — 128 reads
+- [Booba Project](/actors/booba-project/) — 120 reads
 - [FDMTP](/tools/fdmtp/) — 106 reads
 - [OpenAI Codex issue-labeler chain: prompt injection to npm publish keys](/ops/openai-codex-issue-labeler-prompt-injection-sandbox-escape-coreclr-memory-cache-poisoning-npm-publish-chain-depi-november-2026/) — 95 reads
 - [Fail2Install: Drupal anonymous installer reopen to RCE, KEV'd Nov 24](/ops/drupal-fail2install-installer-reinstall-rce-cve-2026-132165-kev-november-2026/) — 94 reads
+- [Anthropic Threat Intelligence report (September 2026)](/ops/anthropic-threat-intelligence-report-september-2026-ai-augmented-operations/) — 94 reads
 - [ROADtools](/tools/roadtools/) — 92 reads
-- [Fast16](/tools/fast16/) — 90 reads
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
