@@ -7,6 +7,8 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "Storm-3429 abuses Ivanti integration credentials": ops/storm-3429-ivanti-integration-credentials-december-2026.md
+      - "Rust companion extensions steal Steam sessions": ops/rust-steam-browser-extension-theft-december-2026.md
       - "Adoptium CI release-secret exposure": ops/adoptium-ci-release-secrets-december-2026.md
       - "pyxcp trusted-publishing compromise": ops/pyxcp-trusted-publishing-compromise-december-2026.md
       - "OSV Dec 23 batch: tg-sync-flash-90/91/93 Telegram infostealers": ops/osv-december-23-2026-batch.md

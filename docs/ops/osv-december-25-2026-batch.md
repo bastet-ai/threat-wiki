@@ -40,6 +40,12 @@ live version. Another corpse-naming row.
   dependency, so dependency-review allowlists keyed on package name will
   not catch the siblings of an already-flagged entry.
 
+## @tfnb666/taffy-ver (npm), MAL-2026-22353
+
+Added December 25, 2026. [GHSA-m72c-vwr4-86vf](https://github.com/advisories/GHSA-m72c-vwr4-86vf), published at 06:46:35 UTC, identifies version `1.0.39` as malicious. [OSV record](https://api.osv.dev/v1/vulns/MAL-2026-22353) carries the standard compromise-and-credential-rotation warning but no specific payload analysis.
+
+The public npm metadata returned HTTP 200 during this review. Its latest tag is `1.0.80`; version `1.0.39` is absent from the version map, although its time entry remains (`2026-12-22T14:09:19.177Z`). This is metadata evidence of removal, not evidence that other versions are safe. No tarball was downloaded or run. Check lockfiles and installation history for the exact advised version; follow the advisory's clean-device credential-rotation guidance for exposed systems.
+
 ## Sweep note
 
 558th sweep, 2026-12-24. OSV high-water moved 22346 to 22351; resume at
