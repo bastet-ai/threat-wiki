@@ -52,6 +52,20 @@ The public npm metadata returned HTTP 200 during this review. Its latest tag is 
 
 At this review, the PyPI JSON API returned 404 while the simple index returned 200 with `pypi:project-status=quarantined` and no distribution links. That is a quarantine observation, not proof it was never installed. Check internal dependency inventories and retained installation logs for the six named versions; investigate corresponding package execution and unexpected outbound traffic. No distributions were downloaded or executed.
 
+## swiftfetch import-time RAT, MAL-2026-22355
+
+See the [swiftfetch defensive note](swiftfetch-pypi-import-time-rat-december-2026.md) for versions `2.34.2` and `2.34.3`, source-reported Windows remote access, persistence and quarantine evidence.
+
+## awan-baileys default channel follows, MAL-2026-22356
+
+[OSV](https://api.osv.dev/v1/vulns/MAL-2026-22356), published December 25 at 14:37:16 UTC, names npm version `1.0.0`. Amazon Inspector reports that the WhatsApp fork automatically follows two hardcoded channels five seconds after connection, using the integrator's authenticated session. Unlike many earlier Baileys rows, the documentation discloses both the behavior and its opt-out, `awanAutoFollow: false`. The same report describes a separately invoked registration/ban-appeal helper and does not report installer-secret collection by that helper. Do not recast this as demonstrated credential theft.
+
+The public [npm metadata](https://registry.npmjs.org/awan-baileys) returned 200 with `1.0.0` still in its version map and latest `1.0.2`. This review did not download distributions or test later releases, so it establishes neither identical behavior nor remediation in those versions. Review the default-enabled account actions before integration; explicitly disable unwanted follows or remove the dependency.
+
+## December 25 08:25 PST review
+
+OSV control `22354` and new `22355`-`22356` returned 200; `22357`-`22360` returned 404. Resume at `22357`. KEV remained `2026.12.23` / 1867. Metadata and advisory review only, without package execution or contact with reported malicious infrastructure.
+
 ## December 25 follow-up
 
 OSV control `22353` returned 200; new `22354` returned 200; `22355` through `22359` returned 404. Resume at `22355`. CISA KEV remained `2026.12.23` / 1867. This bounded check does not establish absence of other malicious packages.

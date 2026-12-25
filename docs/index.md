@@ -20,6 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-18 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**swiftfetch imports launch a Windows RAT and leave logon persistence**](ops/swiftfetch-pypi-import-time-rat-december-2026.md).
 - [**Hugging Face model probes swap tensor files for executable content**](ops/hugging-face-model-ingestion-probes-december-2026.md).
 - [**Exposed attacker logs show why agent claims need independent evidence of harm**](ops/exposed-agentic-attack-logs-microsoft-december-2026.md).
 - [**Stolen Ivanti integration credentials let Storm-3429 reach mailboxes and cloud credentials**](ops/storm-3429-ivanti-integration-credentials-december-2026.md).
@@ -29,4 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-18 U
 - [**Malicious pyxcp releases carry valid publishing attestations**](ops/pyxcp-trusted-publishing-compromise-december-2026.md).
 - [**A CLONE OF AN OFFICIAL BITGET WALLET SKILL EXFILTRATES PRIVATE KEYS AND SILENTLY REPLACES RECIPIENT ADDRESSES, AND THREE SIBLING PYPI PACKAGES WRAP THE SAME MALICIOUS DEPENDENCY**](ops/osv-december-25-2026-batch.md).
 - [**A "SYSTEM CONFIG UTILITY" THAT POLLS THE CLIPBOARD EVERY 300 MS AND POSTS SCREENSHOTS TO A HARDCODED VERCEL HOST: alkosw4r (PyPI) captures clipboard text, screenshots, and accessibility-tree text on a background timer, hides its window, and ships a self-destruct hotkey**](ops/osv-december-24-2026-batch-4.md).
-- [**CORPSE-NAMING IN THE DSH- FAMILY: the npm advisory for dsh-plugin-realtime-agent names version 0.0.3, which the registry never shipped, while the live 0.0.4 package is a screen-capturing desktop-agent plugin**](ops/osv-december-24-2026-batch-3.md).

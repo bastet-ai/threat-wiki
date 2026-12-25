@@ -3,6 +3,7 @@
 Short updates, summaries, and notable threat writeups.
 
 ## Recent posts
+- December 25: [swiftfetch imports launch a Windows RAT](../ops/swiftfetch-pypi-import-time-rat-december-2026.md); [awan-baileys enables documented channel follows by default](../ops/osv-december-25-2026-batch.md#awan-baileys-default-channel-follows-mal-2026-22356).
 - December 25: [Model-ingestion probes and validation-to-loading evidence limits](../ops/hugging-face-model-ingestion-probes-december-2026.md), from JFrog's December 23 investigation.
 - December 25: [Exposed attack logs and evidence limits](../ops/exposed-agentic-attack-logs-microsoft-december-2026.md); [centaur-sdk quarantine and host-information leak advisory](../ops/osv-december-25-2026-batch.md#centaur-sdk-pypi-mal-2026-22354).
 - December 25: [Storm-3429 and Ivanti integrations](../ops/storm-3429-ivanti-integration-credentials-december-2026.md); [Rust companion session theft](../ops/rust-steam-browser-extension-theft-december-2026.md). Added defensive triage notes and a [taffy-ver advisory update](../ops/osv-december-25-2026-batch.md).
