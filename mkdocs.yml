@@ -14,6 +14,7 @@ nav:
       - "npm install-time beacon batch calling abc.11-00.top/ip-probe": ops/npm-install-time-beacon-batch-december-24-2026.md
       - "OSV Dec 24 batch 2 (husk and corpse-naming npm rows)": ops/osv-december-24-2026-batch-2.md
       - "OSV Dec 24 batch 3: npm advisory names an uninstalled version": ops/osv-december-24-2026-batch-3.md
+      - "OSV Dec 25 batch: bitget wallet skill clone exfiltrates keys": ops/osv-december-25-2026-batch.md
       - "Adalflow PyPI account compromise, import-time download-and-execute infostealer": ops/adalflow-pypi-account-compromise-download-execute-infostealer-december-2026.md
       - "OSV Dec 24 batch 4: clipboard and screenshot exfil package": ops/osv-december-24-2026-batch-4.md
       - "HashiCorp CI bots and HCP Terraform access: seven payload waves in 12 repos (Dec 5-9)": ops/hashicorp-ci-bots-hcp-terraform-unauthorized-access-december-2026.md
