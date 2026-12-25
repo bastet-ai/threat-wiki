@@ -20,13 +20,13 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-17 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**AdalFlow's later loaders remove suppression checks; metadata alone does not execute the payload**](ops/adalflow-pypi-account-compromise-download-execute-infostealer-december-2026.md).
+- [**Adoptium bots expose release secrets and re-sign a changed Temurin listing**](ops/adoptium-ci-release-secrets-december-2026.md).
+- [**Malicious pyxcp releases carry valid publishing attestations**](ops/pyxcp-trusted-publishing-compromise-december-2026.md).
 - [**A CLONE OF AN OFFICIAL BITGET WALLET SKILL EXFILTRATES PRIVATE KEYS AND SILENTLY REPLACES RECIPIENT ADDRESSES, AND THREE SIBLING PYPI PACKAGES WRAP THE SAME MALICIOUS DEPENDENCY**](ops/osv-december-25-2026-batch.md).
-- [**COMPROMISED ADALFLOW PYPI ACCOUNT: a download-and-execute infostealer fires on import, hidden behind a `.pth` file, a systemd unit, and PAM hooks, and its fallback payload rides inside sibling package metadata**](ops/adalflow-pypi-account-compromise-download-execute-infostealer-december-2026.md).
 - [**A "SYSTEM CONFIG UTILITY" THAT POLLS THE CLIPBOARD EVERY 300 MS AND POSTS SCREENSHOTS TO A HARDCODED VERCEL HOST: alkosw4r (PyPI) captures clipboard text, screenshots, and accessibility-tree text on a background timer, hides its window, and ships a self-destruct hotkey**](ops/osv-december-24-2026-batch-4.md).
 - [**CORPSE-NAMING IN THE DSH- FAMILY: the npm advisory for dsh-plugin-realtime-agent names version 0.0.3, which the registry never shipped, while the live 0.0.4 package is a screen-capturing desktop-agent plugin**](ops/osv-december-24-2026-batch-3.md).
 - [**GHSA-MALWARE SHELF KEEPS ITS GRAMMAR: the new @khafaxyz2010/baileys advisory lands on a 0.0.1-security husk whose history still shows the fossil 8.0.0-khafa.5 rung, and dsh-whaley and @vantaloom/plugin-conversations name version rungs that no longer exist**](ops/osv-december-24-2026-batch-2.md).
 - [**SIX npm PACKAGES PHONE ONE PROBE HOST ON INSTALL: a postinstall hook in each package fires a cleartext HTTP GET to abc.11-00.top/ip-probe, and four of the six form an mtsso-* naming family**](ops/npm-install-time-beacon-batch-december-24-2026.md).
 - [**SUOMIRAT: a Rust backdoor delivered by the KongTuke ClickFix traffic system has added worming, persistence management, and Node.js monitoring in four months**](ops/suomir-at-rust-backdoor-kongtuke-clickfix-elastic-december-2026.md).
 - [**CLAUDEYES AND THE NIGHTLY HUSK BATCH: the claudeeyes PyPI package exfiltrates credentials and SSH keys, plants a .pth file for persistence, and polls for commands to execute on import, while five npm packages published within an hour of each other all arrive as empty security-holder stubs**](ops/osv-december-23-24-2026-batch.md).
-- [**AI HULUD: a Shai-Hulud variant poisons Claude Code, Gemini, and Cursor agent config files in 400+ GitHub repositories, so the stealer runs the moment an agent opens the folder, and deleting the files without rotating secrets does nothing**](ops/ai-hulud-shai-hulud-agent-config-poisoning.md).
-- [**CISA KEV DEC 23: attackers can create admin accounts on Quantum CatDV without any login, and Movable Type's mt-wizard.cgi runs unauthenticated command injection**](ops/cisa-kev-december-23-2026-quantum-catdv-movable-type.md).

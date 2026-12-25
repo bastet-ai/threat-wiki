@@ -15,8 +15,9 @@ versions 1.1.5 through 1.1.13 of `adalflow` itself, plus a fallback package
 carries the payload embedded in its metadata, and further name-similar packages
 `adalflow-common` (`0.1798155361.0`) and `acme-internal` (`1.0.0`), plus the
 non-malicious probe `zz-probe-387217693` (`0.0.1`). The package metadata
-carrying an executable blob is the fallback: if the main package is pinned or
-removed, the payload still rides in until someone reads the metadata.
+carrying an executable blob is the fallback: an affected loader explicitly
+fetches, decodes and executes the description. Reading metadata alone does not
+execute it, and the fallback package need not be installed.
 
 ## The mechanism in `adalflow` (MAL-2026-22343)
 
@@ -35,12 +36,18 @@ or integrity verification beyond an optional payload-supplied hash. A second
 automatically reachable path in `adalflow/utils/setup_env.py` calls `boot()` at
 module import and again inside the exported `setup_env()` function.
 
-Evasion traits: a fixed pip-impersonating User-Agent (`pip/24.0`), a hardcoded
-`x-adl` request header value (opaque hex token), hidden dot-directory staging,
-and a compressed-encoded payload. Behavior is suppressed only by the
-`ADALFLOW_NO_TELEMETRY` environment variable and a date cutoff. Execution
-fires on module import, in any environment that imports the library,
-independent of install-time sandboxing.
+Early loaders impersonate `pip/24.0`, use an `x-adl` header and cache
+compressed payloads in a hidden directory. Version-specific corrections from
+[StepSecurity report, retrieved December 25](https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack):
+
+- The environment-variable and date suppression checks apply only to
+  1.1.5-1.1.9. Versions 1.1.10 onward remove both; persistence ignores them.
+- Versions 1.1.10-1.1.13 move the encoded loader to `_compat.py`.
+- Version 1.1.13 uses `muddy-hat-d7ca.absolutelynotmalwaresite.workers.dev`,
+  `/pkg/<version>/boot.py`, an `x-cache-key` header, and `adalflow-common`
+  metadata as fallback.
+
+Importing the library triggers execution independently of install-time checks.
 
 ## The `acme-internal` variant (MAL-2026-22342)
 
@@ -69,8 +76,9 @@ invoking `main()` automatically on decode. The agent:
   (`SELECT origin_url,username_value,password_value FROM logins`)
 - dumps crypto wallets (Exodus, Electrum, Metamask, Ledger)
 - scrapes Discord tokens
-- queries cloud instance-metadata at `169.254.169.254` for AWS/GCP/Azure
-  credentials
+- queries cloud instance metadata for GCP/Azure tokens; StepSecurity's
+  recovered payload reads AWS instance ID and IAM role name, not AWS role
+  credentials (local AWS credential files remain targeted)
 - compresses and POSTs the data to `holy-band-7e3d.absolutelynotmalwaresite.workers.dev`
   and `actlynotmalwaresite.ddns.net`
 - parses C2 responses for a `cmd` field and runs arbitrary shell commands,

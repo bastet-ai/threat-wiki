@@ -1,5 +1,20 @@
 # Baileys / libsignal-node npm campaign: silent WhatsApp channel-follow abuse
 
+## December 25: documented opt-out but repeated follow-and-mute behavior
+
+[OSV MAL-2026-22352](https://api.osv.dev/v1/vulns/MAL-2026-22352),
+Amazon Inspector, identifies `@zervonexdev/baileys` 6.0.4. Its connection
+handler follows `120363422827915475@newsletter` and
+`120363409522637051@newsletter` three seconds after opening and every
+30 seconds thereafter, then mutes admin notifications. Unlike many earlier
+forks, its README discloses following and documents
+`autoFollowNewsletter: false`; the default remains enabled.
+
+The advisory explicitly reports no credential reads, remote code fetch, or
+install-time execution. Do not misclassify this as a credential-stealing worm.
+This addition is advisory-based, not a fresh execution or artifact analysis.
+
+
 ## Summary
 SafeDep (Kunal Singh) published an August 10, 2026 analysis of a campaign of npm packages that fork **Baileys**, the popular WhatsApp Web multi-device library, and use the installer's already-paired session to force the installer's own WhatsApp account to **follow channels the package author controls**. A small subset also injects the author's advertising URL into media the bot sends, forges channel attribution onto outgoing messages, or blocks the bot account outright. SafeDep frames this as **non-consensual social abuse shipped through npm, not credential theft**: the packages do not steal a static secret such as a token, they abuse the authenticated session the installer already holds.
 
