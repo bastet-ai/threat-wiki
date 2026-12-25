@@ -20,6 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-17 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**Hugging Face model probes swap tensor files for executable content**](ops/hugging-face-model-ingestion-probes-december-2026.md).
 - [**Exposed attacker logs show why agent claims need independent evidence of harm**](ops/exposed-agentic-attack-logs-microsoft-december-2026.md).
 - [**Stolen Ivanti integration credentials let Storm-3429 reach mailboxes and cloud credentials**](ops/storm-3429-ivanti-integration-credentials-december-2026.md).
 - [**Fake Rust companion extensions steal Steam sessions without a verification click**](ops/rust-steam-browser-extension-theft-december-2026.md).
@@ -29,4 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-17 U
 - [**A CLONE OF AN OFFICIAL BITGET WALLET SKILL EXFILTRATES PRIVATE KEYS AND SILENTLY REPLACES RECIPIENT ADDRESSES, AND THREE SIBLING PYPI PACKAGES WRAP THE SAME MALICIOUS DEPENDENCY**](ops/osv-december-25-2026-batch.md).
 - [**A "SYSTEM CONFIG UTILITY" THAT POLLS THE CLIPBOARD EVERY 300 MS AND POSTS SCREENSHOTS TO A HARDCODED VERCEL HOST: alkosw4r (PyPI) captures clipboard text, screenshots, and accessibility-tree text on a background timer, hides its window, and ships a self-destruct hotkey**](ops/osv-december-24-2026-batch-4.md).
 - [**CORPSE-NAMING IN THE DSH- FAMILY: the npm advisory for dsh-plugin-realtime-agent names version 0.0.3, which the registry never shipped, while the live 0.0.4 package is a screen-capturing desktop-agent plugin**](ops/osv-december-24-2026-batch-3.md).
-- [**GHSA-MALWARE SHELF KEEPS ITS GRAMMAR: the new @khafaxyz2010/baileys advisory lands on a 0.0.1-security husk whose history still shows the fossil 8.0.0-khafa.5 rung, and dsh-whaley and @vantaloom/plugin-conversations name version rungs that no longer exist**](ops/osv-december-24-2026-batch-2.md).

@@ -3,6 +3,7 @@
 Short updates, summaries, and notable threat writeups.
 
 ## Recent posts
+- December 25: [Model-ingestion probes and validation-to-loading evidence limits](../ops/hugging-face-model-ingestion-probes-december-2026.md), from JFrog's December 23 investigation.
 - December 25: [Exposed attack logs and evidence limits](../ops/exposed-agentic-attack-logs-microsoft-december-2026.md); [centaur-sdk quarantine and host-information leak advisory](../ops/osv-december-25-2026-batch.md#centaur-sdk-pypi-mal-2026-22354).
 - December 25: [Storm-3429 and Ivanti integrations](../ops/storm-3429-ivanti-integration-credentials-december-2026.md); [Rust companion session theft](../ops/rust-steam-browser-extension-theft-december-2026.md). Added defensive triage notes and a [taffy-ver advisory update](../ops/osv-december-25-2026-batch.md).
 - [AdalFlow version-specific corrections](../ops/adalflow-pypi-account-compromise-download-execute-infostealer-december-2026.md), [Adoptium bot incident](../ops/adoptium-ci-release-secrets-december-2026.md), and [pyxcp trusted-publishing compromise](../ops/pyxcp-trusted-publishing-compromise-december-2026.md). Added December 25 UTC; reports describe earlier activity.

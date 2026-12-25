@@ -7,6 +7,7 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "Hugging Face model-ingestion probes": ops/hugging-face-model-ingestion-probes-december-2026.md
       - "Exposed attack logs and verified impact": ops/exposed-agentic-attack-logs-microsoft-december-2026.md
       - "Storm-3429 abuses Ivanti integration credentials": ops/storm-3429-ivanti-integration-credentials-december-2026.md
       - "Rust companion extensions steal Steam sessions": ops/rust-steam-browser-extension-theft-december-2026.md
