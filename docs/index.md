@@ -20,6 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-17 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**Exposed attacker logs show why agent claims need independent evidence of harm**](ops/exposed-agentic-attack-logs-microsoft-december-2026.md).
 - [**Stolen Ivanti integration credentials let Storm-3429 reach mailboxes and cloud credentials**](ops/storm-3429-ivanti-integration-credentials-december-2026.md).
 - [**Fake Rust companion extensions steal Steam sessions without a verification click**](ops/rust-steam-browser-extension-theft-december-2026.md).
 - [**AdalFlow's later loaders remove suppression checks; metadata alone does not execute the payload**](ops/adalflow-pypi-account-compromise-download-execute-infostealer-december-2026.md).
@@ -29,4 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-17 U
 - [**A "SYSTEM CONFIG UTILITY" THAT POLLS THE CLIPBOARD EVERY 300 MS AND POSTS SCREENSHOTS TO A HARDCODED VERCEL HOST: alkosw4r (PyPI) captures clipboard text, screenshots, and accessibility-tree text on a background timer, hides its window, and ships a self-destruct hotkey**](ops/osv-december-24-2026-batch-4.md).
 - [**CORPSE-NAMING IN THE DSH- FAMILY: the npm advisory for dsh-plugin-realtime-agent names version 0.0.3, which the registry never shipped, while the live 0.0.4 package is a screen-capturing desktop-agent plugin**](ops/osv-december-24-2026-batch-3.md).
 - [**GHSA-MALWARE SHELF KEEPS ITS GRAMMAR: the new @khafaxyz2010/baileys advisory lands on a 0.0.1-security husk whose history still shows the fossil 8.0.0-khafa.5 rung, and dsh-whaley and @vantaloom/plugin-conversations name version rungs that no longer exist**](ops/osv-december-24-2026-batch-2.md).
-- [**SIX npm PACKAGES PHONE ONE PROBE HOST ON INSTALL: a postinstall hook in each package fires a cleartext HTTP GET to abc.11-00.top/ip-probe, and four of the six form an mtsso-* naming family**](ops/npm-install-time-beacon-batch-december-24-2026.md).

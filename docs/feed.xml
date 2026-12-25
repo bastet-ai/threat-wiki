@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>Exposed attack logs require independent impact evidence</title>
+<link>https://threat.wiki/ops/exposed-agentic-attack-logs-microsoft-december-2026/</link>
+<description>Added a short evidence-limit note and the centaur-sdk PyPI quarantine advisory.</description>
+<pubDate>Fri, 25 Dec 2026 10:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/exposed-agentic-attack-logs-microsoft-december-2026/</guid>
+</item>
+<item>
 <title>Ivanti integration credential abuse and Rust companion session theft</title>
 <link>https://threat.wiki/ops/storm-3429-ivanti-integration-credentials-december-2026/</link>
 <description>New Storm-3429 and Rust browser-extension notes with defensive triage; taffy-ver advisory added to the December 25 batch.</description>

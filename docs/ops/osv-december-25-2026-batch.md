@@ -46,6 +46,16 @@ Added December 25, 2026. [GHSA-m72c-vwr4-86vf](https://github.com/advisories/GHS
 
 The public npm metadata returned HTTP 200 during this review. Its latest tag is `1.0.80`; version `1.0.39` is absent from the version map, although its time entry remains (`2026-12-22T14:09:19.177Z`). This is metadata evidence of removal, not evidence that other versions are safe. No tarball was downloaded or run. Check lockfiles and installation history for the exact advised version; follow the advisory's clean-device credential-rotation guidance for exposed systems.
 
+## centaur-sdk (PyPI), MAL-2026-22354
+
+[OSV](https://api.osv.dev/v1/vulns/MAL-2026-22354), published December 25 at 08:33:01 UTC, lists `0.0.1`, `0.1.0`, `0.1.1`, `0.2.0`, `1.0.0` and `1.0.1`. Reporter kam193 classifies this as `PROBABLY_PENTEST`, campaign `GENERIC-standard-pypi-install-pentest`: installation or import leaks basic host information, with no other functionality described. This is not evidence of wallet theft or a Shai-Hulud link.
+
+At this review, the PyPI JSON API returned 404 while the simple index returned 200 with `pypi:project-status=quarantined` and no distribution links. That is a quarantine observation, not proof it was never installed. Check internal dependency inventories and retained installation logs for the six named versions; investigate corresponding package execution and unexpected outbound traffic. No distributions were downloaded or executed.
+
+## December 25 follow-up
+
+OSV control `22353` returned 200; new `22354` returned 200; `22355` through `22359` returned 404. Resume at `22355`. CISA KEV remained `2026.12.23` / 1867. This bounded check does not establish absence of other malicious packages.
+
 ## Sweep note
 
 558th sweep, 2026-12-24. OSV high-water moved 22346 to 22351; resume at
