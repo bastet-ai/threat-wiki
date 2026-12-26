@@ -62,6 +62,16 @@ See the [swiftfetch defensive note](swiftfetch-pypi-import-time-rat-december-202
 
 The public [npm metadata](https://registry.npmjs.org/awan-baileys) returned 200 with `1.0.0` still in its version map and latest `1.0.2`. This review did not download distributions or test later releases, so it establishes neither identical behavior nor remediation in those versions. Review the default-enabled account actions before integration; explicitly disable unwanted follows or remove the dependency.
 
+## oh-my-gigabytes-win32-x64 removed malicious version, MAL-2026-22357
+
+Added December 25, 2026 at 20:25 PST (December 26 UTC). [OSV](https://api.osv.dev/v1/vulns/MAL-2026-22357) and [GHSA-4jfx-7h3v-m2v4](https://github.com/advisories/GHSA-4jfx-7h3v-m2v4), published December 26 at 01:41:18 UTC, identify npm version `0.4.1` as malicious. The advisory gives the standard host-compromise and clean-device credential-rotation warning, without describing a payload or establishing a Shai-Hulud or TeamPCP connection.
+
+The public [npm metadata](https://registry.npmjs.org/oh-my-gigabytes-win32-x64) returned 200. Version `0.4.1` is absent from its version map, but retains a publication timestamp of `2026-12-24T05:09:05.850Z`; the latest tag points to `0.4.0`. This establishes an advisory/registry discrepancy consistent with removal, not safety of the remaining versions. Check lockfiles, caches and installation history for `oh-my-gigabytes-win32-x64@0.4.1`; for exposed hosts follow the advisory's containment and credential-rotation guidance. No distributions were downloaded or executed.
+
+### December 25 20:25 PST source check
+
+OSV control `22356` and new `22357` returned 200; `22358`-`22364` returned 404. Resume at `22358`. CISA KEV remained `2026.12.23` / 1867. First eight Wiz, Socket, Snyk, Unit 42 and Microsoft feed entries and StepSecurity/JFrog listings matched the preceding check. Akamai returned 403 and GitHub Atom 406. Priority-topic searches returned unrelated results and were unusable for incident discovery; this bounded coverage cannot rule out new family activity. Public advisory and registry metadata review only.
+
 ## December 25 08:25 PST review
 
 OSV control `22354` and new `22355`-`22356` returned 200; `22357`-`22360` returned 404. Resume at `22357`. KEV remained `2026.12.23` / 1867. Metadata and advisory review only, without package execution or contact with reported malicious infrastructure.
