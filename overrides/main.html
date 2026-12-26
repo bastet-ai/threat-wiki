@@ -13,21 +13,22 @@
     {% set og_desc = page.content | striptags | truncate(200) %}
   {% endif %}
   {% if not og_desc %}
-    {% set og_desc = "Security intelligence. Supply chain attacks, CVEs, and the operations behind them." %}
+    {% set og_desc = "Supply chain attacks, backdoors, and the operators behind them." %}
   {% endif %}
   {% set og_url = config.site_url ~ (page.url if page else '') %}
+  {% set og_image = (page.meta.og_image if page and page.meta and page.meta.og_image else 'assets/og-default.png') %}
   <meta property="og:title" content="{{ og_title | replace('🐴', '') | trim }}">
   <meta property="og:description" content="{{ og_desc | trim }}">
   <meta property="og:url" content="{{ og_url }}">
   <meta property="og:type" content="{% if page and not page.is_homepage %}article{% else %}website{% endif %}">
   <meta property="og:site_name" content="threat.wiki">
-  <meta property="og:image" content="{{ config.site_url }}assets/og-default.png">
+  <meta property="og:image" content="{{ config.site_url }}{{ og_image }}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ og_title | replace('🐴', '') | trim }}">
   <meta name="twitter:description" content="{{ og_desc | trim }}">
-  <meta name="twitter:image" content="{{ config.site_url }}assets/og-default.png">
+  <meta name="twitter:image" content="{{ config.site_url }}{{ og_image }}">
 {% endblock %}
 
 {# Presentation-only cleanup; source titles and search records are preserved. #}

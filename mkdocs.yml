@@ -911,6 +911,7 @@ theme:
     - content.code.copy
 hooks:
   - hooks/tag_index.py
+  - hooks/og_images.py
 markdown_extensions:
   - admonition
   - pymdownx.details
