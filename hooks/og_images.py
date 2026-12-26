@@ -134,6 +134,14 @@ def on_page_markdown(markdown, page, config, files):
     og_path = os.path.join(OG_DIR, f"{slug}.png")
     og_rel = f"assets/og/{slug}.png"
 
+    # Cache: skip regeneration if source file hasn't changed since image was made
+    try:
+        if os.path.exists(og_path) and os.path.getmtime(og_path) >= os.path.getmtime(src_file):
+            page.meta["og_image"] = og_rel
+            return markdown
+    except Exception:
+        pass
+
     try:
         _generate_og_image(title, teaser, og_path)
         page.meta["og_image"] = og_rel
