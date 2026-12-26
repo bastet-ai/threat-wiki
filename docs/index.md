@@ -8,15 +8,15 @@ Threat intelligence notes, group profiles, named-person records, and defensive g
 
 ## Popular this week
 <!-- popular-this-week:auto -->
-_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-18 UTC (31082 of ~888 on-page requests attributable; 88 of 888 path batches ok)._
-- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 514 reads
+_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-19 UTC (31671 of ~891 on-page requests attributable; 91 of 891 path batches ok)._
+- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 498 reads
 - [Source index](/notes/source-index/) — 123 reads
 - [FDMTP](/tools/fdmtp/) — 106 reads
+- [AryStinger legacy-router recon proxy network](/ops/arystinger-legacy-router-recon-proxy-network/) — 100 reads
+- [Seedworm / MuddyWater](/actors/seedworm-muddywater/) — 97 reads
 - [OpenAI Codex issue-labeler chain: prompt injection to npm publish keys](/ops/openai-codex-issue-labeler-prompt-injection-sandbox-escape-coreclr-memory-cache-poisoning-npm-publish-chain-depi-november-2026/) — 95 reads
-- [Booba Project](/actors/booba-project/) — 95 reads
 - [Fail2Install: Drupal anonymous installer reopen to RCE, KEV'd Nov 24](/ops/drupal-fail2install-installer-reinstall-rce-cve-2026-132165-kev-november-2026/) — 94 reads
-- [ROADtools](/tools/roadtools/) — 92 reads
-- [Fast16](/tools/fast16/) — 90 reads
+- [Anacron Backdoor (CVE-2026-159651)](/ops/anacron-cve-2026-159651-backdoor-debian-ubuntu-kali/) — 94 reads
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
