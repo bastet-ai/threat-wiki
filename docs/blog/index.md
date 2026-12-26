@@ -3,6 +3,7 @@
 Short updates, summaries, and notable threat writeups.
 
 ## Recent posts
+- December 26: [epismo 1.42.0 is flagged as malware and absent from npm's version map](../ops/epismo-npm-malicious-version-december-2026.md); historical exposure still needs investigation, and latest 1.42.4 is not a verified fix.
 - December 26: [httpfetch hides a function-triggered RAT loader in a native extension](../ops/httpfetch-pypi-native-extension-rat-december-2026.md), with four affected releases, PyPI quarantine evidence and defensive triage.
 - December 25: [Proxmox console access to host root](../ops/proxmox-console-host-root-december-2026.md), with vendor-fixed packages, session-restart caveats and evidence limits.
 - December 25: [swiftfetch imports launch a Windows RAT](../ops/swiftfetch-pypi-import-time-rat-december-2026.md); [awan-baileys enables documented channel follows by default](../ops/osv-december-25-2026-batch.md#awan-baileys-default-channel-follows-mal-2026-22356).

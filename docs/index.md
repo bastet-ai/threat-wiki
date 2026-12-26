@@ -20,6 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-19 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**epismo 1.42.0 is flagged as malware and absent from npm metadata**](ops/epismo-npm-malicious-version-december-2026.md).
 - [**httpfetch hides a function-triggered RAT loader in a native Python extension**](ops/httpfetch-pypi-native-extension-rat-december-2026.md).
 - [**Malicious oh-my-gigabytes Windows package version is absent from npm metadata**](ops/osv-december-25-2026-batch.md#oh-my-gigabytes-win32-x64-removed-malicious-version-mal-2026-22357).
 - [**Proxmox console-only access can become root on the virtualization host**](ops/proxmox-console-host-root-december-2026.md).
@@ -29,4 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-19 U
 - [**Stolen Ivanti integration credentials let Storm-3429 reach mailboxes and cloud credentials**](ops/storm-3429-ivanti-integration-credentials-december-2026.md).
 - [**Fake Rust companion extensions steal Steam sessions without a verification click**](ops/rust-steam-browser-extension-theft-december-2026.md).
 - [**AdalFlow's later loaders remove suppression checks; metadata alone does not execute the payload**](ops/adalflow-pypi-account-compromise-download-execute-infostealer-december-2026.md).
-- [**Adoptium bots expose release secrets and re-sign a changed Temurin listing**](ops/adoptium-ci-release-secrets-december-2026.md).
