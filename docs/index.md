@@ -20,7 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-19 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
-- [**centaur-sdk-py builds and imports harvest container and CI secrets**](ops/centaur-sdk-py-secret-harvest-december-2026.md).
+- [**PyPI quarantines centaur-sdk-py after container and CI secret-harvesting reports**](ops/centaur-sdk-py-secret-harvest-december-2026.md).
 - [**Open Mercato workflows exposed CI secrets before branch review**](ops/open-mercato-ci-secret-exposure-december-2026.md).
 - [**Package builds can probe internal registries even when installation fails**](ops/package-build-recon-dns-beacons-december-26-2026.md).
 - [**epismo 1.42.0 is flagged as malware and absent from npm metadata**](ops/epismo-npm-malicious-version-december-2026.md).

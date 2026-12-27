@@ -3,7 +3,7 @@
 Short updates, summaries, and notable threat writeups.
 
 ## Recent posts
-- December 27: [centaur-sdk-py builds and imports harvest container secrets](../ops/centaur-sdk-py-secret-harvest-december-2026.md), plus a separate browser-fragment execution advisory. [Two WhatsApp forks have additional affected versions](../ops/package-build-recon-dns-beacons-december-26-2026.md#december-27-advisory-expansion), not verified fixes.
+- December 27: [PyPI quarantines centaur-sdk-py after secret-harvesting reports](../ops/centaur-sdk-py-secret-harvest-december-2026.md). The 02:25 PST review found no distribution links; earlier build and import exposure still requires triage. The page also covers a separate browser-fragment execution advisory. [Two WhatsApp forks have additional affected versions](../ops/package-build-recon-dns-beacons-december-26-2026.md#december-27-advisory-expansion), not verified fixes.
 - December 26 PST: [Open Mercato CI exposure](../ops/open-mercato-ci-secret-exposure-december-2026.md), with provenance and containment evidence limits.
 - December 26: [Failed package builds can still probe internal registries](../ops/package-build-recon-dns-beacons-december-26-2026.md), plus an import-time DNS leak and three WhatsApp channel-follow advisories with version-specific evidence limits.
 - December 26: [epismo 1.42.0 is flagged as malware and absent from npm's version map](../ops/epismo-npm-malicious-version-december-2026.md); historical exposure still needs investigation, and latest 1.42.4 is not a verified fix.

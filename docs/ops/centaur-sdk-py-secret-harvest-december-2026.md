@@ -1,6 +1,6 @@
 # centaur-sdk-py secret harvesting
 
-Amazon Inspector reports that four `centaur-sdk-py` releases harvest container and CI secrets during source-distribution builds and on import. At the December 27, 2026 review, PyPI still advertised all four source archives. A separate npm advisory describes browser-fragment code execution in `vega-player-demos`; these reports do not establish shared ownership or a Shai-Hulud, Mini Shai-Hulud or TeamPCP connection.
+Amazon Inspector reports that four `centaur-sdk-py` releases harvest container and CI secrets during source-distribution builds and on import. PyPI advertised all four source archives at 00:25 PST on December 27, 2026, but by the 02:25 PST review its simple index marked the project quarantined and offered no distribution links. A separate npm advisory describes browser-fragment code execution in `vega-player-demos`; these reports do not establish shared ownership or a Shai-Hulud, Mini Shai-Hulud or TeamPCP connection.
 
 ## Build and import exposure
 
@@ -9,6 +9,12 @@ Amazon Inspector reports that four `centaur-sdk-py` releases harvest container a
 This is source-reported secret harvesting, not an independently observed breach of any particular cluster. The record combines several version-specific Inspector reports; its detailed evidence-file and archive hashes identify `0.2.1`, not a separate execution test of every release.
 
 The [PyPI JSON API](https://pypi.org/pypi/centaur-sdk-py/json) returned 200 and listed all four affected releases. The [simple index](https://pypi.org/simple/centaur-sdk-py/) marked the project `active` and advertised four source archives. No archives were downloaded or executed, so this establishes advertised availability, not a successful installation. The similar name of the earlier [centaur-sdk advisory](osv-december-25-2026-batch.md#centaur-sdk-pypi-mal-2026-22354) does not prove common authorship.
+
+## December 27 quarantine and dependency-confusion assessment
+
+At the 02:25 PST / 10:25 UTC review, the PyPI JSON API returned 404 and the simple index returned 200 with `pypi:project-status` set to `quarantined` and no distribution links. This supersedes the earlier availability observation, without establishing the exact quarantine time or proving that cached or mirrored copies are unavailable. Quarantine does not revoke previously harvested credentials.
+
+The updated OSV record, modified at 09:45 UTC, also incorporates [kam193's report](https://bad-packages.kam193.eu/pypi/package/centaur-sdk-py). It describes installation-time environment and credential-file exfiltration and assesses that the package appears to target a package available only in a GitHub repository, classifying the activity as dependency confusion under campaign `2026-12-centaur-sdk`. This is the source's targeting assessment, not proof of a successful dependency-resolution substitution or common authorship with the similarly named package. The four affected versions are unchanged.
 
 ## Separate browser payload: vega-player-demos
 
@@ -25,4 +31,4 @@ The [npm version map](https://registry.npmjs.org/vega-player-demos) retained `4.
 
 ## Review scope
 
-Reviewed December 27, 2026, 00:25 PST / 08:25 UTC. Public advisory and registry metadata only; no distributions executed, credentials tested, secret-bearing logs read or reported collector infrastructure contacted. No verified fixed releases or actor attribution are established here.
+Reviewed December 27, 2026, 00:25 PST / 08:25 UTC and refreshed at 02:25 PST / 10:25 UTC. Public advisory and registry metadata only; no distributions executed, credentials tested, secret-bearing logs read or reported collector infrastructure contacted. No verified fixed releases or actor attribution are established here.

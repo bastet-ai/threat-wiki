@@ -36,6 +36,8 @@ All advised releases remained in their respective npm version maps. Latest tags 
 
 At 00:25 PST on December 27, `MAL-2026-22362` additionally named `fanza-baileys@7.3.3` and clarified the five-minute repeat timer; `MAL-2026-22364` additionally named `supunfernando-bail@0.0.28`. Both versions remained in npm's version maps. The latest tags were `fanza-baileys@7.3.1` and `supunfernando-bail@0.0.28`; neither a rollback tag nor a newer version establishes a fix. The earlier paragraph records the previous review's metadata, not current safety. The updated supun record describes WhatsApp GraphQL calls using caller-supplied phone numbers and an uninspected WASM binary with no observed entry-point execution chain, not demonstrated credential exfiltration through those components. No distributions were fetched or executed.
 
+At the 02:25 PST / 10:25 UTC refresh, npm's latest tag for `supunfernando-bail` pointed to newly listed `0.0.29`. OSV `MAL-2026-22364` still named only `0.0.27` and `0.0.28`. The new release was not downloaded or analyzed; neither malicious behavior in it nor a verified fix is established by this metadata change.
+
 ## Defensive response
 
 - Search lockfiles, SBOMs, caches and build logs for the exact affected versions. Preserve evidence without importing packages or triggering installation hooks.
