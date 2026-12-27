@@ -7,6 +7,7 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "Package build reconnaissance and DNS beacons": ops/package-build-recon-dns-beacons-december-26-2026.md
       - "epismo npm malicious-version advisory": ops/epismo-npm-malicious-version-december-2026.md
       - "httpfetch PyPI native-extension RAT": ops/httpfetch-pypi-native-extension-rat-december-2026.md
       - "Proxmox console access to host root": ops/proxmox-console-host-root-december-2026.md

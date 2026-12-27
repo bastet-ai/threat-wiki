@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>Package builds can probe internal registries even when installation fails</title>
+<link>https://threat.wiki/ops/package-build-recon-dns-beacons-december-26-2026/</link>
+<description>Build-time reconnaissance, an import-time DNS leak and three WhatsApp channel-follow advisories, with registry metadata and evidence limits.</description>
+<pubDate>Sun, 27 Dec 2026 00:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/package-build-recon-dns-beacons-december-26-2026/</guid>
+</item>
+<item>
 <title>epismo 1.42.0 is flagged as malware and absent from npm metadata</title>
 <link>https://threat.wiki/ops/epismo-npm-malicious-version-december-2026/</link>
 <description>Exact-version advisory and registry removal evidence, with historical-exposure triage and no verified payload or patched-version claim.</description>

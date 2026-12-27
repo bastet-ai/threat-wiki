@@ -3,6 +3,7 @@
 Short updates, summaries, and notable threat writeups.
 
 ## Recent posts
+- December 26: [Failed package builds can still probe internal registries](../ops/package-build-recon-dns-beacons-december-26-2026.md), plus an import-time DNS leak and three WhatsApp channel-follow advisories with version-specific evidence limits.
 - December 26: [epismo 1.42.0 is flagged as malware and absent from npm's version map](../ops/epismo-npm-malicious-version-december-2026.md); historical exposure still needs investigation, and latest 1.42.4 is not a verified fix.
 - December 26: [httpfetch hides a function-triggered RAT loader in a native extension](../ops/httpfetch-pypi-native-extension-rat-december-2026.md), with four affected releases, PyPI quarantine evidence and defensive triage.
 - December 25: [Proxmox console access to host root](../ops/proxmox-console-host-root-december-2026.md), with vendor-fixed packages, session-restart caveats and evidence limits.
