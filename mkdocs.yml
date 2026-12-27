@@ -7,6 +7,7 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "Package theft, beacons and channel follows": ops/package-theft-beacons-channel-follows-december-27-2026.md
       - "Heleket invoice-lure packages": ops/heleket-invoice-phishing-packages-december-2026.md
       - "centaur-sdk-py secret harvesting": ops/centaur-sdk-py-secret-harvest-december-2026.md
       - "Open Mercato CI secret exposure": ops/open-mercato-ci-secret-exposure-december-2026.md

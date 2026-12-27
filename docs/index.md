@@ -20,6 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-20 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**tg-rizzu-sync steals files and credentials during installation while npm beacons leak host data**](ops/package-theft-beacons-channel-follows-december-27-2026.md).
 - [**Heleket invoice-lure packages steer users and AI agents toward a fake payment service**](ops/heleket-invoice-phishing-packages-december-2026.md).
 - [**PyPI quarantines centaur-sdk-py after container and CI secret-harvesting reports**](ops/centaur-sdk-py-secret-harvest-december-2026.md).
 - [**Open Mercato workflows exposed CI secrets before branch review**](ops/open-mercato-ci-secret-exposure-december-2026.md).
@@ -29,4 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-20 U
 - [**Malicious oh-my-gigabytes Windows package version is absent from npm metadata**](ops/osv-december-25-2026-batch.md#oh-my-gigabytes-win32-x64-removed-malicious-version-mal-2026-22357).
 - [**Proxmox console-only access can become root on the virtualization host**](ops/proxmox-console-host-root-december-2026.md).
 - [**swiftfetch imports launch a Windows RAT and leave logon persistence**](ops/swiftfetch-pypi-import-time-rat-december-2026.md).
-- [**Hugging Face model probes swap tensor files for executable content**](ops/hugging-face-model-ingestion-probes-december-2026.md).

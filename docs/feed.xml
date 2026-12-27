@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>tg-rizzu-sync steals files and credentials during installation</title>
+<link>https://threat.wiki/ops/package-theft-beacons-channel-follows-december-27-2026/</link>
+<description>Five version-specific advisories distinguish install-time theft, host-information beacons, an unwanted WhatsApp channel follow and a separate Cobalt malware warning. Registry metadata and defensive triage included, without family attribution.</description>
+<pubDate>Sun, 27 Dec 2026 20:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/package-theft-beacons-channel-follows-december-27-2026/</guid>
+</item>
+<item>
 <title>Heleket invoice-lure packages target users and AI agents</title>
 <link>https://threat.wiki/ops/heleket-invoice-phishing-packages-december-2026/</link>
 <description>Nine PyPI advisories and a pending 24-package PyPI/npm submission describe payment phishing, including MCP tools. Registry metadata still advertises the listed releases; no install-time host compromise established.</description>
