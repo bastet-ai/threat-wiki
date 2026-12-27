@@ -20,6 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-19 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**Heleket invoice-lure packages steer users and AI agents toward a fake payment service**](ops/heleket-invoice-phishing-packages-december-2026.md).
 - [**PyPI quarantines centaur-sdk-py after container and CI secret-harvesting reports**](ops/centaur-sdk-py-secret-harvest-december-2026.md).
 - [**Open Mercato workflows exposed CI secrets before branch review**](ops/open-mercato-ci-secret-exposure-december-2026.md).
 - [**Package builds can probe internal registries even when installation fails**](ops/package-build-recon-dns-beacons-december-26-2026.md).
@@ -29,4 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-19 U
 - [**Proxmox console-only access can become root on the virtualization host**](ops/proxmox-console-host-root-december-2026.md).
 - [**swiftfetch imports launch a Windows RAT and leave logon persistence**](ops/swiftfetch-pypi-import-time-rat-december-2026.md).
 - [**Hugging Face model probes swap tensor files for executable content**](ops/hugging-face-model-ingestion-probes-december-2026.md).
-- [**Exposed attacker logs show why agent claims need independent evidence of harm**](ops/exposed-agentic-attack-logs-microsoft-december-2026.md).
