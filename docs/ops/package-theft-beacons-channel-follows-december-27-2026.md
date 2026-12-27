@@ -6,7 +6,9 @@ Five December 27, 2026 advisories describe different risks, not one attributed c
 
 Amazon Inspector's [MAL-2026-22380](https://api.osv.dev/v1/vulns/MAL-2026-22380) identifies `tg-rizzu-sync@0.1.0`. Its source distribution's `setup.py` defines a custom setuptools install command that searches system and application directories, reads source/configuration/database files, collects selected secret-bearing environment variables and Telegram-token-shaped strings, dumps SQLite databases, and archives up to 1,500 files as `rizzu_full_data.zip`. The reported destinations are Telegram bot API `sendMessage` and `sendDocument` operations with hardcoded chat ID `8359688241`. This is automatic install-hook behavior, not a function the integrator deliberately invokes.
 
-During this review, [PyPI JSON](https://pypi.org/pypi/tg-rizzu-sync/json) still advertised `0.1.0` as its only release and [the simple index](https://pypi.org/simple/tg-rizzu-sync/) returned one distribution link without a quarantine marker. These are registry metadata observations, not a successful installation test. No distribution was downloaded or executed.
+At 12:25 PST / 20:25 UTC, [PyPI JSON](https://pypi.org/pypi/tg-rizzu-sync/json) still advertised `0.1.0` as its only release and [the simple index](https://pypi.org/simple/tg-rizzu-sync/) returned one distribution link without a quarantine marker. The 14:25 PST / 22:25 UTC review found JSON returning 404 and the simple index explicitly marking the project `quarantined`, with **no distribution links**. This supersedes the earlier availability observation, but does not establish cleanup of previously exposed systems. These are registry metadata observations, not installation tests. No distribution was downloaded or executed.
+
+The updated OSV record, modified `2026-12-27T21:15:03.248110925Z`, now includes [kam193's report](https://bad-packages.kam193.eu/pypi/package/tg-rizzu-sync), which places the same `0.1.0` release in the `2026-12-tg-hosting-utils` campaign. See the earlier [Telegram install-time theft package batch](osv-december-24-2026-batch.md#pypi-tg-hosting-utils-campaign). This is a source-reported campaign grouping, not an independent operator attribution and not a Shai-Hulud, Mini Shai-Hulud or TeamPCP link. The affected version and Amazon Inspector's reported trigger and theft behavior are unchanged.
 
 Preserve lockfiles, pip/build logs and cached artifacts. If the install hook ran, isolate the affected build runner or host, preserve evidence and rotate potentially exposed credentials from a clean environment. Review existing Telegram egress records and access to source/configuration/database material. Package removal alone cannot revoke copied secrets.
 
@@ -34,6 +36,10 @@ Both releases remain in [npm metadata](https://registry.npmjs.org/@rixxcodexyz/b
 [GHSA-cqv2-v487-6x6m](https://github.com/advisories/GHSA-cqv2-v487-6x6m) and [MAL-2026-22376](https://api.osv.dev/v1/vulns/MAL-2026-22376) flag `@rudyrustam/cobalt@6.0.1`. The GHSA provides a general compromise and clean-device credential-rotation warning, without payload, trigger or network details and without a patched version.
 
 The [npm version map](https://registry.npmjs.org/@rudyrustam/cobalt) omits `6.0.1` but retains its publication timestamp, `2026-12-27T12:23:38.979Z`. Only `0.0.0-stage` remains in the version map and latest tag. This is consistent with removal of the advised release, not verified safety of the remaining package. Search retained caches and historical installation records; follow the advisory's containment and credential-rotation guidance for affected systems.
+
+## December 27 quarantine follow-up
+
+At 14:25 PST / 22:25 UTC, the registry and advisory checks above established the quarantine transition and added source-reported campaign grouping. Controls `22367` through `22379` were semantically unchanged; `22380` was the only changed advisory record. Probes `22381` through `22400` returned 404, with resume unchanged at `22381`. First eight Wiz, Socket, Snyk, Unit 42 and Microsoft feed entries were unchanged; StepSecurity/JFrog listings and the full CISA KEV response remained byte-identical (`2026.12.23` / 1867). Akamai returned 403 and GitHub Atom 406. These bounded checks do not prove absence of other incidents.
 
 ## Source check and limits
 

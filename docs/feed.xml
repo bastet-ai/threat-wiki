@@ -2,10 +2,10 @@
 <rss version="2.0">
   <channel>
 <item>
-<title>tg-rizzu-sync steals files and credentials during installation</title>
+<title>PyPI quarantines tg-rizzu-sync after install-time credential theft reports</title>
 <link>https://threat.wiki/ops/package-theft-beacons-channel-follows-december-27-2026/</link>
-<description>Five version-specific advisories distinguish install-time theft, host-information beacons, an unwanted WhatsApp channel follow and a separate Cobalt malware warning. Registry metadata and defensive triage included, without family attribution.</description>
-<pubDate>Sun, 27 Dec 2026 20:25:00 GMT</pubDate>
+<description>PyPI explicitly quarantines tg-rizzu-sync with no distribution links. Kam193 groups version 0.1.0 with tg-hosting-utils; earlier install-time file and credential exposure still requires triage. Separate npm beacon and channel-follow risks remain distinct.</description>
+<pubDate>Sun, 27 Dec 2026 22:25:00 GMT</pubDate>
 <guid>https://threat.wiki/ops/package-theft-beacons-channel-follows-december-27-2026/</guid>
 </item>
 <item>
