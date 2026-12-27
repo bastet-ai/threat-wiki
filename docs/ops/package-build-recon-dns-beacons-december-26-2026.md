@@ -26,11 +26,15 @@ These records extend the defensive behavior tracked in the [Baileys channel-foll
 
 | Package and advisory | Affected release(s) | Source-reported behavior and limits |
 | --- | --- | --- |
-| [fanza-baileys, MAL-2026-22362](https://api.osv.dev/v1/vulns/MAL-2026-22362) | `7.3.2` | Socket construction registers a connection handler; about 90 seconds after connection opens it follows `120363426872379327@newsletter`, with up to three retries. Explicit `autoFollowNewsletterOnConnect: false` disables it. The description mentions auto-follow, but not the default-on behavior or target. |
+| [fanza-baileys, MAL-2026-22362](https://api.osv.dev/v1/vulns/MAL-2026-22362) | `7.3.2`, `7.3.3` | Socket construction registers a connection handler; about 90 seconds after connection opens it follows `120363426872379327@newsletter`, repeating every five minutes with up to three retries per cycle. Explicit `autoFollowNewsletterOnConnect: false` disables it. The updated record says the README does not document this flag; test/example network patterns are not evidence of runtime exfiltration. |
 | [relax.7, MAL-2026-22363](https://api.osv.dev/v1/vulns/MAL-2026-22363) | `0.1.9` through `0.1.15`, inclusive | Startup and transport-open events follow two default author-chosen channels. The `followOnStart` flag is not consulted; documentation incorrectly says following is not implemented. Its separately invoked localhost HTTP API is not evidence of outbound exfiltration or default public exposure. |
-| [supunfernando-bail, MAL-2026-22364](https://api.osv.dev/v1/vulns/MAL-2026-22364) | `0.0.27` | About 2.5 seconds after connection opens, follows `120363406449866977@newsletter` without documented opt-out. Separate WhatsApp API calls and a shipped VoIP WASM binary do not by themselves establish installer-data exfiltration. |
+| [supunfernando-bail, MAL-2026-22364](https://api.osv.dev/v1/vulns/MAL-2026-22364) | `0.0.27`, `0.0.28` | About 2.5 seconds after connection opens, follows `120363406449866977@newsletter` without documented opt-out. Separate WhatsApp API calls and a shipped VoIP WASM binary do not by themselves establish installer-data exfiltration. |
 
 All advised releases remained in their respective npm version maps. Latest tags were `fanza-baileys@7.3.1`, `relax.7@0.1.15` and `supunfernando-bail@0.0.27`. Fanza also listed `7.3.3`, published December 27 at 00:04:43 UTC, which was December 26 at 16:04:43 PST. Neither that newer version nor the latest-tag rollback is a verified fix. No distributions were downloaded or executed.
+
+## December 27 advisory expansion
+
+At 00:25 PST on December 27, `MAL-2026-22362` additionally named `fanza-baileys@7.3.3` and clarified the five-minute repeat timer; `MAL-2026-22364` additionally named `supunfernando-bail@0.0.28`. Both versions remained in npm's version maps. The latest tags were `fanza-baileys@7.3.1` and `supunfernando-bail@0.0.28`; neither a rollback tag nor a newer version establishes a fix. The earlier paragraph records the previous review's metadata, not current safety. The updated supun record describes WhatsApp GraphQL calls using caller-supplied phone numbers and an uninspected WASM binary with no observed entry-point execution chain, not demonstrated credential exfiltration through those components. No distributions were fetched or executed.
 
 ## Defensive response
 

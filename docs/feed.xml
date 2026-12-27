@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>centaur-sdk-py builds and imports harvest container secrets</title>
+<link>https://threat.wiki/ops/centaur-sdk-py-secret-harvest-december-2026/</link>
+<description>Four affected PyPI releases still advertised, a separate npm browser payload, and defensive exposure triage.</description>
+<pubDate>Sun, 27 Dec 2026 08:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/centaur-sdk-py-secret-harvest-december-2026/</guid>
+</item>
+<item>
 <title>Open Mercato CI secret exposure</title>
 <link>https://threat.wiki/ops/open-mercato-ci-secret-exposure-december-2026/</link>
 <description>Defensive triage and provenance evidence limits.</description>
