@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>Galaxy import worker targeted registry secrets and GitHub OAuth tokens</title>
+<link>https://threat.wiki/ops/ansible-galaxy-import-worker-compromise-december-2026/</link>
+<description>Official incident notice and importer configuration change verified. StepSecurity reports no malicious downstream change in 1,026 preserved versions, not an all-clear. Includes artifact preservation, OAuth revocation and importer containment. Separate npm follow-up records two exact-version warnings and seventeen generic all-version warnings.</description>
+<pubDate>Mon, 28 Dec 2026 22:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/ansible-galaxy-import-worker-compromise-december-2026/</guid>
+</item>
+<item>
 <title>Exploited SonicWall management bypass, Movable Type RCE and Rocket proxy need triage</title>
 <link>https://threat.wiki/ops/cisa-kev-december-28-2026-sonicwall-movable-type-rocket/</link>
 <description>Three December 28 KEV additions have December 31 deadlines. Includes verified Six Apart and Rocket fixes, credential and log review, and the unverified SonicWall firmware matrix. Separate package follow-up adds fifteen generic npm warnings and a quarantined Python host-information beacon without inferring payloads or actor attribution.</description>
