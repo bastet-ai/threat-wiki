@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>Rogue ScreenConnect clients deliver Digger and steal AI-tool credentials</title>
+<link>https://threat.wiki/ops/digger-rmm-abuse-unit42-december-2026/</link>
+<description>Unit 42 reports fake utility downloads delivering a mining RAT with browser, Cursor, Claude Code and Discord credential theft. A separate government intrusion retains AnyDesk after apparent cleanup. Four-layer defensive hunting, with no new RMM vulnerability or upstream vendor compromise established.</description>
+<pubDate>Mon, 28 Dec 2026 16:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/digger-rmm-abuse-unit42-december-2026/</guid>
+</item>
+<item>
 <title>0chain CI jobs delivered secrets to custom runners without an outbound upload</title>
 <link>https://threat.wiki/ops/0chain-ci-runner-secret-exposure-december-2026/</link>
 <description>StepSecurity reports 17 successful jobs across 13 repositories and 73 distinct secret names written locally. Takeover and runner ownership remain hypotheses; later SSH-key attempts did not run according to the report.</description>

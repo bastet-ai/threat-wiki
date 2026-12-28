@@ -7,6 +7,7 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "Digger and covert RMM persistence": ops/digger-rmm-abuse-unit42-december-2026.md
       - "0chain CI runner secret exposure": ops/0chain-ci-runner-secret-exposure-december-2026.md
       - "magpie-privacy-jp npm malicious-version advisory": ops/magpie-privacy-jp-npm-advisory-december-2026.md
       - "Package theft, beacons and channel follows": ops/package-theft-beacons-channel-follows-december-27-2026.md

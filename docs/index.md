@@ -20,6 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-21 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**Rogue ScreenConnect clients deploy Digger to mine and steal AI-tool credentials**](ops/digger-rmm-abuse-unit42-december-2026.md).
 - [**0chain CI jobs delivered secrets to custom runners without an outbound upload**](ops/0chain-ci-runner-secret-exposure-december-2026.md).
 - [**Open Mercato's GitHub App extends CI secret exposure to a seventh repository**](ops/open-mercato-ci-secret-exposure-december-2026.md).
 - [**magpie-privacy-jp 0.1.0 is flagged as malware and absent from npm metadata**](ops/magpie-privacy-jp-npm-advisory-december-2026.md).
@@ -29,4 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-21 U
 - [**Package builds can probe internal registries even when installation fails**](ops/package-build-recon-dns-beacons-december-26-2026.md).
 - [**epismo 1.42.0 is flagged as malware and absent from npm metadata**](ops/epismo-npm-malicious-version-december-2026.md).
 - [**httpfetch hides a function-triggered RAT loader in a native Python extension**](ops/httpfetch-pypi-native-extension-rat-december-2026.md).
-- [**Malicious oh-my-gigabytes Windows package version is absent from npm metadata**](ops/osv-december-25-2026-batch.md#oh-my-gigabytes-win32-x64-removed-malicious-version-mal-2026-22357).
