@@ -53,6 +53,38 @@ Do not transfer the [same-named PyPI wallet-skill behavior](osv-december-25-2026
 
 Registry sources: [parent-canary](https://registry.npmjs.org/@shvmkj/shipsy-parent-canary), [wallet-skill](https://registry.npmjs.org/bitget-wallet-skill), [low-code-service](https://registry.npmjs.org/low-code-service), [shipsy-helper](https://registry.npmjs.org/shipsy-helper), [zwplayervue3](https://registry.npmjs.org/zwplayervue3).
 
+## More npm warnings and a quarantined Python beacon
+
+The December 28, 12:25 PST review adds fifteen GHSA-derived npm warnings. OSV and the individual GitHub advisory APIs were retrieved successfully. Each record covers all versions (`introduced: 0`) but supplies only generic compromise and clean-device credential-rotation guidance, not a payload analysis or verified fixed release.
+
+| Package | OSV | GitHub advisory |
+| --- | --- | --- |
+| `@ahmedsamir1zzx/baileys` | [22395](https://api.osv.dev/v1/vulns/MAL-2026-22395) | [GHSA-59xj-5rmv-p856](https://github.com/advisories/GHSA-59xj-5rmv-p856) |
+| `@ahmedsamir1zzx/baileys-pro` | [22396](https://api.osv.dev/v1/vulns/MAL-2026-22396) | [GHSA-3462-63r9-x7hq](https://github.com/advisories/GHSA-3462-63r9-x7hq) |
+| `@ahmedsamir1zzx/ffmpeg-installer` | [22397](https://api.osv.dev/v1/vulns/MAL-2026-22397) | [GHSA-xxc2-j567-q8p3](https://github.com/advisories/GHSA-xxc2-j567-q8p3) |
+| `@ahmedsamir1zzx/file-type` | [22398](https://api.osv.dev/v1/vulns/MAL-2026-22398) | [GHSA-m9r6-5gj5-m83f](https://github.com/advisories/GHSA-m9r6-5gj5-m83f) |
+| `@ask123/idam-baileys` | [22399](https://api.osv.dev/v1/vulns/MAL-2026-22399) | [GHSA-w5gf-qpjj-f7v5](https://github.com/advisories/GHSA-w5gf-qpjj-f7v5) |
+| `@ask123/idam-probe-j17` | [22400](https://api.osv.dev/v1/vulns/MAL-2026-22400) | [GHSA-6957-87p5-73c7](https://github.com/advisories/GHSA-6957-87p5-73c7) |
+| `asset-sync-rules` | [22401](https://api.osv.dev/v1/vulns/MAL-2026-22401) | [GHSA-94w5-93f9-6jg5](https://github.com/advisories/GHSA-94w5-93f9-6jg5) |
+| `aster-img` | [22402](https://api.osv.dev/v1/vulns/MAL-2026-22402) | [GHSA-986q-2346-4qjv](https://github.com/advisories/GHSA-986q-2346-4qjv) |
+| `aster-img-bin` | [22403](https://api.osv.dev/v1/vulns/MAL-2026-22403) | [GHSA-v4qv-m699-hxxr](https://github.com/advisories/GHSA-v4qv-m699-hxxr) |
+| `aster-img-config` | [22404](https://api.osv.dev/v1/vulns/MAL-2026-22404) | [GHSA-94rq-wwwq-q73q](https://github.com/advisories/GHSA-94rq-wwwq-q73q) |
+| `jsondatabase-v` | [22405](https://api.osv.dev/v1/vulns/MAL-2026-22405) | [GHSA-g32p-gv34-r6vc](https://github.com/advisories/GHSA-g32p-gv34-r6vc) |
+| `jsondb-v` | [22406](https://api.osv.dev/v1/vulns/MAL-2026-22406) | [GHSA-pr37-37x8-76xv](https://github.com/advisories/GHSA-pr37-37x8-76xv) |
+| `jsondbparser-v` | [22407](https://api.osv.dev/v1/vulns/MAL-2026-22407) | [GHSA-v8r7-j9cp-3395](https://github.com/advisories/GHSA-v8r7-j9cp-3395) |
+| `refreshlibse` | [22408](https://api.osv.dev/v1/vulns/MAL-2026-22408) | [GHSA-mv66-r9hv-ppr7](https://github.com/advisories/GHSA-mv66-r9hv-ppr7) |
+| `refreshlibset` | [22409](https://api.osv.dev/v1/vulns/MAL-2026-22409) | [GHSA-6rg2-p972-fw95](https://github.com/advisories/GHSA-6rg2-p972-fw95) |
+
+All fifteen corresponding [npm registry](https://registry.npmjs.org/) package metadata responses advertise only `0.0.0-stage` and `0.0.1-security`, latest `0.0.1-security`. No distributions were inspected. This current version-map observation does not establish historical exposure, remaining-distribution safety or host cleanup. The names and shared scopes do not establish channel-follow behavior, an FFmpeg upstream compromise, one operator or priority-family attribution.
+
+Separately, kam193's [MAL-2026-22410](https://api.osv.dev/v1/vulns/MAL-2026-22410) names **`ebay-order-management-python-sdk@0.0.1` and `0.0.2`**. It reports basic host-information disclosure on installation or module import, no other package purpose, and a **PROBABLY_PENTEST** assessment. That assessment is not proof of authorization, but neither does this advisory establish credential theft, a RAT or an eBay compromise. [PyPI JSON](https://pypi.org/pypi/ebay-order-management-python-sdk/json) returned 404; [the simple index](https://pypi.org/simple/ebay-order-management-python-sdk/) returned 200 with an explicit quarantine marker and zero distribution links. Retain historical install/import records and cached artifacts and investigate any matching telemetry before deciding response scope.
+
+### Follow-up source check
+
+New records `22395` through `22410` returned 200; `22411` through `22425` returned 404, resume `22411`. Controls `22367` through `22394` retain their behavior and affected scope. Record `22382` adds an origin/import entry without changing the RAT description or affected version; no new payload finding is inferred. The broader review also found [three newly cataloged exploited vulnerabilities](cisa-kev-december-28-2026-sonicwall-movable-type-rocket.md).
+
+Wiz/Snyk/Unit 42 first-eight entries were unchanged; StepSecurity/JFrog listings, 0chain report and magpie/tg metadata were byte-identical. Open Mercato visible text and PR 2018/issue 158 tracked fields were unchanged. Microsoft feed recovered directly with the same head; Socket/Akamai returned 403 and GitHub Atom 406. URL extraction failed and search-tool discovery returned no matches. Three independent Bing RSS priority-family searches returned unrelated results, not usable incident discovery. No new priority-family incident was verified through this bounded review, which cannot establish absence. Public sources only; no distributions executed, secret-bearing logs accessed or reported infrastructure contacted.
+
 ## Source check and limits
 
 Reviewed December 28, 2026, starting 10:25 PST / 18:25 UTC, using public advisory and registry metadata. All behavior is source-reported; no distributions were downloaded or executed, no secret-bearing logs accessed, and no reported control infrastructure contacted. New OSV records `22382` through `22394` returned 200; `22395` through `22405` returned 404, resume `22395`. Controls `22367` through `22381` were semantically unchanged except `22378`, which adds GHSA scope and is covered in the [child-canary follow-up](package-theft-beacons-channel-follows-december-27-2026.md#december-28-child-canary-advisory-and-registry-change).

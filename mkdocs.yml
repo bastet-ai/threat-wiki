@@ -7,6 +7,7 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "Exploited SonicWall, Movable Type and Rocket flaws": ops/cisa-kev-december-28-2026-sonicwall-movable-type-rocket.md
       - "Package relays, beacons and channel follows": ops/package-relays-beacons-channel-follows-december-28-2026.md
       - "Digger and covert RMM persistence": ops/digger-rmm-abuse-unit42-december-2026.md
       - "0chain CI runner secret exposure": ops/0chain-ci-runner-secret-exposure-december-2026.md

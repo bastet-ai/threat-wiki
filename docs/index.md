@@ -20,6 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-21 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**Exploited SonicWall management bypass, Movable Type RCE and Rocket proxy need triage**](ops/cisa-kev-december-28-2026-sonicwall-movable-type-rocket.md).
 - [**hbhelper can turn a Python host into a remotely directed network relay**](ops/package-relays-beacons-channel-follows-december-28-2026.md).
 - [**Rogue ScreenConnect clients deploy Digger to mine and steal AI-tool credentials**](ops/digger-rmm-abuse-unit42-december-2026.md).
 - [**0chain CI jobs delivered secrets to custom runners without an outbound upload**](ops/0chain-ci-runner-secret-exposure-december-2026.md).
@@ -29,4 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-21 U
 - [**Heleket invoice-lure packages steer users and AI agents toward a fake payment service**](ops/heleket-invoice-phishing-packages-december-2026.md).
 - [**PyPI quarantines centaur-sdk-py after container and CI secret-harvesting reports**](ops/centaur-sdk-py-secret-harvest-december-2026.md).
 - [**Package builds can probe internal registries even when installation fails**](ops/package-build-recon-dns-beacons-december-26-2026.md).
-- [**epismo 1.42.0 is flagged as malware and absent from npm metadata**](ops/epismo-npm-malicious-version-december-2026.md).
