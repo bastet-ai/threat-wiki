@@ -41,6 +41,12 @@ The [npm version map](https://registry.npmjs.org/@rudyrustam/cobalt) omits `6.0.
 
 At 14:25 PST / 22:25 UTC, the registry and advisory checks above established the quarantine transition and added source-reported campaign grouping. Controls `22367` through `22379` were semantically unchanged; `22380` was the only changed advisory record. Probes `22381` through `22400` returned 404, with resume unchanged at `22381`. First eight Wiz, Socket, Snyk, Unit 42 and Microsoft feed entries were unchanged; StepSecurity/JFrog listings and the full CISA KEV response remained byte-identical (`2026.12.23` / 1867). Akamai returned 403 and GitHub Atom 406. These bounded checks do not prove absence of other incidents.
 
+## December 28 child-canary advisory and registry change
+
+At the December 28, 10:25 PST / 18:25 UTC review, [MAL-2026-22378](https://api.osv.dev/v1/vulns/MAL-2026-22378) adds [GHSA-8727-cm78-rfqh](https://github.com/advisories/GHSA-8727-cm78-rfqh), whose affected range starts at `0` and whose generic warning advises clean-device credential rotation. Amazon Inspector's version-specific `1.0.2` beacon description is unchanged and explicitly does not report credential reads or remote-code execution. Do not treat the broader generic warning as newly observed payload behavior.
+
+[Live npm metadata](https://registry.npmjs.org/@shvmkj/shipsy-child-canary) now retains only `0.0.0-stage` and latest `0.0.1-security`; the previously observed `1.0.2` and `1.0.3` releases are absent. This supersedes the December 27 version-map observation, not evidence of cleanup or verified safety of retained distributions. Separate parent-canary/helper warnings and other December 28 findings are documented in [package relays, beacons and channel follows](package-relays-beacons-channel-follows-december-28-2026.md).
+
 ## Source check and limits
 
 Reviewed in the December 27, 2026, 12:25 PST / 20:25 UTC run using public advisory and registry metadata only. Behavior above is source-reported, not independently execution-tested. No evidence here establishes Shai-Hulud, Mini Shai-Hulud or TeamPCP attribution, a single operator behind the five records, or confirmed victim impact. No reported collector, channel or bot was contacted.
