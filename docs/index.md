@@ -20,6 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-20 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**0chain CI jobs delivered secrets to custom runners without an outbound upload**](ops/0chain-ci-runner-secret-exposure-december-2026.md).
 - [**Open Mercato's GitHub App extends CI secret exposure to a seventh repository**](ops/open-mercato-ci-secret-exposure-december-2026.md).
 - [**magpie-privacy-jp 0.1.0 is flagged as malware and absent from npm metadata**](ops/magpie-privacy-jp-npm-advisory-december-2026.md).
 - [**PyPI quarantines tg-rizzu-sync after install-time file and credential theft reports**](ops/package-theft-beacons-channel-follows-december-27-2026.md).
