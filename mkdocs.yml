@@ -7,6 +7,7 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "magpie-privacy-jp npm malicious-version advisory": ops/magpie-privacy-jp-npm-advisory-december-2026.md
       - "Package theft, beacons and channel follows": ops/package-theft-beacons-channel-follows-december-27-2026.md
       - "Heleket invoice-lure packages": ops/heleket-invoice-phishing-packages-december-2026.md
       - "centaur-sdk-py secret harvesting": ops/centaur-sdk-py-secret-harvest-december-2026.md

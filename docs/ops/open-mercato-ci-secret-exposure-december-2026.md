@@ -1,6 +1,12 @@
 # Open Mercato CI secret exposure
 
-StepSecurity reports six repositories targeted on December 26, 2026, with 32 stored CI-secret entries exposed. Its log-availability check was December 27 at 00:52 UTC.
+StepSecurity's December 28, 00:20 UTC update expands the incident to seven repositories: a GitHub App ran secret-printing workflows in a contributor's repository after the first day's maintainer-account attacks. The original 32 non-empty stored-secret entries are not a total for the expanded incident.
+
+## GitHub App activity and publisher response
+
+The `open-mercato-builder-stage` App requested 114 secret names, then eight overlapping names. Requested names are not confirmed credentials or an additive exposure count. Jobs entered unprotected `integration` and `production` environments. StepSecurity has not established that this is the release App whose key leaked on day one, or proved a shared actor.
+
+Open Mercato merged trusted-publishing and environment-scoping workflow changes. Secret migration, old-copy deletion, npm setup and credential rotation remain unconfirmed. Suspend affected App installations pending revocation confirmation; a new key alone does not invalidate a stolen one. Review App-authorized workflows, not just maintainer sessions.
 
 ## Evidence and limits
 
@@ -21,4 +27,4 @@ Recommended triage, not evidence of additional observed compromise:
 
 ## Source and review
 
-Primary report: [StepSecurity investigation](https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm), published December 27 UTC. Retrieved December 26 PST; initial urllib request returned 403, then curl retrieved the full article with HTTP 200. The report is source-attributed, not an independent audit of logs or packages. No secret-bearing logs accessed, package distributions downloaded, credentials tested or attacker infrastructure contacted.
+Primary report: [StepSecurity investigation](https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm), published December 27 UTC. Retrieved December 26 PST; initial urllib request returned 403, then curl retrieved the full article with HTTP 200. Updated report retrieved again December 27, 2026, during the 18:25 PST scan using curl, HTTP 200. The report is source-attributed, not an independent audit of logs, App settings, remediation pull requests or packages. No secret-bearing logs accessed, package distributions downloaded, credentials tested or attacker infrastructure contacted.

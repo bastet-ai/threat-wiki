@@ -20,13 +20,12 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-20 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**Open Mercato's GitHub App extends CI secret exposure to a seventh repository**](ops/open-mercato-ci-secret-exposure-december-2026.md).
+- [**magpie-privacy-jp 0.1.0 is flagged as malware and absent from npm metadata**](ops/magpie-privacy-jp-npm-advisory-december-2026.md).
 - [**PyPI quarantines tg-rizzu-sync after install-time file and credential theft reports**](ops/package-theft-beacons-channel-follows-december-27-2026.md).
 - [**Heleket invoice-lure packages steer users and AI agents toward a fake payment service**](ops/heleket-invoice-phishing-packages-december-2026.md).
 - [**PyPI quarantines centaur-sdk-py after container and CI secret-harvesting reports**](ops/centaur-sdk-py-secret-harvest-december-2026.md).
-- [**Open Mercato workflows exposed CI secrets before branch review**](ops/open-mercato-ci-secret-exposure-december-2026.md).
 - [**Package builds can probe internal registries even when installation fails**](ops/package-build-recon-dns-beacons-december-26-2026.md).
 - [**epismo 1.42.0 is flagged as malware and absent from npm metadata**](ops/epismo-npm-malicious-version-december-2026.md).
 - [**httpfetch hides a function-triggered RAT loader in a native Python extension**](ops/httpfetch-pypi-native-extension-rat-december-2026.md).
 - [**Malicious oh-my-gigabytes Windows package version is absent from npm metadata**](ops/osv-december-25-2026-batch.md#oh-my-gigabytes-win32-x64-removed-malicious-version-mal-2026-22357).
-- [**Proxmox console-only access can become root on the virtualization host**](ops/proxmox-console-host-root-december-2026.md).
-- [**swiftfetch imports launch a Windows RAT and leave logon persistence**](ops/swiftfetch-pypi-import-time-rat-december-2026.md).
