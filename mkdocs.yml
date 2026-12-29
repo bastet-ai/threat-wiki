@@ -7,6 +7,7 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "pixel-shell-assets browser wallet drainer": ops/pixel-shell-assets-browser-wallet-drainer-december-2026.md
       - "Ansible Galaxy import-worker compromise": ops/ansible-galaxy-import-worker-compromise-december-2026.md
       - "npm exact-version malware warnings": ops/npm-exact-version-malware-warnings-december-28-2026.md
       - "Exploited SonicWall, Movable Type and Rocket flaws": ops/cisa-kev-december-28-2026-sonicwall-movable-type-rocket.md

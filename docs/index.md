@@ -20,6 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-21 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**Browser wallet-drainer assets remain advertised as pixel-shell-assets-c5ee22 latest**](ops/pixel-shell-assets-browser-wallet-drainer-december-2026.md).
 - [**bb-browser malware warning expands to a second exact release, also absent from npm**](ops/npm-exact-version-malware-warnings-december-28-2026.md#second-bb-browser-release-added-to-the-warning).
 - [**Galaxy import worker targeted registry secrets and GitHub OAuth tokens**](ops/ansible-galaxy-import-worker-compromise-december-2026.md).
 - [**Exploited SonicWall management bypass, Movable Type RCE and Rocket proxy need triage**](ops/cisa-kev-december-28-2026-sonicwall-movable-type-rocket.md).
@@ -29,4 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-21 U
 - [**Open Mercato's GitHub App extends CI secret exposure to a seventh repository**](ops/open-mercato-ci-secret-exposure-december-2026.md).
 - [**magpie-privacy-jp 0.1.0 is flagged as malware and absent from npm metadata**](ops/magpie-privacy-jp-npm-advisory-december-2026.md).
 - [**PyPI quarantines tg-rizzu-sync after install-time file and credential theft reports**](ops/package-theft-beacons-channel-follows-december-27-2026.md).
-- [**Heleket invoice-lure packages steer users and AI agents toward a fake payment service**](ops/heleket-invoice-phishing-packages-december-2026.md).

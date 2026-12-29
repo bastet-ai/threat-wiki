@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>Browser wallet-drainer assets remain advertised as pixel-shell-assets-c5ee22 latest</title>
+<link>https://threat.wiki/ops/pixel-shell-assets-browser-wallet-drainer-december-2026/</link>
+<description>Amazon Inspector flags version 1.0.0, still npm latest. The reported exposure is browser asset loading and wallet signing, not install-time host execution. Includes deployment/CDN review, wallet-approval triage and attribution limits.</description>
+<pubDate>Tue, 29 Dec 2026 04:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/pixel-shell-assets-browser-wallet-drainer-december-2026/</guid>
+</item>
+<item>
 <title>bb-browser malware warning expands to a second exact release</title>
 <link>https://threat.wiki/ops/npm-exact-version-malware-warnings-december-28-2026/#second-bb-browser-release-added-to-the-warning</link>
 <description>GitHub and OSV also name 2026.1226.145050. Both advised bb-browser releases are absent from npm version metadata, with publication timestamps retained. Check historical installations of both versions; latest is not a verified fix.</description>
