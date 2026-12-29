@@ -20,8 +20,8 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-21 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**bb-browser malware warning expands to a second exact release, also absent from npm**](ops/npm-exact-version-malware-warnings-december-28-2026.md#second-bb-browser-release-added-to-the-warning).
 - [**Galaxy import worker targeted registry secrets and GitHub OAuth tokens**](ops/ansible-galaxy-import-worker-compromise-december-2026.md).
-- [**Two flagged npm versions are absent while other bb-browser and mneko releases remain**](ops/npm-exact-version-malware-warnings-december-28-2026.md).
 - [**Exploited SonicWall management bypass, Movable Type RCE and Rocket proxy need triage**](ops/cisa-kev-december-28-2026-sonicwall-movable-type-rocket.md).
 - [**hbhelper can turn a Python host into a remotely directed network relay**](ops/package-relays-beacons-channel-follows-december-28-2026.md).
 - [**Rogue ScreenConnect clients deploy Digger to mine and steal AI-tool credentials**](ops/digger-rmm-abuse-unit42-december-2026.md).
