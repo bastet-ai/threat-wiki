@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>Seven CSS motion npm packages carry all-version malware warnings</title>
+<link>https://threat.wiki/ops/css-motion-npm-malware-warnings-december-2026/</link>
+<description>Seven generic GitHub malware warnings independently checked against OSV and npm metadata. Historical releases are absent from version maps; only stage/security releases remain advertised. Includes exact-name install triage and attribution limits. tg-rizzu-sync JSON and simple endpoints now both return 404.</description>
+<pubDate>Tue, 29 Dec 2026 16:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/css-motion-npm-malware-warnings-december-2026/</guid>
+</item>
+<item>
 <title>bfin-utils malware warning covers all versions; historical 1.0.0 is absent from npm</title>
 <link>https://threat.wiki/ops/bfin-utils-npm-malware-warning-december-2026/</link>
 <description>GitHub and OSV carry the same generic all-version warning. Live npm metadata advertises only stage/security releases; no payload behavior or family attribution established. Preserve historical installs and follow compromise-response guidance.</description>

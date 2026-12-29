@@ -20,6 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-22 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**Seven CSS motion npm packages carry all-version malware warnings; old releases are absent**](ops/css-motion-npm-malware-warnings-december-2026.md).
 - [**bfin-utils malware warning covers all versions; historical 1.0.0 is absent from npm**](ops/bfin-utils-npm-malware-warning-december-2026.md).
 - [**Fake eBay Python SDK leaks installer identity through an OAST callback**](ops/package-relays-beacons-channel-follows-december-28-2026.md#ebay-sdk-impersonator-leaks-installer-identity-through-an-oast-callback).
 - [**Browser wallet-drainer assets remain advertised as pixel-shell-assets-c5ee22 latest**](ops/pixel-shell-assets-browser-wallet-drainer-december-2026.md).
@@ -29,4 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-22 U
 - [**hbhelper can turn a Python host into a remotely directed network relay**](ops/package-relays-beacons-channel-follows-december-28-2026.md).
 - [**Rogue ScreenConnect clients deploy Digger to mine and steal AI-tool credentials**](ops/digger-rmm-abuse-unit42-december-2026.md).
 - [**0chain CI jobs delivered secrets to custom runners without an outbound upload**](ops/0chain-ci-runner-secret-exposure-december-2026.md).
-- [**Open Mercato's GitHub App extends CI secret exposure to a seventh repository**](ops/open-mercato-ci-secret-exposure-december-2026.md).

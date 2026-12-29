@@ -37,6 +37,10 @@ Both releases remain in [npm metadata](https://registry.npmjs.org/@rixxcodexyz/b
 
 The [npm version map](https://registry.npmjs.org/@rudyrustam/cobalt) omits `6.0.1` but retains its publication timestamp, `2026-12-27T12:23:38.979Z`. Only `0.0.0-stage` remains in the version map and latest tag. This is consistent with removal of the advised release, not verified safety of the remaining package. Search retained caches and historical installation records; follow the advisory's containment and credential-rotation guidance for affected systems.
 
+## December 29 registry follow-up
+
+The December 29, 2026 review starting 08:25 PST / 16:25 UTC found both [PyPI JSON](https://pypi.org/pypi/tg-rizzu-sync/json) and [the simple index](https://pypi.org/simple/tg-rizzu-sync/) returning 404. The simple endpoint no longer serves the previously observed quarantine notice. This supersedes that visible registry state, not the historical install-time theft assessment; no restored availability, host recovery or eradication is established. OSV `MAL-2026-22380` is unchanged excluding its modified timestamp. No distributions were downloaded or executed.
+
 ## December 27 quarantine follow-up
 
 At 14:25 PST / 22:25 UTC, the registry and advisory checks above established the quarantine transition and added source-reported campaign grouping. Controls `22367` through `22379` were semantically unchanged; `22380` was the only changed advisory record. Probes `22381` through `22400` returned 404, with resume unchanged at `22381`. First eight Wiz, Socket, Snyk, Unit 42 and Microsoft feed entries were unchanged; StepSecurity/JFrog listings and the full CISA KEV response remained byte-identical (`2026.12.23` / 1867). Akamai returned 403 and GitHub Atom 406. These bounded checks do not prove absence of other incidents.
