@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>bfin-utils malware warning covers all versions; historical 1.0.0 is absent from npm</title>
+<link>https://threat.wiki/ops/bfin-utils-npm-malware-warning-december-2026/</link>
+<description>GitHub and OSV carry the same generic all-version warning. Live npm metadata advertises only stage/security releases; no payload behavior or family attribution established. Preserve historical installs and follow compromise-response guidance.</description>
+<pubDate>Tue, 29 Dec 2026 14:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/bfin-utils-npm-malware-warning-december-2026/</guid>
+</item>
+<item>
 <title>Fake eBay Python SDK leaks installer identity through an OAST callback</title>
 <link>https://threat.wiki/ops/package-relays-beacons-channel-follows-december-28-2026/#ebay-sdk-impersonator-leaks-installer-identity-through-an-oast-callback</link>
 <description>Amazon Inspector adds version-specific install-hook detail for 0.0.2, a local proof-file indicator and archive hashes. PyPI remains quarantined without linked distributions. No credential theft, eBay compromise or independently reproduced wheel execution established.</description>
