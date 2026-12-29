@@ -20,6 +20,8 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-22 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**Eight MCP server impersonators launch native wallet-stealer downloaders on entry-point load**](ops/mcp-kit-native-droppers-december-2026.md).
+- [**Python imports harvest secrets while WhatsApp forks perform forced channel actions**](ops/package-warnings-beacons-december-29-2026.md).
 - [**Exploited Nu.Validator, GLPI and CAREL flaws require patching and compromise triage**](ops/cisa-kev-december-29-2026-validator-glpi-carel.md).
 - [**Three WhatsApp forks lose historical npm releases as broader malware warnings appear**](ops/package-relays-beacons-channel-follows-december-28-2026.md#december-29-fork-warnings-and-registry-removals).
 - [**Seven CSS motion npm packages carry all-version malware warnings; old releases are absent**](ops/css-motion-npm-malware-warnings-december-2026.md).
@@ -28,5 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-22 U
 - [**Browser wallet-drainer assets remain advertised as pixel-shell-assets-c5ee22 latest**](ops/pixel-shell-assets-browser-wallet-drainer-december-2026.md).
 - [**bb-browser malware warning expands to a second exact release, also absent from npm**](ops/npm-exact-version-malware-warnings-december-28-2026.md#second-bb-browser-release-added-to-the-warning).
 - [**Galaxy import worker targeted registry secrets and GitHub OAuth tokens**](ops/ansible-galaxy-import-worker-compromise-december-2026.md).
-- [**Exploited SonicWall management bypass, Movable Type RCE and Rocket proxy need triage**](ops/cisa-kev-december-28-2026-sonicwall-movable-type-rocket.md).
-- [**hbhelper can turn a Python host into a remotely directed network relay**](ops/package-relays-beacons-channel-follows-december-28-2026.md).
