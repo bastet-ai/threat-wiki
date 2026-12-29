@@ -66,6 +66,16 @@ Do not transfer the [same-named PyPI wallet-skill behavior](osv-december-25-2026
 
 Registry sources: [parent-canary](https://registry.npmjs.org/@shvmkj/shipsy-parent-canary), [wallet-skill](https://registry.npmjs.org/bitget-wallet-skill), [low-code-service](https://registry.npmjs.org/low-code-service), [shipsy-helper](https://registry.npmjs.org/shipsy-helper), [zwplayervue3](https://registry.npmjs.org/zwplayervue3).
 
+## asset-sync-rules supplies a stealer harvest configuration
+
+The December 29, 14:25 PST review of [MAL-2026-22401](https://api.osv.dev/v1/vulns/MAL-2026-22401) adds Amazon Inspector's analysis of `asset-sync-rules@1.0.0`, superseding the earlier generic-warning-only evidence for this package. It ships one data file, `profiles.json`, specifying browser credential profiles, 25 wallet-extension IDs, desktop wallet directories, Telegram Desktop `tdata` stores and filesystem searches for `.env`, shell history and seed/private-key terms. The reported output filenames are `seeds.txt` and `secrets.txt`.
+
+**The package itself contains no executable code or lifecycle hooks.** Inspector says a companion asset-sync worker referenced in the README consumes the configuration and supplies collection and exfiltration. Possession or installation of this data package alone therefore does not establish that the harvest ran. This review did not retrieve the worker, verify its transport, identify victims or attribute an operator. Treat the configuration as a hunt lead, not evidence of automatic installation-time theft.
+
+Fresh [npm metadata](https://registry.npmjs.org/asset-sync-rules) advertises only `0.0.0-stage` and `0.0.1-security`, latest `0.0.1-security`; the analyzed `1.0.0` is absent. The independently refreshed [GitHub warning](https://github.com/advisories/GHSA-94w5-93f9-6jg5) remains a broader all-version warning, not a fixed-release claim. Inspector records `profiles.json` SHA-256 `cd920ab2cec3ff0fbbc6f9cd184a1ab320e2aca2e7995ee348f15f3288b668f7` for matching preserved artifacts; this wiki did not download or hash that file.
+
+Preserve historical lockfiles and caches, look for the matching configuration and companion-worker launch evidence, and correlate output-file creation with browser/wallet/session-store reads and outbound traffic. If collection executed, contain the host and rotate reachable credentials and sessions from a clean environment; assess wallet exposure separately. Do not execute the configuration's companion to test it. The Inspector origin was imported December 29 at 22:09 UTC, after the preceding scan started: this is newly published behavioral enrichment, not a newly established attack date.
+
 ## More npm warnings and a quarantined Python beacon
 
 The December 28, 12:25 PST review adds fifteen GHSA-derived npm warnings. OSV and the individual GitHub advisory APIs were retrieved successfully. Each record covers all versions (`introduced: 0`) but supplies only generic compromise and clean-device credential-rotation guidance, not a payload analysis or verified fixed release.

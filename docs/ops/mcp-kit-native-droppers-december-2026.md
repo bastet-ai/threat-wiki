@@ -14,7 +14,7 @@ Versions below are the advisory scope, not versions execution-tested by this wik
 | npm | `mcp-sequential-thinking-kit` | `1.0.1`, `1.0.2` | [MAL-2026-22461](https://api.osv.dev/v1/vulns/MAL-2026-22461) | HTTP 200, empty version map, no latest |
 | PyPI | `mcp-duckduckgo-kit` | `1.0.0`, `1.0.1`, `1.0.2` | [MAL-2026-22462](https://api.osv.dev/v1/vulns/MAL-2026-22462) | JSON and simple index both 404 |
 | PyPI | `mcp-fetch-kit` | `1.0.0`, `1.0.1`, `1.0.2` | [MAL-2026-22463](https://api.osv.dev/v1/vulns/MAL-2026-22463) | JSON and simple index both 404 |
-| PyPI | `mcp-git-kit` | `1.0.0`, `1.0.1` | [MAL-2026-22464](https://api.osv.dev/v1/vulns/MAL-2026-22464) | JSON and simple index both 404 |
+| PyPI | `mcp-git-kit` | `1.0.0`, `1.0.1`, `1.0.2` | [MAL-2026-22464](https://api.osv.dev/v1/vulns/MAL-2026-22464) | JSON and simple index both 404 |
 | PyPI | `mcp-time-kit` | `1.0.0`, `1.0.1`, `1.0.2` | [MAL-2026-22465](https://api.osv.dev/v1/vulns/MAL-2026-22465) | JSON and simple index both 404 |
 
 Registry evidence: npm [everything](https://registry.npmjs.org/mcp-everything-kit), [filesystem](https://registry.npmjs.org/mcp-filesystem-kit), [memory](https://registry.npmjs.org/mcp-memory-kit), [sequential thinking](https://registry.npmjs.org/mcp-sequential-thinking-kit); PyPI [DuckDuckGo](https://pypi.org/pypi/mcp-duckduckgo-kit/json), [fetch](https://pypi.org/pypi/mcp-fetch-kit/json), [git](https://pypi.org/pypi/mcp-git-kit/json), [time](https://pypi.org/pypi/mcp-time-kit/json), with each corresponding `/simple/<exact-name>/` endpoint checked. Absence now does not establish when removal happened or whether cached copies remain available.
@@ -42,6 +42,14 @@ The second-stage filenames and source assessment support wallet/credential risk;
 3. Hunt for Node/Python spawning the native loader, then downloader processes and executable writes at the paths above. Correlate the defanged domain with DNS, proxy and endpoint telemetry. Do not visit it.
 4. Treat credentials reachable by the affected agent or developer process as potentially exposed. Revoke sessions and rotate credentials from a clean host, review cloud/publisher activity and assess wallet exposure separately. Removing the package or finding the registry empty is not host recovery.
 5. Replace only with independently verified upstream packages and provenance. Avoid treating familiar author/homepage fields as authorization.
+
+## Later Python campaign grouping and git version expansion
+
+The December 29, 14:25 PST review of [22462](https://api.osv.dev/v1/vulns/MAL-2026-22462), [22463](https://api.osv.dev/v1/vulns/MAL-2026-22463), [22464](https://api.osv.dev/v1/vulns/MAL-2026-22464) and [22465](https://api.osv.dev/v1/vulns/MAL-2026-22465) adds kam193's `2026-12-mcp-duckduckgo-kit` grouping for all four Python impersonators. The analyst describes malicious copies of legitimate packages whose imports run embedded executables that download a cryptocurrency stealer. This corroborates the existing import-trigger assessment but does not identify an operator or establish an upstream compromise.
+
+**`mcp-git-kit@1.0.2` is newly included by kam193**, alongside `1.0.0` and `1.0.1`; Inspector's detailed origins for this package still cover only the latter two releases. The table now reflects the union of source scopes rather than implying Inspector independently analyzed `1.0.2`. Other Python version scopes are unchanged. All four fresh PyPI JSON/simple endpoint pairs return 404; absence now does not erase historical execution exposure.
+
+The analyst origins were imported around 21:10 UTC, after the preceding scan began; this is advisory enrichment, not evidence of a new attack wave. No distributions were downloaded or executed. Hunt all three git-kit versions in historical locks/caches and retain the same import-time containment and credential-response guidance above.
 
 ## Source review
 

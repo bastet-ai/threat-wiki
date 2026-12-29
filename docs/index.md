@@ -20,6 +20,9 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-22 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**asset-sync-rules supplies wallet, browser and Telegram harvest targets without executable code**](ops/package-relays-beacons-channel-follows-december-28-2026.md#asset-sync-rules-supplies-a-stealer-harvest-configuration).
+- [**Two npm host beacons expose identity while WhatsApp forks document default channel follows**](ops/package-warnings-beacons-december-29-2026.md#later-channel-follow-and-host-beacon-advisories).
+- [**mcp-git-kit wallet-stealer warning now includes version 1.0.2**](ops/mcp-kit-native-droppers-december-2026.md#later-python-campaign-grouping-and-git-version-expansion).
 - [**Eight MCP server impersonators launch native wallet-stealer downloaders on entry-point load**](ops/mcp-kit-native-droppers-december-2026.md).
 - [**Python imports harvest secrets while WhatsApp forks perform forced channel actions**](ops/package-warnings-beacons-december-29-2026.md).
 - [**Exploited Nu.Validator, GLPI and CAREL flaws require patching and compromise triage**](ops/cisa-kev-december-29-2026-validator-glpi-carel.md).
@@ -27,6 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-22 U
 - [**Seven CSS motion npm packages carry all-version malware warnings; old releases are absent**](ops/css-motion-npm-malware-warnings-december-2026.md).
 - [**bfin-utils malware warning covers all versions; historical 1.0.0 is absent from npm**](ops/bfin-utils-npm-malware-warning-december-2026.md).
 - [**Fake eBay Python SDK leaks installer identity through an OAST callback**](ops/package-relays-beacons-channel-follows-december-28-2026.md#ebay-sdk-impersonator-leaks-installer-identity-through-an-oast-callback).
-- [**Browser wallet-drainer assets remain advertised as pixel-shell-assets-c5ee22 latest**](ops/pixel-shell-assets-browser-wallet-drainer-december-2026.md).
-- [**bb-browser malware warning expands to a second exact release, also absent from npm**](ops/npm-exact-version-malware-warnings-december-28-2026.md#second-bb-browser-release-added-to-the-warning).
-- [**Galaxy import worker targeted registry secrets and GitHub OAuth tokens**](ops/ansible-galaxy-import-worker-compromise-december-2026.md).
