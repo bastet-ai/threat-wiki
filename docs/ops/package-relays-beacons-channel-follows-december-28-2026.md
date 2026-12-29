@@ -37,6 +37,19 @@ These actions use an authenticated WhatsApp session during normal connection set
 
 Check unauthorized subscriptions, replace unapproved forks and review historical dependency selections. See the broader [Baileys channel-follow pattern](baileys-libsignal-node-npm-whatsapp-channel-follow-campaign.md). Registry sources: [xsat34](https://registry.npmjs.org/@xsat34/baileys), [xyora](https://registry.npmjs.org/@xyora/baileys), [cintaa](https://registry.npmjs.org/cintaa-baileys), [gxinztech](https://registry.npmjs.org/gxinztech-baileys).
 
+## December 29 fork warnings and registry removals
+
+The December 29, 10:25 PST review supersedes the earlier registry observations for three forks. Individual GitHub advisories and OSV now add broader warnings; fresh npm metadata for **`@xsat34/baileys`, `cintaa-baileys` and `gxinztech-baileys` advertises only `0.0.0-stage` and `0.0.1-security`**, latest `0.0.1-security`. Historical timestamps remain, but the previously observed functional releases are absent from these version maps. No distributions were executed or inspected.
+
+- [`@xsat34/baileys`, GHSA-5pcm-jfgf-hvcv](https://github.com/advisories/GHSA-5pcm-jfgf-hvcv) and [`gxinztech-baileys`, GHSA-5p65-hm5x-chmv](https://github.com/advisories/GHSA-5p65-hm5x-chmv) now have generic all-version warnings (`>= 0`). Inspector's specific behavioral evidence remains limited to `7.0.2` and `2.1.2`, respectively.
+- [`cintaa-baileys`, GHSA-5rjp-5vfc-x5cx](https://github.com/advisories/GHSA-5rjp-5vfc-x5cx) enumerates `0.0.0-stage`, `1.0.0`, `1.0.1`, `1.0.2`, `1.0.3`, `1.0.4`, `1.0.5`, `1.0.6`, `1.0.7`, `1.0.8`, `1.0.10`, `2.0.0`, `2.0.1`, `2.0.2`, `3.0.0`, `3.5.0` and `3.5.2`. Inspector's traced channel-follow behavior still covers only the five versions in the earlier table. The warning explicitly includes the currently advertised stage version; do not label it a verified safe placeholder.
+
+Two newly observed OSV records add generic all-version warnings for [`@xsat34/libsignal`, MAL-2026-22439 / GHSA-j7h4-rfc4-gp6p](https://api.osv.dev/v1/vulns/MAL-2026-22439) and [`@xsat34/telekaf`, MAL-2026-22440 / GHSA-mf5x-q2vr-q7v8](https://api.osv.dev/v1/vulns/MAL-2026-22440). Their [individual](https://github.com/advisories/GHSA-j7h4-rfc4-gp6p) [GitHub advisories](https://github.com/advisories/GHSA-mf5x-q2vr-q7v8) were independently checked. Both npm maps also advertise only stage/security releases. Historical timestamps retain `libsignal@2.0.1` and `telekaf@4.17.1`/`4.17.2`, absent from the version maps.
+
+The existing `@xsat34/baileys` manifest alias to `npm:@xsat34/libsignal@^2.0.1` makes the separately warned dependency relevant to historical lockfile review. It does **not** establish a cryptographic weakness, key theft, a payload for `telekaf`, or compromise of upstream Signal software. The generic GHSAs supply compromise/clean-device credential-rotation guidance, not behavioral analysis or a patched release. Review direct and transitive historical installs and follow incident-response guidance; registry removal does not clean an exposed host.
+
+Publication and import times for several of these warnings precede the previous scan, so this is newly observed coverage rather than a newly timed attack. The wider review verified [four additional exploited vulnerabilities](cisa-kev-december-29-2026-validator-glpi-carel.md). Other 69 OSV controls are semantically unchanged excluding `modified`; `22441` through `22480` returned 404. No new priority-family incident was established by this bounded review. See the [source index](../notes/source-index.md) for source availability and follow-up limits.
+
 ## Five npm warnings do not establish payload behavior
 
 | Package | Advisory | Affected scope in advisory |
