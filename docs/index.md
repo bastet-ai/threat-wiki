@@ -8,13 +8,13 @@ Threat intelligence notes, group profiles, named-person records, and defensive g
 
 ## Popular this week
 <!-- popular-this-week:auto -->
-_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-21 UTC (31754 of ~900 on-page requests attributable; 100 of 900 path batches ok)._
-- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 650 reads
-- [Anacron Backdoor (CVE-2026-159651)](/ops/anacron-cve-2026-159651-backdoor-debian-ubuntu-kali/) — 123 reads
-- [Source index](/notes/source-index/) — 115 reads
-- [Tag index](/notes/tag-index/) — 110 reads
+_Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-22 UTC (31777 of ~907 on-page requests attributable; 82 of 907 path batches ok)._
+- [The algamil7x npm cluster](/ops/algamil7x-npm-dns-exfil-recon-cluster-september-2026/) — 600 reads
+- [Source index](/notes/source-index/) — 140 reads
+- [Anacron Backdoor (CVE-2026-159651)](/ops/anacron-cve-2026-159651-backdoor-debian-ubuntu-kali/) — 137 reads
+- [The adalflow PyPI account compromise: import-time download-and-execute infostealer](/ops/adalflow-pypi-account-compromise-download-execute-infostealer-december-2026/) — 134 reads
+- [Ansible Galaxy import-worker compromise](/ops/ansible-galaxy-import-worker-compromise-december-2026/) — 112 reads
 - [FDMTP](/tools/fdmtp/) — 106 reads
-- [The adalflow PyPI account compromise: import-time download-and-execute infostealer](/ops/adalflow-pypi-account-compromise-download-execute-infostealer-december-2026/) — 101 reads
 - [OpenAI Codex issue-labeler chain: prompt injection to npm publish keys](/ops/openai-codex-issue-labeler-prompt-injection-sandbox-escape-coreclr-memory-cache-poisoning-npm-publish-chain-depi-november-2026/) — 95 reads
 - [Fail2Install: Drupal anonymous installer reopen to RCE, KEV'd Nov 24](/ops/drupal-fail2install-installer-reinstall-rce-cve-2026-132165-kev-november-2026/) — 94 reads
 <!-- /popular-this-week:auto -->
