@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>Fake eBay Python SDK leaks installer identity through an OAST callback</title>
+<link>https://threat.wiki/ops/package-relays-beacons-channel-follows-december-28-2026/#ebay-sdk-impersonator-leaks-installer-identity-through-an-oast-callback</link>
+<description>Amazon Inspector adds version-specific install-hook detail for 0.0.2, a local proof-file indicator and archive hashes. PyPI remains quarantined without linked distributions. No credential theft, eBay compromise or independently reproduced wheel execution established.</description>
+<pubDate>Tue, 29 Dec 2026 06:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/package-relays-beacons-channel-follows-december-28-2026/#ebay-sdk-impersonator-leaks-installer-identity-through-an-oast-callback</guid>
+</item>
+<item>
 <title>Browser wallet-drainer assets remain advertised as pixel-shell-assets-c5ee22 latest</title>
 <link>https://threat.wiki/ops/pixel-shell-assets-browser-wallet-drainer-december-2026/</link>
 <description>Amazon Inspector flags version 1.0.0, still npm latest. The reported exposure is browser asset loading and wallet signing, not install-time host execution. Includes deployment/CDN review, wallet-approval triage and attribution limits.</description>
