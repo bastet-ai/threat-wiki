@@ -7,6 +7,7 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "fastfetch PyPI executable loader": ops/fastfetch-pypi-executable-loader-december-2026.md
       - "userhunt and reelpull import-time wallet theft": ops/userhunt-reelpull-wallet-theft-december-2026.md
       - "Recursive Python packages steal cloud credentials": ops/recursive-pypi-gcp-token-theft-december-2026.md
       - "fca-zynx sends Facebook sessions to a proxy": ops/fca-zynx-facebook-session-proxy-december-2026.md

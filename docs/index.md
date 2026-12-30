@@ -20,6 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-22 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**fastfetch Python releases silently launch malicious executables; PyPI now quarantines the project**](ops/fastfetch-pypi-executable-loader-december-2026.md).
 - [**userhunt and reelpull steal wallet and browser data on import; both are now quarantined**](ops/userhunt-reelpull-wallet-theft-december-2026.md).
 - [**PyPI quarantines all four Python environment and GCP-token stealers**](ops/recursive-pypi-gcp-token-theft-december-2026.md#december-30-quarantine-and-analyst-campaign-grouping).
 - [**Four Python packages steal full environments and GCP service-account tokens during builds and imports**](ops/recursive-pypi-gcp-token-theft-december-2026.md).
@@ -29,4 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-22 U
 - [**Eight more npm names carry all-version malware warnings with no identified patched release**](ops/package-warnings-beacons-december-29-2026.md#eight-more-npm-names-carry-all-version-warnings).
 - [**aster-img can download a Windows executable despite claiming installation needs no network**](ops/package-relays-beacons-channel-follows-december-28-2026.md#aster-img-can-fetch-an-executable-despite-its-offline-install-claim).
 - [**Heleket invoice helper sends payers to a lookalike gateway; its PyPI endpoints now return 404**](ops/heleket-invoice-phishing-packages-december-2026.md#december-29-invoice-output-analysis-and-registry-removal).
-- [**A second cache CLI hides delayed host beacons; a separate canary requires direct script execution**](ops/package-warnings-beacons-december-29-2026.md#detached-cli-beacons-and-a-directly-executed-canary).
