@@ -20,6 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-23 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**Exploited PaperCut chains require new updates and station hardening; Trellix and vCenter flaws also need urgent triage**](ops/cisa-kev-december-30-2026-trellix-vcenter-papercut.md).
 - [**neofetch 0.1.8 shares the Python executable-loader campaign; both PyPI endpoints now return 404**](ops/fastfetch-pypi-executable-loader-december-2026.md#neofetch-shares-the-executable-loader-campaign).
 - [**Four helper packages carry all-version npm malware warnings without identified patched releases**](ops/package-warnings-beacons-december-29-2026.md#four-helper-names-carry-all-version-npm-warnings).
 - [**fastfetch Python releases silently launch malicious executables; PyPI now quarantines the project**](ops/fastfetch-pypi-executable-loader-december-2026.md).
@@ -29,4 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-23 U
 - [**fca-zynx routes Facebook session cookies and messages through a third-party proxy**](ops/fca-zynx-facebook-session-proxy-december-2026.md).
 - [**IronWallet MCP server leaks wallet passphrases and session tokens when run**](ops/ironwallet-mcp-server-credential-theft-december-2026.md).
 - [**prowly-rubocop-rspec 9.4.1 adds CI metadata beacons and remains advertised by RubyGems**](ops/package-warnings-beacons-december-29-2026.md#ruby-beacon-warning-expands-to-941-and-ci-metadata).
-- [**Eight more npm names carry all-version malware warnings with no identified patched release**](ops/package-warnings-beacons-december-29-2026.md#eight-more-npm-names-carry-all-version-warnings).
