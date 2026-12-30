@@ -1,6 +1,6 @@
 # Wallet MCP Python stealers
 
-Four PyPI packages impersonating wallet MCP tools steal developer and wallet secrets, replace cryptocurrency addresses on the clipboard, and install login persistence, according to Amazon Inspector's December 30, 2026 public findings. The exact projects are now quarantined on PyPI. This is package impersonation, not evidence that MetaMask, OKX, Phantom or Rabby themselves were compromised, and no link to Shai-Hulud, Mini Shai-Hulud or TeamPCP is established.
+Four PyPI packages impersonating wallet MCP tools steal developer and wallet secrets, replace cryptocurrency addresses on the clipboard, and install login persistence, according to Amazon Inspector's December 30, 2026 public findings. The exact projects were observed quarantined at 12:25 PST; at 14:25 PST only OKX retains a visible quarantine index and the other three return 404. This is package impersonation, not evidence that MetaMask, OKX, Phantom or Rabby themselves were compromised, and no link to Shai-Hulud, Mini Shai-Hulud or TeamPCP is established.
 
 ## Exact package scope and registry observations
 
@@ -12,6 +12,12 @@ Four PyPI packages impersonating wallet MCP tools steal developer and wallet sec
 | `rabby-mcp` | `0.1.0` | [MAL-2026-22517](https://api.osv.dev/v1/vulns/MAL-2026-22517) |
 
 At the December 30, 12:25 PST / 20:25 UTC review, all four exact [metamask](https://pypi.org/pypi/metamask-mcp/json), [okx](https://pypi.org/pypi/okx-mcp/json), [phantom](https://pypi.org/pypi/phantom-mcp/json) and [rabby](https://pypi.org/pypi/rabby-mcp/json) JSON endpoints returned 404. Their corresponding simple indexes ([metamask](https://pypi.org/simple/metamask-mcp/), [okx](https://pypi.org/simple/okx-mcp/), [phantom](https://pypi.org/simple/phantom-mcp/), [rabby](https://pypi.org/simple/rabby-mcp/)) returned 200 with explicit `pypi:project-status` quarantine markers and no distribution links. Quarantine prevents current registry retrieval through these indexes; it does not clean existing environments or revoke stolen credentials.
+
+## Later campaign grouping and registry changes
+
+The December 30, **14:25 PST** review retrieved updated raw OpenSSF records and all four [analyst package pages](https://bad-packages.kam193.eu/pypi/package/metamask-mcp). kam193 groups the four names under **`2026-12-metamask-mcp`**, corroborating installation/import theft, persistence and clipboard substitution. Affected version lists and Inspector indicators are unchanged; analyst grouping does not establish a named operator.
+
+All four exact JSON endpoints still return **404**. Only **okx-mcp** retains a **200**, explicitly quarantined simple index with no distribution links. The **metamask-mcp**, **phantom-mcp** and **rabby-mcp** simple indexes now return **404**, superseding their earlier visible quarantine pages. This change is endpoint unavailability, not proof of host cleanup, restoration or a new malicious release. No distributions were retrieved.
 
 ## Execution and theft
 

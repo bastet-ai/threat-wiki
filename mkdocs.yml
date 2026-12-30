@@ -7,6 +7,8 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "ByteDance MCP filesystem boundary failures": ops/bytedance-mcp-filesystem-boundary-failures-december-2026.md
+      - "ARTEX lab guardrail failures": ops/artex-lab-guardrail-failures-december-2026.md
       - "Wallet MCP Python stealers": ops/wallet-mcp-python-stealers-december-2026.md
       - "ishanx-helper process and workspace theft": ops/ishanx-helper-process-workspace-secret-theft-december-2026.md
       - "Exploited Trellix, vCenter and PaperCut flaws": ops/cisa-kev-december-30-2026-trellix-vcenter-papercut.md

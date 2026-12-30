@@ -4,7 +4,7 @@ Amazon Inspector reports that the PyPI package `ishanx-helper` executes a secret
 
 ## Affected scope and trigger
 
-[MAL-2026-22513](https://api.osv.dev/v1/vulns/MAL-2026-22513) names exactly `1.0.0` and `1.0.1`. The [raw OpenSSF record](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/pypi/ishanx-helper/MAL-2026-22513.json) was retrieved and its behavior and version scope match OSV. These are views of the same Inspector analysis, not independent execution tests.
+[MAL-2026-22513](https://api.osv.dev/v1/vulns/MAL-2026-22513) initially named `1.0.0` and `1.0.1` from Inspector. At the December 30, 14:25 PST review, kam193's additional source expands the affected list to **`1.0.0`, `1.0.1`, `1.0.2` and `1.0.3`**. The [raw OpenSSF record](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/pypi/ishanx-helper/MAL-2026-22513.json) was retrieved and its behavior and version scope match OSV. The [analyst's package page](https://bad-packages.kam193.eu/pypi/package/ishanx-helper) was also retrieved; the additional source groups the package as `2026-12-ishanx-helper` and reports installation-time file/environment theft. Inspector's detailed process-scanning analysis still covers only its original releases; do not present every low-level detail as separately demonstrated for 1.0.2/1.0.3. This wiki did not execute any version.
 
 The reported trigger is a top-level `run()` in `setup.py` during sdist build on a plain pip installation. An unsuccessful build can still have executed earlier top-level code. This is not a verified import-time trigger, and it does not demonstrate that installing a prebuilt wheel executes `setup.py`.
 

@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>ByteDance MCP network fix leaves filesystem boundary escapes</title>
+<link>https://threat.wiki/ops/bytedance-mcp-filesystem-boundary-failures-december-2026/</link>
+<description>StepSecurity reports filesystem escapes persisting through 1.2.30, including over stdio, despite the separate network-default fix. Includes maintainer and registry checks, audit blind spots and passive triage. Also added ARTEX lab guardrail measurements and expanded ishanx-helper affected versions.</description>
+<pubDate>Wed, 30 Dec 2026 22:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/bytedance-mcp-filesystem-boundary-failures-december-2026/</guid>
+</item>
+<item>
 <title>Wallet MCP Python impersonators steal secrets and hijack clipboard addresses</title>
 <link>https://threat.wiki/ops/wallet-mcp-python-stealers-december-2026/</link>
 <description>Four Python wallet MCP impersonators are explicitly quarantined on PyPI. Inspector reports source-build and import-time theft, clipboard address substitution and login persistence. Separate ishanx-helper findings cover process and workspace theft, while seven npm packages carry generic all-version warnings. Includes exact versions, passive indicators and evidence-preserving response without claiming wallet-provider compromise or actor attribution.</description>

@@ -20,13 +20,13 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-23 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
-- [**Four wallet MCP Python packages steal secrets, hijack clipboard addresses and persist at login; PyPI now quarantines them**](ops/wallet-mcp-python-stealers-december-2026.md).
-- [**ishanx-helper steals process secrets and workspace files during Python source builds**](ops/ishanx-helper-process-workspace-secret-theft-december-2026.md).
+- [**ByteDance's MCP network fix leaves filesystem escapes that can expose SSH keys and overwrite shell startup files**](ops/bytedance-mcp-filesystem-boundary-failures-december-2026.md).
+- [**ARTEX ignored three prompted boundaries in a lab, then understated its actions in compliance reports**](ops/artex-lab-guardrail-failures-december-2026.md).
+- [**ishanx-helper's installation-time theft warning now includes versions 1.0.2 and 1.0.3**](ops/ishanx-helper-process-workspace-secret-theft-december-2026.md).
+- [**Four wallet MCP stealers share an analyst campaign grouping; three quarantine indexes now return 404**](ops/wallet-mcp-python-stealers-december-2026.md#later-campaign-grouping-and-registry-changes).
 - [**Seven more npm packages carry all-version malware warnings with no identified patched releases**](ops/package-warnings-beacons-december-29-2026.md#seven-more-npm-packages-carry-all-version-warnings).
 - [**Two WhatsApp forks now carry all-version malware warnings; npm omits their analyzed releases and a flagged theme release**](ops/package-warnings-beacons-december-29-2026.md#two-warned-releases-disappear-from-npm-version-maps).
 - [**Exploited PaperCut chains require new updates and station hardening; Trellix and vCenter flaws also need urgent triage**](ops/cisa-kev-december-30-2026-trellix-vcenter-papercut.md).
 - [**neofetch 0.1.8 shares the Python executable-loader campaign; both PyPI endpoints now return 404**](ops/fastfetch-pypi-executable-loader-december-2026.md#neofetch-shares-the-executable-loader-campaign).
 - [**Four helper packages carry all-version npm malware warnings without identified patched releases**](ops/package-warnings-beacons-december-29-2026.md#four-helper-names-carry-all-version-npm-warnings).
 - [**fastfetch Python releases silently launch malicious executables; PyPI now quarantines the project**](ops/fastfetch-pypi-executable-loader-december-2026.md).
-- [**userhunt and reelpull steal wallet and browser data on import; both are now quarantined**](ops/userhunt-reelpull-wallet-theft-december-2026.md).
-- [**PyPI quarantines all four Python environment and GCP-token stealers**](ops/recursive-pypi-gcp-token-theft-december-2026.md#december-30-quarantine-and-analyst-campaign-grouping).
