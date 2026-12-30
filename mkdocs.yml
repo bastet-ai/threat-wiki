@@ -7,6 +7,8 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "Recursive Python packages steal cloud credentials": ops/recursive-pypi-gcp-token-theft-december-2026.md
+      - "fca-zynx sends Facebook sessions to a proxy": ops/fca-zynx-facebook-session-proxy-december-2026.md
       - "IronWallet MCP server credential theft": ops/ironwallet-mcp-server-credential-theft-december-2026.md
       - "MCP kit native droppers": ops/mcp-kit-native-droppers-december-2026.md
       - "Package warnings and beacons on December 29": ops/package-warnings-beacons-december-29-2026.md
