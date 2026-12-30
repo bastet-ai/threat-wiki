@@ -50,6 +50,12 @@ The existing `@xsat34/baileys` manifest alias to `npm:@xsat34/libsignal@^2.0.1` 
 
 Publication and import times for several of these warnings precede the previous scan, so this is newly observed coverage rather than a newly timed attack. The wider review verified [four additional exploited vulnerabilities](cisa-kev-december-29-2026-validator-glpi-carel.md). Other 69 OSV controls are semantically unchanged excluding `modified`; `22441` through `22480` returned 404. No new priority-family incident was established by this bounded review. See the [source index](../notes/source-index.md) for source availability and follow-up limits.
 
+## xyora fork warning now covers all versions
+
+The December 30, 2026, 10:25 PST review supersedes the earlier `@xyora/baileys` registry observation. [GHSA-hj3g-973j-mgx6](https://github.com/advisories/GHSA-hj3g-973j-mgx6), independently retrieved through GitHub's advisory API, specifies `>= 0` and no patched release. [Fresh npm metadata](https://registry.npmjs.org/@xyora/baileys) advertises only `0.0.0-stage` and `0.0.1-security`, latest security; the previously observed `3.4.1` is absent from the version map.
+
+Inspector's detailed evidence still covers `3.4.1` and its authenticated connection-open follow/mute action. The broader generic compromise warning does not demonstrate a new payload, host implant or third-party session exfiltration. Follow the advisory's clean-device credential-rotation and compromise-triage guidance for historical exposure, review unauthorized subscriptions and preserve lockfiles and caches. Neither registry removal nor the remaining holding releases establish host recovery or a verified patch. OSV and raw OpenSSF details match; they aggregate the same originating reports, not independent execution experiments.
+
 ## Five npm warnings do not establish payload behavior
 
 | Package | Advisory | Affected scope in advisory |

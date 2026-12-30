@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>Two WhatsApp forks carry all-version warnings as analyzed releases leave npm</title>
+<link>https://threat.wiki/ops/package-warnings-beacons-december-29-2026/#two-warned-releases-disappear-from-npm-version-maps</link>
+<description>xyora and lendtod now have all-version malware warnings and only holding releases advertised. A separate browser-theme warning covers exactly 1.0.1, now absent from npm; older latest 1.0.0 is untested, not a verified fix. Inspector behavior and rendering-context limits remain unchanged. Includes historical-install and deployed-asset triage.</description>
+<pubDate>Wed, 30 Dec 2026 18:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/package-warnings-beacons-december-29-2026/#two-warned-releases-disappear-from-npm-version-maps</guid>
+</item>
+<item>
 <title>Exploited PaperCut chains require new updates and station hardening</title>
 <link>https://threat.wiki/ops/cisa-kev-december-30-2026-trellix-vcenter-papercut/</link>
 <description>Eight CISA additions cover Trellix HX Console, vCenter and PaperCut NG/MF. Verified PaperCut 26.0.8/25.0.15 fixes, station configuration requirements and compromise indicators; vCenter component fixes preserve the administrator prerequisite. Trellix firmware remains unverified. Includes deadline distinctions and evidence-preserving response.</description>

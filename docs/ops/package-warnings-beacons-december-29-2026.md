@@ -160,6 +160,23 @@ All 134 unique prior successful OSV controls are unchanged excluding `modified`;
 
 Wiz/Snyk/Unit 42 first-eight entries are unchanged; StepSecurity/JFrog and full KEV are byte-identical, catalog `2026.12.29` / 1874. Microsoft initial 403 recovers via default-user-agent retry; first-eight full items unchanged. Open Mercato parsed text unchanged; PR 2018 changes only base metadata and mergeability, with head unchanged. 0chain/issue158/magpie unchanged; tg JSON remains 404. Socket/Akamai return 403 and GitHub Atom 406. Three fresh independent Bing RSS priority-family searches return unrelated results and are unusable for incident discovery; direct-source checks do not establish a newly verified primary incident. Bounded coverage cannot establish absence of Shai-Hulud, Mini Shai-Hulud or TeamPCP activity. No distributions or sandbox samples downloaded/executed, protected data accessed, credentials tested or reported infrastructure contacted.
 
+## Two warned releases disappear from npm version maps
+
+The December 30, 2026, 10:25 PST / 18:25 UTC review supersedes the earlier availability snapshots for these exact packages. Individual GitHub advisory APIs and fresh npm metadata were checked independently; raw OpenSSF details match the OSV views.
+
+| Exact npm name | GitHub advisory scope | Current npm version map |
+| --- | --- | --- |
+| `@lendtod/baileys` | [GHSA-c378-8ppx-f5f6](https://github.com/advisories/GHSA-c378-8ppx-f5f6): `>= 0`, no patched release | Only `0.0.0-stage` and `0.0.1-security`, latest security; analyzed `0.1.5` absent |
+| `@semi-bot/semi-theme-vtest1798559758` | [GHSA-g6ww-wpw7-27c7](https://github.com/advisories/GHSA-g6ww-wpw7-27c7): exactly `1.0.1`, no patched release | Only `0.0.0-stage` and `1.0.0`, latest `1.0.0`; analyzed `1.0.1` absent |
+
+Registry sources: [lendtod](https://registry.npmjs.org/@lendtod/baileys), [theme](https://registry.npmjs.org/@semi-bot/semi-theme-vtest1798559758). **The advertised older theme release is untested, not a verified fix.** Review historical installations and deployed CSS/CDN copies, not just current package resolution. Removing a registry release does not remove already deployed assets or reverse authenticated account actions.
+
+Inspector's behavior is unchanged: lendtod follows author-selected newsletters using an authenticated WhatsApp session; the theme carries the reported beacon rule and a script-looking string whose executable rendering context remains unverified. The new generic GitHub warnings do not resolve those limits or establish a common actor, host implant or priority-family attribution. Preserve artifacts and telemetry, remove unapproved dependencies/assets and follow each advisory's compromise-response guidance, including clean-device credential rotation where appropriate. The separate [xyora fork warning](package-relays-beacons-channel-follows-december-28-2026.md#xyora-fork-warning-now-covers-all-versions) also now covers all versions with only holding releases advertised.
+
+### December 30 late-morning review limits
+
+Of 139 unique prior successful OSV controls, 136 are unchanged excluding `modified`; three add the GitHub warnings above and for xyora, without changing Inspector behavior. Probes `22506`-`22590` all return 404. KEV is byte-identical, `2026.12.30` / 1882; Wiz/Snyk/Unit 42 first-eight entries and StepSecurity/JFrog listings are unchanged. Microsoft default-user-agent retry returns 200; comparison is recorded in local evidence. Open Mercato parsed text and PR 2018 head are unchanged, with only base/mergeability metadata differences. Socket/Akamai return 403 and GitHub Atom 406. Three fresh Bing RSS priority-family searches returned unrelated results and were unusable for incident discovery; URL extraction failed and tool discovery returned no search capability. Bounded coverage cannot establish absence of new priority-family activity. Public metadata only; no distributions executed, protected data accessed or reported infrastructure contacted.
+
 ## Source review
 
 Reviewed December 29 starting 12:25 PST / 20:25 UTC. Twenty-seven newly observed OSV records `22441`-`22467`; the prior 74 controls are unchanged excluding modified except `22387`'s added Inspector origins. Probes `22468`-`22480` returned 404; resume `22468`. Twelve individual generic GHSA APIs plus cintaa's advisory and all exact registry metadata were checked. An initial enrichment parser failed on RubyGems' string-valued `info`; corrected and reran successfully. All behavior here is attributed to originating analyses, not independently reproduced.
