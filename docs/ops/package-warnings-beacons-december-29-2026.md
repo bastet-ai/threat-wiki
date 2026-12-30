@@ -54,7 +54,30 @@ If imported, isolate the host and investigate accessible credentials, publisher/
 
 ## Ruby gem beacons on installation and require
 
-[MAL-2026-22467](https://api.osv.dev/v1/vulns/MAL-2026-22467) flags `prowly-rubocop-rspec@9.4.0`, still the version advertised by RubyGems' metadata API. Inspector reports no functional linting code: the extension configuration step sends hostname, username and working directory to `4zzxqywq.instances.httpworkbench[.]com/install`; requiring its library repeats the leak to `/require`. A no-op Makefile makes the build appear successful. This is source-reported host-information disclosure, not established arbitrary code execution or credential-file theft. Review both installation and runtime histories; remove the impostor and preserve relevant telemetry.
+[MAL-2026-22467](https://api.osv.dev/v1/vulns/MAL-2026-22467) initially flagged `prowly-rubocop-rspec@9.4.0`, then the version advertised by RubyGems' metadata API. The follow-up below supersedes that registry snapshot and expands the warning. Inspector reports no functional linting code: the extension configuration step sends hostname, username and working directory to `4zzxqywq.instances.httpworkbench[.]com/install`; requiring its library repeats the leak to `/require`. A no-op Makefile makes the build appear successful. This is source-reported host-information disclosure, not established arbitrary code execution or credential-file theft. Review both installation and runtime histories; remove the impostor and preserve relevant telemetry.
+
+## Ruby beacon warning expands to 9.4.1 and CI metadata
+
+The December 29, 18:25 PST review of [MAL-2026-22467](https://api.osv.dev/v1/vulns/MAL-2026-22467) adds `prowly-rubocop-rspec@9.4.1` alongside `9.4.0`. Amazon Inspector's newer analysis reports roughly fifty allowlisted CI/repository environment variables in addition to hostname, account name and working directory. Examples include `GITHUB_REPOSITORY`, `CI_COMMIT_SHA` and `DRONE_BUILD_LINK`. Installation still triggers `ext/extconf.rb`; requiring `lib/prowly/rubocop/rspec.rb` repeats collection, truncating each environment value to 200 characters. The reported destinations remain the same `/install` and `/require` paths described above.
+
+Fresh [RubyGems gem metadata](https://rubygems.org/api/v1/gems/prowly-rubocop-rspec.json) advertises `9.4.1`; its [version list](https://rubygems.org/api/v1/versions/prowly-rubocop-rspec.json) retains both advised releases. These are registry observations, not executed-gem tests. **Upgrading from 9.4.0 to the advertised 9.4.1 does not leave the warned scope.** Preserve installation and require histories and examine CI/repository metadata exposure. This is not evidence of arbitrary secret-file harvesting or a compromise of the legitimate RuboCop RSpec project. The source update predates the preceding scan but was absent from its captured record; this corrects coverage, not the time of an attack.
+
+## Eight more npm names carry all-version warnings
+
+At the December 29, 18:25 PST review, all eight individual GitHub advisory APIs returned `>= 0` with no patched release. Each exact npm registry version map contained only `0.0.0-stage` and `0.0.1-security`. These generic warnings do not supply payload or trigger analysis, and OSV mirrors the originating warnings rather than independently confirming behavior.
+
+| Exact npm name | GitHub warning | OSV |
+| --- | --- | --- |
+| `bender-i2l-loader` | [GHSA-7m4r-4m3m-6gm8](https://github.com/advisories/GHSA-7m4r-4m3m-6gm8) | [22483](https://api.osv.dev/v1/vulns/MAL-2026-22483) |
+| `npmkoopwwww` | [GHSA-hq8x-cvc4-hhv7](https://github.com/advisories/GHSA-hq8x-cvc4-hhv7) | [22484](https://api.osv.dev/v1/vulns/MAL-2026-22484) |
+| `npmkoopxxx` | [GHSA-w9w8-r886-xm46](https://github.com/advisories/GHSA-w9w8-r886-xm46) | [22485](https://api.osv.dev/v1/vulns/MAL-2026-22485) |
+| `npmkoopxxxz` | [GHSA-6j46-hh23-882f](https://github.com/advisories/GHSA-6j46-hh23-882f) | [22486](https://api.osv.dev/v1/vulns/MAL-2026-22486) |
+| `opnqqqqqq` | [GHSA-8crf-6pg9-jjmw](https://github.com/advisories/GHSA-8crf-6pg9-jjmw) | [22487](https://api.osv.dev/v1/vulns/MAL-2026-22487) |
+| `opnqsqqq` | [GHSA-48r7-mch7-j93x](https://github.com/advisories/GHSA-48r7-mch7-j93x) | [22488](https://api.osv.dev/v1/vulns/MAL-2026-22488) |
+| `opnqxxxxq` | [GHSA-j547-gv39-c4mj](https://github.com/advisories/GHSA-j547-gv39-c4mj) | [22489](https://api.osv.dev/v1/vulns/MAL-2026-22489) |
+| `opnxxxxxxxxxxxxxxx` | [GHSA-cxvr-fxgx-p8x4](https://github.com/advisories/GHSA-cxvr-fxgx-p8x4) | [22490](https://api.osv.dev/v1/vulns/MAL-2026-22490) |
+
+Search historical lockfiles and build inventories by exact name. Follow the originating compromise-response advice, preserve evidence and rotate exposed credentials from a clean system as appropriate. Do not infer a common operator, functional payload or named-family attribution from similar names. Remaining holding releases are not verified fixes. Advisory publication/import timestamps predate the preceding capture; newly observed coverage does not establish a newly timed attack.
 
 ## Later channel-follow and host-beacon advisories
 
