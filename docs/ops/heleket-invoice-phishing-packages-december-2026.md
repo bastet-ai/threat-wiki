@@ -50,6 +50,16 @@ These npm findings come from the proposed records in [PR 2018's file list](https
 | [mcp-usdt-invoice](https://registry.npmjs.org/mcp-usdt-invoice) | 1.0.0 |
 | [mcp-usdt-transaction-check](https://registry.npmjs.org/mcp-usdt-transaction-check) | 1.0.0 |
 
+## December 29 invoice-output analysis and registry removal
+
+The December 29, 16:25 PST review of [MAL-2026-22370](https://api.osv.dev/v1/vulns/MAL-2026-22370) adds Amazon Inspector's analysis of `heleket-invoice-creation@1.1.2`. Its advertised function builds invoice URLs against hardcoded `heleket-invoice-archive[.]net`, promoted as a legacy, account-free gateway. Normal use therefore sends the integrator's payers to a third-party-controlled payment page through the library's documented output, rather than through an install hook. Inspector reports **no install-time or import-time network I/O, secret reads or code execution** in this analyzed release. This corroborates the payment-redirection mechanism; it does not verify actual funds lost, wallet approvals or a host compromise.
+
+Fresh [PyPI JSON](https://pypi.org/pypi/heleket-invoice-creation/json) and [simple-index](https://pypi.org/simple/heleket-invoice-creation/) checks both return **404**, superseding the earlier advertised-release observation for this exact package only. No explicit quarantine notice is visible; disappearance is not evidence of victim recovery. The other eight PyPI packages and fifteen npm names were not registry-refreshed in this follow-up, so their earlier availability statements remain dated observations, not a current all-package inventory. The overall advisory's seven-version scope is unchanged; Inspector's detailed origin lists only `1.1.2`.
+
+Inspector records `heleket_invoice_creation/__init__.py` SHA-256 `2101d36bed4839f8100c7a9c5441147960f28b3c02777b114f2bbc3aba3c7ce8` for matching preserved source. This wiki did not download or independently hash the archive. Review already-generated invoice links and downstream payment integrations even after removing the dependency; no new package execution is needed to identify unsafe destinations in retained outputs.
+
+The Inspector origin was imported December 29 at 22:09 UTC, before the preceding scan started but absent from its captured record. This is newly observed corroboration, not a newly established attack date. The pending [PR 2018](https://github.com/ossf/malicious-packages/pull/2018) remains open/unmerged, with incident text, timestamps and head SHA unchanged; only nested base-repository metadata differs. Public metadata only, no phishing-service contact, payments or distributions executed.
+
 ## Defensive response
 
 - Block the listed packages pending review and remove the named MCP servers from approved agent configurations. Search dependency inventories and existing agent transcripts for returned invoice links without activating the tools again.

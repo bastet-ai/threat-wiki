@@ -20,13 +20,13 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-22 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**aster-img can download a Windows executable despite claiming installation needs no network**](ops/package-relays-beacons-channel-follows-december-28-2026.md#aster-img-can-fetch-an-executable-despite-its-offline-install-claim).
+- [**Heleket invoice helper sends payers to a lookalike gateway; its PyPI endpoints now return 404**](ops/heleket-invoice-phishing-packages-december-2026.md#december-29-invoice-output-analysis-and-registry-removal).
+- [**A second cache CLI hides delayed host beacons; a separate canary requires direct script execution**](ops/package-warnings-beacons-december-29-2026.md#detached-cli-beacons-and-a-directly-executed-canary).
+- [**Two WhatsApp forks silently force channel follows with affected versions still advertised**](ops/package-warnings-beacons-december-29-2026.md#two-more-forks-force-channel-follows-without-opt-out).
 - [**asset-sync-rules supplies wallet, browser and Telegram harvest targets without executable code**](ops/package-relays-beacons-channel-follows-december-28-2026.md#asset-sync-rules-supplies-a-stealer-harvest-configuration).
 - [**Two npm host beacons expose identity while WhatsApp forks document default channel follows**](ops/package-warnings-beacons-december-29-2026.md#later-channel-follow-and-host-beacon-advisories).
 - [**mcp-git-kit wallet-stealer warning now includes version 1.0.2**](ops/mcp-kit-native-droppers-december-2026.md#later-python-campaign-grouping-and-git-version-expansion).
 - [**Eight MCP server impersonators launch native wallet-stealer downloaders on entry-point load**](ops/mcp-kit-native-droppers-december-2026.md).
 - [**Python imports harvest secrets while WhatsApp forks perform forced channel actions**](ops/package-warnings-beacons-december-29-2026.md).
 - [**Exploited Nu.Validator, GLPI and CAREL flaws require patching and compromise triage**](ops/cisa-kev-december-29-2026-validator-glpi-carel.md).
-- [**Three WhatsApp forks lose historical npm releases as broader malware warnings appear**](ops/package-relays-beacons-channel-follows-december-28-2026.md#december-29-fork-warnings-and-registry-removals).
-- [**Seven CSS motion npm packages carry all-version malware warnings; old releases are absent**](ops/css-motion-npm-malware-warnings-december-2026.md).
-- [**bfin-utils malware warning covers all versions; historical 1.0.0 is absent from npm**](ops/bfin-utils-npm-malware-warning-december-2026.md).
-- [**Fake eBay Python SDK leaks installer identity through an OAST callback**](ops/package-relays-beacons-channel-follows-december-28-2026.md#ebay-sdk-impersonator-leaks-installer-identity-through-an-oast-callback).

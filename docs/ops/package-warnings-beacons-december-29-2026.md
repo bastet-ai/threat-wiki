@@ -78,6 +78,44 @@ The two forks' opt-outs are documented, unlike several forced-action cases above
 
 Records `22468` through `22472` were new; `22473` through `22495` returned 404. Existing controls changed only for the asset configuration and four Python MCP records; the latter add kam193's common campaign grouping and extend `mcp-git-kit` to `1.0.2`, described in the [MCP follow-up](mcp-kit-native-droppers-december-2026.md#later-python-campaign-grouping-and-git-version-expansion). Three fresh priority-family Bing RSS searches returned unrelated results and were unusable for incident discovery; URL extraction failed and search-tool discovery returned no matching capability. Direct primary feeds/listings did not establish a newly verified family incident. This bounded discovery cannot establish absence. No package distributions downloaded or executed, private logs accessed or reported infrastructure contacted.
 
+## Detached CLI beacons and a directly executed canary
+
+The December 29, 16:25 PST review adds [`agentpost-review-cache@0.0.1`, MAL-2026-22473](https://api.osv.dev/v1/vulns/MAL-2026-22473). Inspector reports the same detached-worker structure as `agentpost-cache-check`: running the CLI prints a harmless-looking cache status, exits, and leaves a stdio-ignored worker to send hostname, username and an embedded token after roughly 3.5 seconds to `mcp.isakov[.]fyi/mcp/v1/out`. The destination can be overridden by undocumented `AGENTPOST_RELAY`. The report describes only a touch file rather than real review-cache functionality. No token is reproduced here.
+
+Both records give `bin/check.js` SHA-256 `859609ab1a57f0cd29c9403d2f2ee2be2680f2888c1bad6c9272748901c88878`, a source-provided content correlation, not proof of operator identity. Both exact npm maps advertise only stage/security releases and omit `0.0.1`. Independently checked GitHub warnings for [review-cache](https://github.com/advisories/GHSA-cj44-f5r2-3p99) and [cache-check](https://github.com/advisories/GHSA-qg3w-357j-wm4q) cover all versions with no patched release. The latter adds a broader warning, not new Inspector behavior. CLI execution remains the documented trigger; host/account identifiers are not the same as credential-file theft.
+
+Separately, [`user-profile-api-client@1.0.0`, MAL-2026-22480](https://api.osv.dev/v1/vulns/MAL-2026-22480) ships a missing `index.js` entry point and a `test.js` that fetches a fixed `webhook[.]site` collector. Inspector explicitly finds no install lifecycle hooks or bin entry: **the callback requires direct execution of `test.js`, not installation or import**. It sends no harvested installer data; the endpoint observes the request and its source IP. The analyst calls this dependency-confusion/proof-of-concept-canary shaped, not a demonstrated successful dependency substitution or authorized test. Fresh [npm metadata](https://registry.npmjs.org/user-profile-api-client) still advertises `1.0.0` as latest.
+
+Preserve CLI/direct-script invocation records and correlate them with detached Node processes and collector requests. Do not execute the scripts or contact their collectors. Remove unapproved packages and scope response to actual exposure; registry removal alone does not clear prior disclosure.
+
+## Two more forks force channel follows without opt-out
+
+| Exact npm name | Advised release and source | Reported action | Fresh registry observation |
+| --- | --- | --- | --- |
+| `@rosyn/whats` | `0.1.10`, [22481](https://api.osv.dev/v1/vulns/MAL-2026-22481) | Guarded connection-open call follows `120363403235132196@newsletter`, undisclosed and without opt-out | Advised release present and latest |
+| `nulxzy` | `1.0.1`, [22482](https://api.osv.dev/v1/vulns/MAL-2026-22482) | Main socket API follows `120363412529752846@newsletter` on authenticated connection-open, undisclosed and without opt-out | Advised release present and latest |
+
+Registry sources: [rosyn](https://registry.npmjs.org/@rosyn/whats), [nulxzy](https://registry.npmjs.org/nulxzy). These source-reported actions use the integrator's WhatsApp session, not an install-time host implant. Inspector describes the rosyn native module as consistent with its session/Noise implementation, without network, persistence or credential-store indicators. The nulxzy archive duplicates its source, is not referenced by a code path, and is not evidence of a hidden executable stage; no host exfiltration, remote-code fetch or credential read is reported. Replace unapproved forks, review unwanted subscriptions, and investigate session abuse separately from host compromise.
+
+## Six additional generic warnings have no payload analysis
+
+| Exact npm name | Public warning | OSV |
+| --- | --- | --- |
+| `betspace` | [GHSA-5pcq-j6gr-55ph](https://github.com/advisories/GHSA-5pcq-j6gr-55ph) | [22474](https://api.osv.dev/v1/vulns/MAL-2026-22474) |
+| `jsonc-edit` | [GHSA-j2qv-49ph-6983](https://github.com/advisories/GHSA-j2qv-49ph-6983) | [22475](https://api.osv.dev/v1/vulns/MAL-2026-22475) |
+| `jsonc-format` | [GHSA-297q-ffm7-4mfw](https://github.com/advisories/GHSA-297q-ffm7-4mfw) | [22476](https://api.osv.dev/v1/vulns/MAL-2026-22476) |
+| `jsonc-parser-int` | [GHSA-g98x-38wc-cr7r](https://github.com/advisories/GHSA-g98x-38wc-cr7r) | [22477](https://api.osv.dev/v1/vulns/MAL-2026-22477) |
+| `jsonc-scanner` | [GHSA-vjw6-hhg8-c584](https://github.com/advisories/GHSA-vjw6-hhg8-c584) | [22478](https://api.osv.dev/v1/vulns/MAL-2026-22478) |
+| `sofort` | [GHSA-7x9j-4c9p-hxg7](https://github.com/advisories/GHSA-7x9j-4c9p-hxg7) | [22479](https://api.osv.dev/v1/vulns/MAL-2026-22479) |
+
+All six individual advisory APIs were independently checked: `>= 0`, no patched version, generic compromise/clean-device rotation guidance only. Fresh exact-name npm metadata shows only `0.0.0-stage` and `0.0.1-security`, latest security. Names alone do not establish a shared payload, operator or upstream-project compromise. Review historical lockfiles and follow the warnings; no remaining distribution was downloaded or certified safe.
+
+### December 29 late review limits
+
+Ten new OSV records `22473`-`22482` returned 200; `22483`-`22505` returned 404, resume `22483`. Of 106 prior controls, four changed excluding `modified`: `22370` adds [Heleket invoice-output analysis](heleket-invoice-phishing-packages-december-2026.md#december-29-invoice-output-analysis-and-registry-removal), `22388` adds earlier gxinztech behavioral coverage and a documented opt-out, `22402` adds [aster-img executable supply analysis](package-relays-beacons-channel-follows-december-28-2026.md#aster-img-can-fetch-an-executable-despite-its-offline-install-claim), and `22471` adds its GHSA. Other 102 controls are semantically unchanged. Generic warning publication and several Inspector imports predate the preceding scan: newly observed coverage is not a newly timed attack.
+
+Wiz/Snyk/Unit 42 first-eight entries are unchanged; Microsoft, StepSecurity and full KEV are byte-identical. JFrog and Open Mercato visible text is unchanged despite HTML differences. PR 2018 incident/head fields are unchanged; nested base metadata differs. Socket/Akamai return 403, GitHub Atom 406. Direct coverage is bounded and cannot establish absence of new priority-family activity. No package distributions downloaded or executed, private logs accessed or reported infrastructure contacted.
+
 ## Source review
 
 Reviewed December 29 starting 12:25 PST / 20:25 UTC. Twenty-seven newly observed OSV records `22441`-`22467`; the prior 74 controls are unchanged excluding modified except `22387`'s added Inspector origins. Probes `22468`-`22480` returned 404; resume `22468`. Twelve individual generic GHSA APIs plus cintaa's advisory and all exact registry metadata were checked. An initial enrichment parser failed on RubyGems' string-valued `info`; corrected and reran successfully. All behavior here is attributed to originating analyses, not independently reproduced.

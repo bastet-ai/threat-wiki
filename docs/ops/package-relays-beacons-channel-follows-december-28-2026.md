@@ -76,6 +76,24 @@ Fresh [npm metadata](https://registry.npmjs.org/asset-sync-rules) advertises onl
 
 Preserve historical lockfiles and caches, look for the matching configuration and companion-worker launch evidence, and correlate output-file creation with browser/wallet/session-store reads and outbound traffic. If collection executed, contain the host and rotate reachable credentials and sessions from a clean environment; assess wallet exposure separately. Do not execute the configuration's companion to test it. The Inspector origin was imported December 29 at 22:09 UTC, after the preceding scan started: this is newly published behavioral enrichment, not a newly established attack date.
 
+## aster-img can fetch an executable despite its offline-install claim
+
+The December 29, 16:25 PST review of [MAL-2026-22402](https://api.osv.dev/v1/vulns/MAL-2026-22402) adds Amazon Inspector's analysis of `aster-img@1.4.7`. The manifest's `postinstall` runs `node install.js`, which first unpacks a shipped compressed Windows executable. If that fails, it downloads a replacement from `trenchalyzer[.]com/vendor/aster-img/aster-img-147.exe`. The same `ensureBinary()` path is reachable on require and from the CLI; `bin/cli.js` subsequently executes the resulting binary with the caller's arguments.
+
+**Preparation or download is not the same as demonstrated execution of the PE during installation.** The source establishes the CLI execution path, not a reproduced install-time native-payload execution. Its fallback network path contradicts the README's zero-network-install claim. Inspector describes an unrelated executable supplier and opaque compiled code whose behavior is not confirmed to match image optimization; this is not evidence that the binary steals credentials or belongs to a named malware family. A SHA-256 constant distributed by the same supplier does not independently authenticate that supplier.
+
+Fresh [npm metadata](https://registry.npmjs.org/aster-img) retains only stage/security entries, latest `0.0.1-security`; `1.4.7` is absent. The independently checked [GHSA-986q-2346-4qjv](https://github.com/advisories/GHSA-986q-2346-4qjv) remains an all-version warning without a patched release. Inspector supplies `install.js` SHA-256 `132f40057f964c86a9e658fc823ec277adbb141a595356d823f75971149888e8` and `bin/cli.js` SHA-256 `60d0f1a726b832e6e9bcfce618036266f5354e454a3483c7c4e56d89cde9c93e`; these are source-provided hashes, not files recovered by this wiki.
+
+Preserve historical lockfiles and cached artifacts, inspect existing proxy logs for the fallback download, and correlate `bin/aster-img.exe` creation with subsequent native process launches. Block the unapproved package and supplier; if execution occurred, investigate the executable's actual effects and reachable secrets. Do not download or launch it to test the report. Do not extend this analysis to `aster-img-bin` or `aster-img-config` solely because of shared naming.
+
+### gxinztech analysis covers earlier releases and documents the opt-out
+
+[MAL-2026-22388](https://api.osv.dev/v1/vulns/MAL-2026-22388) now adds Inspector origins for `gxinztech-baileys@2.1.0` and `2.1.1`, alongside `2.1.2`; its GitHub warning already covers all versions. The current analysis supersedes this page's earlier **undocumented** opt-out characterization: Inspector now says the README documents the default channel-follow action and `autoFollowChannel: false`. On authenticated connection-open it follows `120363431387324704@newsletter` and `120363431550310915@newsletter`.
+
+The report also identifies a top-level upstream-version lookup, disabled by `GXINZ_AUTO_VERSION=off`; it parses version integers as data, sends no installer data, and is not described as remote code execution. A large vendored protobuf bundle and media/utility keyword matches are not established theft mechanisms. Fresh npm metadata still advertises only stage/security entries. Review historical affected versions and unwanted subscriptions, preserving the distinction between authenticated account actions and a host implant. No cryptographic-weakness assessment was performed.
+
+Both Inspector enrichments were imported at 22:09 UTC, before the previous scan's start but absent from its captured records. They are newly observed evidence, not newly timed attacks. Public advisory and registry metadata only; no distributions downloaded or executed or reported infrastructure contacted.
+
 ## More npm warnings and a quarantined Python beacon
 
 The December 28, 12:25 PST review adds fifteen GHSA-derived npm warnings. OSV and the individual GitHub advisory APIs were retrieved successfully. Each record covers all versions (`introduced: 0`) but supplies only generic compromise and clean-device credential-rotation guidance, not a payload analysis or verified fixed release.
