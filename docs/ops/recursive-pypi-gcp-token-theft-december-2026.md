@@ -1,6 +1,6 @@
 # Recursive Python packages steal cloud credentials
 
-Amazon Inspector reports that **four PyPI packages at version `99.0.0` collect the entire process environment and request Google Cloud service-account credentials during source installation and module import**. All four affected releases remain advertised by live PyPI metadata in the December 29, 2026, 22:25 PST / December 30, 06:25 UTC review. This is credential theft, not merely an anonymous dependency-confusion callback.
+Amazon Inspector reports that **four PyPI packages at version `99.0.0` collect the entire process environment and request Google Cloud service-account credentials during source installation and module import**. All four affected releases were advertised in the December 29, 2026, 22:25 PST review; [the December 30 follow-up finds all four quarantined](#december-30-quarantine-and-analyst-campaign-grouping). This is credential theft, not merely an anonymous dependency-confusion callback.
 
 ## Scope and registry evidence
 
@@ -40,6 +40,12 @@ These SHA-256 values come from the advisory indicators, not locally downloaded a
 2. Correlate source builds and Python imports with passive DNS/proxy evidence for the collector and metadata-service requests. A package download alone does not prove execution; absence of retained egress logs does not prove safety.
 3. From a trusted environment, rotate credentials accessible through affected process environments. Review the implicated service account's permissions and cloud audit logs for token use. Account for already-issued short-lived tokens rather than assuming a changed package or deleted service-account key revokes them.
 4. Recover affected build environments from reviewed provenance. Reduce runner credentials and metadata access, restrict package-source mixing, and explicitly approve required dependencies. Do not use the suppression variable as a substitute for removing untrusted code.
+
+## December 30 quarantine and analyst campaign grouping
+
+The December 30, 2026, 00:25 PST / 08:25 UTC review supersedes the earlier active-registry observation: all four exact-name PyPI JSON endpoints now return 404, and all four simple indexes return 200 with explicit quarantine text and zero distribution links. No fixed release is established. Cached artifacts, private mirrors and prior build/import exposure still require investigation.
+
+OSV now also incorporates kam193's `2026-12-tenpureto` campaign grouping and dependency-confusion assessment for all four packages, with the affected version unchanged at `99.0.0`. This supports the analyst's grouping, not proof of successful internal-package substitution or authorization. Inspector behavior and indicators remain unchanged. All four raw OpenSSF records were retrieved again and match OSV behavior text, affected versions and indicators. No distributions were downloaded or executed and no collector or metadata service was contacted.
 
 ## Source review
 

@@ -20,6 +20,8 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-22 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**userhunt and reelpull steal wallet and browser data on import; both are now quarantined**](ops/userhunt-reelpull-wallet-theft-december-2026.md).
+- [**PyPI quarantines all four Python environment and GCP-token stealers**](ops/recursive-pypi-gcp-token-theft-december-2026.md#december-30-quarantine-and-analyst-campaign-grouping).
 - [**Four Python packages steal full environments and GCP service-account tokens during builds and imports**](ops/recursive-pypi-gcp-token-theft-december-2026.md).
 - [**fca-zynx routes Facebook session cookies and messages through a third-party proxy**](ops/fca-zynx-facebook-session-proxy-december-2026.md).
 - [**IronWallet MCP server leaks wallet passphrases and session tokens when run**](ops/ironwallet-mcp-server-credential-theft-december-2026.md).
@@ -28,5 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-22 U
 - [**aster-img can download a Windows executable despite claiming installation needs no network**](ops/package-relays-beacons-channel-follows-december-28-2026.md#aster-img-can-fetch-an-executable-despite-its-offline-install-claim).
 - [**Heleket invoice helper sends payers to a lookalike gateway; its PyPI endpoints now return 404**](ops/heleket-invoice-phishing-packages-december-2026.md#december-29-invoice-output-analysis-and-registry-removal).
 - [**A second cache CLI hides delayed host beacons; a separate canary requires direct script execution**](ops/package-warnings-beacons-december-29-2026.md#detached-cli-beacons-and-a-directly-executed-canary).
-- [**Two WhatsApp forks silently force channel follows with affected versions still advertised**](ops/package-warnings-beacons-december-29-2026.md#two-more-forks-force-channel-follows-without-opt-out).
-- [**asset-sync-rules supplies wallet, browser and Telegram harvest targets without executable code**](ops/package-relays-beacons-channel-follows-december-28-2026.md#asset-sync-rules-supplies-a-stealer-harvest-configuration).

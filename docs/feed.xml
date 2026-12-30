@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>userhunt and reelpull steal wallet and browser data on import</title>
+<link>https://threat.wiki/ops/userhunt-reelpull-wallet-theft-december-2026/</link>
+<description>Both PyPI projects are quarantined, with affected versions 0.1.0 through 0.1.2 and Windows-oriented import-time theft reported. All four recursive/tenpureto environment and GCP-token stealers are also now quarantined. Includes defensive response and execution-reachability limits for a separate npm follow routine.</description>
+<pubDate>Wed, 30 Dec 2026 08:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/userhunt-reelpull-wallet-theft-december-2026/</guid>
+</item>
+<item>
 <title>Four Python packages steal environments and GCP service-account tokens</title>
 <link>https://threat.wiki/ops/recursive-pypi-gcp-token-theft-december-2026/</link>
 <description>Inspector flags recursive-common, recursiveai, recursiveai-cli and tenpureto 99.0.0 for source-build and import-time credential theft; all remain advertised by PyPI. Separate fca-zynx findings cover Facebook session and message proxying, with both advised releases still in npm metadata. Includes trigger-specific response and attribution limits.</description>
