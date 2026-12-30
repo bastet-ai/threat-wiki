@@ -139,6 +139,27 @@ Ten new OSV records `22473`-`22482` returned 200; `22483`-`22505` returned 404, 
 
 Wiz/Snyk/Unit 42 first-eight entries are unchanged; Microsoft, StepSecurity and full KEV are byte-identical. JFrog and Open Mercato visible text is unchanged despite HTML differences. PR 2018 incident/head fields are unchanged; nested base metadata differs. Socket/Akamai return 403, GitHub Atom 406. Direct coverage is bounded and cannot establish absence of new priority-family activity. No package distributions downloaded or executed, private logs accessed or reported infrastructure contacted.
 
+## Four helper names carry all-version npm warnings
+
+The December 30, 2026, 06:25 PST / 14:25 UTC review adds four separate generic GitHub malware warnings. Each individual advisory API specifies `>= 0` and no patched release; all four exact-name npm metadata responses advertise only `0.0.0-stage` and `0.0.1-security`, with latest pointing to security.
+
+| Exact npm name | GitHub warning | OSV |
+| --- | --- | --- |
+| `amber-otter-helper` | [GHSA-vcr7-9m4q-fhcv](https://github.com/advisories/GHSA-vcr7-9m4q-fhcv) | [22502](https://api.osv.dev/v1/vulns/MAL-2026-22502) |
+| `amber-otter-helper.remote` | [GHSA-974c-x9c9-q2qx](https://github.com/advisories/GHSA-974c-x9c9-q2qx) | [22503](https://api.osv.dev/v1/vulns/MAL-2026-22503) |
+| `quiet-pine-helper` | [GHSA-r7q4-f7pp-jgwp](https://github.com/advisories/GHSA-r7q4-f7pp-jgwp) | [22504](https://api.osv.dev/v1/vulns/MAL-2026-22504) |
+| `quiet-pine-helper.remote` | [GHSA-v9w8-5r5m-3hmc](https://github.com/advisories/GHSA-v9w8-5r5m-3hmc) | [22505](https://api.osv.dev/v1/vulns/MAL-2026-22505) |
+
+Registry sources: [amber-otter-helper](https://registry.npmjs.org/amber-otter-helper), [amber-otter-helper.remote](https://registry.npmjs.org/amber-otter-helper.remote), [quiet-pine-helper](https://registry.npmjs.org/quiet-pine-helper), [quiet-pine-helper.remote](https://registry.npmjs.org/quiet-pine-helper.remote). The first three retain historical `1.0.0` timestamps while omitting that release from their version maps; quiet-pine-helper.remote does not retain that timestamp in this response. Do not invent a missing release or narrow the all-version advisory to `1.0.0` alone.
+
+These warnings provide no payload, trigger, collector or common-operator analysis. The `.remote` suffix is not evidence of remote execution. Follow the source's clean-device credential-rotation and compromise-triage guidance for historical exposure, preserve lockfiles and cached artifacts without running them, and do not treat the remaining security placeholder as a patched product. Raw OpenSSF behavior and scope match the OSV views; these are aggregation views of the same warnings, not independent payload experiments.
+
+### December 30 review bounds
+
+All 134 unique prior successful OSV controls are unchanged excluding `modified`; five newly observed records `22501`-`22505` include the [neofetch executable-loader extension](fastfetch-pypi-executable-loader-december-2026.md#neofetch-shares-the-executable-loader-campaign). Probes `22506`-`22580` return 404; resume `22506`. The four GitHub warnings were published at `12:59:40Z`-`12:59:41Z`, after the previous scan start, but this is not an established attack start time.
+
+Wiz/Snyk/Unit 42 first-eight entries are unchanged; StepSecurity/JFrog and full KEV are byte-identical, catalog `2026.12.29` / 1874. Microsoft initial 403 recovers via default-user-agent retry; first-eight full items unchanged. Open Mercato parsed text unchanged; PR 2018 changes only base metadata and mergeability, with head unchanged. 0chain/issue158/magpie unchanged; tg JSON remains 404. Socket/Akamai return 403 and GitHub Atom 406. Fresh independent priority-family searches surface older coverage and recaps, not a newly verified primary incident. Bounded coverage cannot establish absence of Shai-Hulud, Mini Shai-Hulud or TeamPCP activity. No distributions or sandbox samples downloaded/executed, protected data accessed, credentials tested or reported infrastructure contacted.
+
 ## Source review
 
 Reviewed December 29 starting 12:25 PST / 20:25 UTC. Twenty-seven newly observed OSV records `22441`-`22467`; the prior 74 controls are unchanged excluding modified except `22387`'s added Inspector origins. Probes `22468`-`22480` returned 404; resume `22468`. Twelve individual generic GHSA APIs plus cintaa's advisory and all exact registry metadata were checked. An initial enrichment parser failed on RubyGems' string-valued `info`; corrected and reran successfully. All behavior here is attributed to originating analyses, not independently reproduced.

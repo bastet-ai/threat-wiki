@@ -26,6 +26,14 @@ These are source-provided leads, not locally downloaded or independently classif
 
 During the December 30, 2026, 02:25 PST / 10:25 UTC review, the [PyPI JSON endpoint](https://pypi.org/pypi/fastfetch/json) returns 404. The [simple index](https://pypi.org/simple/fastfetch/) returns 200, explicitly indicates quarantine and contains zero distribution links. This establishes current registry containment, not removal from every cache or recovery of previously exposed systems. No patched release is identified by the cited record.
 
+## neofetch shares the executable-loader campaign
+
+The December 30, 2026, 06:25 PST / 14:25 UTC review adds the exact **PyPI package `neofetch`, version `0.1.8`**, from [MAL-2026-22501](https://api.osv.dev/v1/vulns/MAL-2026-22501) and [kam193's package assessment](https://bad-packages.kam193.eu/pypi/package/neofetch). The analyst places it in `2026-12-fastfetch`, with the same embedded/downloaded executable description, storage indicator and two executable-analysis hashes above. This is analyst campaign grouping, not an independently demonstrated common operator or a compromise of unrelated system-information projects named neofetch or fastfetch.
+
+Both the exact [PyPI JSON endpoint](https://pypi.org/pypi/neofetch/json) and [simple index](https://pypi.org/simple/neofetch/) return 404. Unlike the earlier fastfetch index observation, this does **not** expose an explicit quarantine notice. It establishes endpoint unavailability, not a quarantine reason, complete cache removal or host recovery. Trigger, host-platform scope and final malware family remain unestablished.
+
+The [raw OpenSSF record](https://github.com/ossf/malicious-packages/blob/main/osv/malicious/pypi/neofetch/MAL-2026-22501.json) was separately retrieved and matches OSV's behavior and exact version. Source publication `11:39:47Z` and origin import `12:15:45Z` precede the previous scan's `12:25` UTC start; this corrects observed coverage rather than dating a new attack. Extend historical Python lockfile, cache and execution-telemetry hunts to this exact package/version; do not install it or retrieve the hosted executable to test exposure.
+
 ## Defensive response
 
 - Search Python lockfiles, SBOMs, package-manager logs and artifact caches for the exact package and two releases. Do not conflate a similarly named executable with confirmed installation of this PyPI project.

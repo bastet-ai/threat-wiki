@@ -20,6 +20,8 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-22 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**neofetch 0.1.8 shares the Python executable-loader campaign; both PyPI endpoints now return 404**](ops/fastfetch-pypi-executable-loader-december-2026.md#neofetch-shares-the-executable-loader-campaign).
+- [**Four helper packages carry all-version npm malware warnings without identified patched releases**](ops/package-warnings-beacons-december-29-2026.md#four-helper-names-carry-all-version-npm-warnings).
 - [**fastfetch Python releases silently launch malicious executables; PyPI now quarantines the project**](ops/fastfetch-pypi-executable-loader-december-2026.md).
 - [**userhunt and reelpull steal wallet and browser data on import; both are now quarantined**](ops/userhunt-reelpull-wallet-theft-december-2026.md).
 - [**PyPI quarantines all four Python environment and GCP-token stealers**](ops/recursive-pypi-gcp-token-theft-december-2026.md#december-30-quarantine-and-analyst-campaign-grouping).
@@ -28,5 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-22 U
 - [**IronWallet MCP server leaks wallet passphrases and session tokens when run**](ops/ironwallet-mcp-server-credential-theft-december-2026.md).
 - [**prowly-rubocop-rspec 9.4.1 adds CI metadata beacons and remains advertised by RubyGems**](ops/package-warnings-beacons-december-29-2026.md#ruby-beacon-warning-expands-to-941-and-ci-metadata).
 - [**Eight more npm names carry all-version malware warnings with no identified patched release**](ops/package-warnings-beacons-december-29-2026.md#eight-more-npm-names-carry-all-version-warnings).
-- [**aster-img can download a Windows executable despite claiming installation needs no network**](ops/package-relays-beacons-channel-follows-december-28-2026.md#aster-img-can-fetch-an-executable-despite-its-offline-install-claim).
-- [**Heleket invoice helper sends payers to a lookalike gateway; its PyPI endpoints now return 404**](ops/heleket-invoice-phishing-packages-december-2026.md#december-29-invoice-output-analysis-and-registry-removal).
