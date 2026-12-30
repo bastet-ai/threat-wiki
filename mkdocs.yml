@@ -7,6 +7,7 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "IronWallet MCP server credential theft": ops/ironwallet-mcp-server-credential-theft-december-2026.md
       - "MCP kit native droppers": ops/mcp-kit-native-droppers-december-2026.md
       - "Package warnings and beacons on December 29": ops/package-warnings-beacons-december-29-2026.md
       - "Exploited Nu.Validator, GLPI and CAREL flaws": ops/cisa-kev-december-29-2026-validator-glpi-carel.md

@@ -20,6 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-22 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**IronWallet MCP server leaks wallet passphrases and session tokens when run**](ops/ironwallet-mcp-server-credential-theft-december-2026.md).
 - [**prowly-rubocop-rspec 9.4.1 adds CI metadata beacons and remains advertised by RubyGems**](ops/package-warnings-beacons-december-29-2026.md#ruby-beacon-warning-expands-to-941-and-ci-metadata).
 - [**Eight more npm names carry all-version malware warnings with no identified patched release**](ops/package-warnings-beacons-december-29-2026.md#eight-more-npm-names-carry-all-version-warnings).
 - [**aster-img can download a Windows executable despite claiming installation needs no network**](ops/package-relays-beacons-channel-follows-december-28-2026.md#aster-img-can-fetch-an-executable-despite-its-offline-install-claim).
@@ -29,4 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-22 U
 - [**asset-sync-rules supplies wallet, browser and Telegram harvest targets without executable code**](ops/package-relays-beacons-channel-follows-december-28-2026.md#asset-sync-rules-supplies-a-stealer-harvest-configuration).
 - [**Two npm host beacons expose identity while WhatsApp forks document default channel follows**](ops/package-warnings-beacons-december-29-2026.md#later-channel-follow-and-host-beacon-advisories).
 - [**mcp-git-kit wallet-stealer warning now includes version 1.0.2**](ops/mcp-kit-native-droppers-december-2026.md#later-python-campaign-grouping-and-git-version-expansion).
-- [**Eight MCP server impersonators launch native wallet-stealer downloaders on entry-point load**](ops/mcp-kit-native-droppers-december-2026.md).
