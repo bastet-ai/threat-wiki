@@ -7,6 +7,8 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "Wallet MCP Python stealers": ops/wallet-mcp-python-stealers-december-2026.md
+      - "ishanx-helper process and workspace theft": ops/ishanx-helper-process-workspace-secret-theft-december-2026.md
       - "Exploited Trellix, vCenter and PaperCut flaws": ops/cisa-kev-december-30-2026-trellix-vcenter-papercut.md
       - "fastfetch PyPI executable loader": ops/fastfetch-pypi-executable-loader-december-2026.md
       - "userhunt and reelpull import-time wallet theft": ops/userhunt-reelpull-wallet-theft-december-2026.md

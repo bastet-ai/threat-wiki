@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>Wallet MCP Python impersonators steal secrets and hijack clipboard addresses</title>
+<link>https://threat.wiki/ops/wallet-mcp-python-stealers-december-2026/</link>
+<description>Four Python wallet MCP impersonators are explicitly quarantined on PyPI. Inspector reports source-build and import-time theft, clipboard address substitution and login persistence. Separate ishanx-helper findings cover process and workspace theft, while seven npm packages carry generic all-version warnings. Includes exact versions, passive indicators and evidence-preserving response without claiming wallet-provider compromise or actor attribution.</description>
+<pubDate>Wed, 30 Dec 2026 20:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/wallet-mcp-python-stealers-december-2026/</guid>
+</item>
+<item>
 <title>Two WhatsApp forks carry all-version warnings as analyzed releases leave npm</title>
 <link>https://threat.wiki/ops/package-warnings-beacons-december-29-2026/#two-warned-releases-disappear-from-npm-version-maps</link>
 <description>xyora and lendtod now have all-version malware warnings and only holding releases advertised. A separate browser-theme warning covers exactly 1.0.1, now absent from npm; older latest 1.0.0 is untested, not a verified fix. Inspector behavior and rendering-context limits remain unchanged. Includes historical-install and deployed-asset triage.</description>

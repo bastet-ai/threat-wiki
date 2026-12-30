@@ -177,6 +177,24 @@ Inspector's behavior is unchanged: lendtod follows author-selected newsletters u
 
 Of 139 unique prior successful OSV controls, 136 are unchanged excluding `modified`; three add the GitHub warnings above and for xyora, without changing Inspector behavior. Probes `22506`-`22590` all return 404. KEV is byte-identical, `2026.12.30` / 1882; Wiz/Snyk/Unit 42 first-eight entries and StepSecurity/JFrog listings are unchanged. Microsoft default-user-agent retry returns 200; comparison is recorded in local evidence. Open Mercato parsed text and PR 2018 head are unchanged, with only base/mergeability metadata differences. Socket/Akamai return 403 and GitHub Atom 406. Three fresh Bing RSS priority-family searches returned unrelated results and were unusable for incident discovery; URL extraction failed and tool discovery returned no search capability. Bounded coverage cannot establish absence of new priority-family activity. Public metadata only; no distributions executed, protected data accessed or reported infrastructure contacted.
 
+## Seven more npm packages carry all-version warnings
+
+The December 30, 2026, 12:25 PST / 20:25 UTC review independently retrieved all seven individual GitHub advisory APIs, raw OpenSSF records and exact npm registry metadata. Each advisory covers `>= 0`, identifies no patched release and supplies only the generic compromise warning, not payload analysis. All seven current version maps advertise only `0.0.0-stage` and `0.0.1-security`, latest security. Those holding entries are not verified patched products.
+
+| Exact npm name | GitHub advisory | OSV |
+| --- | --- | --- |
+| `by-browser-detector` | [GHSA-wg7f-5gw3-98hr](https://github.com/advisories/GHSA-wg7f-5gw3-98hr) | [22506](https://api.osv.dev/v1/vulns/MAL-2026-22506) |
+| `by-idb` | [GHSA-x6p3-v86j-wrfc](https://github.com/advisories/GHSA-x6p3-v86j-wrfc) | [22507](https://api.osv.dev/v1/vulns/MAL-2026-22507) |
+| `by-sensors` | [GHSA-j5rx-m2wr-w8gc](https://github.com/advisories/GHSA-j5rx-m2wr-w8gc) | [22508](https://api.osv.dev/v1/vulns/MAL-2026-22508) |
+| `paasprint-sdk` | [GHSA-8244-9r4x-jr93](https://github.com/advisories/GHSA-8244-9r4x-jr93) | [22509](https://api.osv.dev/v1/vulns/MAL-2026-22509) |
+| `sftc-advance-components` | [GHSA-f8g9-ggxx-fwr7](https://github.com/advisories/GHSA-f8g9-ggxx-fwr7) | [22510](https://api.osv.dev/v1/vulns/MAL-2026-22510) |
+| `tdhg-demp` | [GHSA-x7fg-987r-9p5j](https://github.com/advisories/GHSA-x7fg-987r-9p5j) | [22511](https://api.osv.dev/v1/vulns/MAL-2026-22511) |
+| `ug-env-switch-ball` | [GHSA-6qrc-vh2m-36wh](https://github.com/advisories/GHSA-6qrc-vh2m-36wh) | [22512](https://api.osv.dev/v1/vulns/MAL-2026-22512) |
+
+Registry sources: [by-browser-detector](https://registry.npmjs.org/by-browser-detector), [by-idb](https://registry.npmjs.org/by-idb), [by-sensors](https://registry.npmjs.org/by-sensors), [paasprint-sdk](https://registry.npmjs.org/paasprint-sdk), [sftc-advance-components](https://registry.npmjs.org/sftc-advance-components), [tdhg-demp](https://registry.npmjs.org/tdhg-demp), [ug-env-switch-ball](https://registry.npmjs.org/ug-env-switch-ball). Preserve historical lockfiles, caches and install logs without running packages. Follow advisory clean-device rotation and compromise-triage guidance for actual historical exposure. Names and shared warning templates do not establish behavior, legitimate upstream compromise, a common operator or a Shai-Hulud/TeamPCP relationship.
+
+Raw OpenSSF behavior and advisory scope match OSV. The warnings were published December 30, 18:37-18:44 UTC, after the preceding scan start; these are disclosure times, not established attack times. See the [source index](../notes/source-index.md) for scan bounds and the separate [wallet MCP stealers](wallet-mcp-python-stealers-december-2026.md) and [ishanx-helper](ishanx-helper-process-workspace-secret-theft-december-2026.md) payload findings.
+
 ## Source review
 
 Reviewed December 29 starting 12:25 PST / 20:25 UTC. Twenty-seven newly observed OSV records `22441`-`22467`; the prior 74 controls are unchanged excluding modified except `22387`'s added Inspector origins. Probes `22468`-`22480` returned 404; resume `22468`. Twelve individual generic GHSA APIs plus cintaa's advisory and all exact registry metadata were checked. An initial enrichment parser failed on RubyGems' string-valued `info`; corrected and reran successfully. All behavior here is attributed to originating analyses, not independently reproduced.
