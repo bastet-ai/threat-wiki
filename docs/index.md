@@ -20,6 +20,8 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-23 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**Three wallet MCP packages steal files and replace clipboard destinations after import, with four affected versions each**](ops/chain-wallet-mcp-import-time-theft-december-2026.md).
+- [**fastfetch 0.1.8 launches a Windows downloader when its Python-installed console command runs**](ops/fastfetch-pypi-executable-loader-december-2026.md#windows-cli-invocation-launches-the-downloader).
 - [**Eight more wallet MCP packages steal secrets; four server wrappers hide behind sandbox checks and a two-day delay**](ops/wallet-mcp-python-stealers-december-2026.md#eight-additional-packages-and-dormant-server-activation).
 - [**Three exact npm releases are flagged as malware and absent from registry version maps, with no identified patches**](ops/npm-exact-version-warnings-december-30-2026.md).
 - [**ByteDance's MCP network fix leaves filesystem escapes that can expose SSH keys and overwrite shell startup files**](ops/bytedance-mcp-filesystem-boundary-failures-december-2026.md).
@@ -28,5 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-23 U
 - [**Four wallet MCP stealers share an analyst campaign grouping; three quarantine indexes now return 404**](ops/wallet-mcp-python-stealers-december-2026.md#later-campaign-grouping-and-registry-changes).
 - [**Seven more npm packages carry all-version malware warnings with no identified patched releases**](ops/package-warnings-beacons-december-29-2026.md#seven-more-npm-packages-carry-all-version-warnings).
 - [**Two WhatsApp forks now carry all-version malware warnings; npm omits their analyzed releases and a flagged theme release**](ops/package-warnings-beacons-december-29-2026.md#two-warned-releases-disappear-from-npm-version-maps).
-- [**Exploited PaperCut chains require new updates and station hardening; Trellix and vCenter flaws also need urgent triage**](ops/cisa-kev-december-30-2026-trellix-vcenter-papercut.md).
-- [**neofetch 0.1.8 shares the Python executable-loader campaign; both PyPI endpoints now return 404**](ops/fastfetch-pypi-executable-loader-december-2026.md#neofetch-shares-the-executable-loader-campaign).
