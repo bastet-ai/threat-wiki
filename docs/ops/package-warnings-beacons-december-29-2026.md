@@ -2,6 +2,18 @@
 
 December 29, 2026 public advisories add **twelve generic npm malware warnings, four WhatsApp account-action forks, a browser-theme warning, a Python secret harvester and a Ruby dual-trigger beacon**. These findings have different triggers and evidence strengths. They are not a demonstrated common campaign. The separate [MCP kit native droppers](mcp-kit-native-droppers-december-2026.md) share a reported native-loader infrastructure cluster; no priority-family attribution is established for either set.
 
+## Rosyn warning expands to 0.1.12
+
+The December 31, 2026, 14:25 PST review of [MAL-2026-22481](https://api.osv.dev/v1/vulns/MAL-2026-22481) adds `@rosyn/whats@0.1.12` alongside `0.1.10`. The [raw OpenSSF record](https://github.com/ossf/malicious-packages/blob/main/osv/malicious/npm/@rosyn/whats/MAL-2026-22481.json) agrees on both exact versions and the unchanged Amazon Inspector description. On authenticated connection-open, a one-time guarded routine follows an author-chosen WhatsApp newsletter without an opt-out. This is an account action through the integrator's session, not an installation-time host implant or established credential theft. The native module's presence alone does not establish a malicious host payload.
+
+Fresh [npm metadata](https://registry.npmjs.org/%40rosyn%2Fwhats) retains both warned versions and advertises `0.1.12` as latest. **Upgrading from 0.1.10 to the advertised 0.1.12 does not leave the warned scope.** Preserve exact lockfiles and authenticated-connection history, replace the fork with verified functionality, and review unwanted account subscriptions. Other versions are untested, not identified fixes; no distributions were downloaded or executed.
+
+npm dates `0.1.12` to December 31 at 11:05:58 UTC. Inspector's new origin is dated 20:37:35 UTC and imported at 21:09:55 UTC, after the preceding scan began. Release and disclosure timestamps do not establish attack onset or a common operator. No Shai-Hulud, Mini Shai-Hulud or TeamPCP attribution is established.
+
+### December 31 afternoon review bounds
+
+Of 173 unique previously successful OSV controls, only this record changes excluding `modified`; the other 172 are unchanged. Forward probes `22540`-`22620` return 404. Full CISA KEV is byte-identical at `2026.12.31` / 1883. StepSecurity, JFrog and 0chain are byte-identical; Wiz, Snyk, Unit 42 and the main Microsoft feed retain the same first eight entries. The separate Microsoft feed adds a December 31 MAI Cyber 2 Flash product/evaluation article, retrieved directly; this is not a new actor or campaign disclosure. Socket/Akamai return 403 and GitHub Atom 406. Search-tool discovery returned no matches; three fresh Bing RSS priority-family searches returned unrelated results and were unusable for incident discovery. Bounded coverage cannot establish absence of new family activity. Public metadata only; no protected data, package execution, credential tests or reported-infrastructure contact.
+
 ## Twelve generic npm warnings
 
 All twelve individual GitHub advisory APIs specify `>= 0` and no patched release. OSV mirrors those same originating advisories rather than providing independent payload analysis. Every exact npm name returned HTTP 200 with only `0.0.0-stage` and `0.0.1-security` in its version map and latest `0.0.1-security` at this review. These names and registry states alone do not establish a common operator, trigger or payload.

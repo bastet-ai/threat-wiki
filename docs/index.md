@@ -20,6 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-24 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**Rosyn's forced WhatsApp channel-follow warning now includes 0.1.12, still advertised as npm latest**](ops/package-warnings-beacons-december-29-2026.md#rosyn-warning-expands-to-0112).
 - [**squirrel-signaling exposes an unauthenticated command endpoint, an analyst reports; both warned releases remain on PyPI**](ops/squirrel-signaling-unauthenticated-command-endpoint-december-2026.md).
 - [**HaloPSA authentication bypass is exploited on unpatched self-hosted systems; patching does not remove earlier compromise**](ops/halopsa-authentication-bypass-halo2shell-december-2026.md).
 - [**ankitx-helper scans process secrets and archives workspace files before setup completes, Inspector reports**](ops/ishanx-helper-process-workspace-secret-theft-december-2026.md#ankitx-helper-process-scanning-corroborated).
@@ -29,4 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-24 U
 - [**All 1,934 ByteDance filesystem-server downloads in a pre-fix week had path flaws, StepSecurity reports**](ops/bytedance-mcp-filesystem-boundary-failures-december-2026.md#affected-version-downloads-before-the-network-fix).
 - [**Pasqua's forced WhatsApp channel-follow warning now includes 2.1.3, still advertised as npm latest**](ops/package-warnings-beacons-december-29-2026.md#pasqua-warning-expands-to-213).
 - [**machine-learning-safe-json executes a disguised remote Python script on import; the affected release remains PyPI latest**](ops/safe-json-import-execution-license-input-forwarding-december-2026.md).
-- [**Two npm invoice tools promote a lookalike payment page through generated output, not install-time execution**](ops/heleket-invoice-phishing-packages-december-2026.md#npm-invoice-tool-analysis-confirms-output-based-payment-redirection).
