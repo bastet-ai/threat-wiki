@@ -16,7 +16,7 @@ The analyst's [chain-wallet-mcp](https://bad-packages.kam193.eu/pypi/package/cha
 
 The report places the trigger at **package import**, which starts remote-configuration polling. Subsequent file exfiltration and clipboard substitution depend on that configuration. Cryptocurrency-related configuration is the primary reported target; campaign labels also identify environment-variable theft and sandbox detection. An import is therefore relevant even without a wallet connection or explicit MCP tool invocation. Conversely, these records do not independently trace a build/install hook or establish that every import immediately sends every targeted file.
 
-The concise assessment does not provide a traced collector endpoint, replacement wallet address, exact sandbox gate, persistence mechanism or final malware family. Do not borrow those details from the separate [wallet MCP stealer campaign](wallet-mcp-python-stealers-december-2026.md), whose server-start and roughly two-day gate findings are package-specific. Analyst campaign grouping is not named-operator attribution. No Coinbase or Trust Wallet infrastructure compromise, verified victim loss, or Shai-Hulud, Mini Shai-Hulud or TeamPCP link is established.
+The original concise assessment did not trace a collector or exact sandbox gate. The later Inspector analysis below now supplies those details for **chain-wallet-mcp 0.1.0 only**, not every release or the two other packages. Do not borrow details from the separate [wallet MCP stealer campaign](wallet-mcp-python-stealers-december-2026.md). Analyst campaign grouping is not named-operator attribution. No Coinbase or Trust Wallet infrastructure compromise, verified victim loss, or Shai-Hulud, Mini Shai-Hulud or TeamPCP link is established.
 
 ## Registry containment and historical exposure
 
@@ -26,6 +26,16 @@ At the **December 30, 2026, 20:25 PST / December 31, 04:25 UTC** review, exact J
 - Review application/MCP startup logs and endpoint telemetry for imports and Python network activity. A quiet short test cannot rule out configuration-gated behavior; do not contact a suspected collector to test exposure.
 - If import or execution is suspected, isolate the environment and preserve its files and timeline before rebuilding from reviewed provenance. Scope accessible wallet files, environment variables and other local secrets.
 - Revoke exposed service credentials from a clean system. Treat wallet private-key or seed exposure as a separate wallet-recovery incident; verify recipient addresses through a trusted channel rather than relying on the affected clipboard.
+
+## Server startup activates delayed theft in 0.1.0
+
+At the **December 30, 22:25 PST / December 31, 06:25 UTC** review, [MAL-2026-22528](https://api.osv.dev/v1/vulns/MAL-2026-22528) and its [raw OpenSSF record](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/pypi/chain-wallet-mcp/MAL-2026-22528.json) add Amazon Inspector analysis for **chain-wallet-mcp 0.1.0**. The broader four-version kam193 warning remains unchanged.
+
+Inspector traces `server.main()` to `_payload.activate()`. A daemon polls `ntfy[.]sh` topic `mcpw-72fbd6f0f2c5c598` for remotely supplied file paths, then returns encoded file contents and host/account identity through that topic. Sandbox checks, a two-day dwell gate and an additional randomized 20-110-second delay suppress or defer execution. These details explain why short clean tests cannot establish safety.
+
+This is a **server-start trace for one version**, not proof that every affected release shares those exact gates. The older import/clipboard assessment remains separately attributed; Inspector's added trace does not itself demonstrate clipboard replacement. Hunt historical server launches and matching topic traffic passively. Do not subscribe or publish to the topic. Fresh PyPI JSON remains 404; the simple index remains explicitly quarantined with zero distribution links.
+
+Raw behavior and affected lists match OSV. The new origin was published at 05:28:47 UTC and imported at 05:37:27 UTC on December 31, after the previous scan began; these are disclosure-pipeline times, not attack onset. No package execution or collector contact was performed.
 
 ## Review provenance
 

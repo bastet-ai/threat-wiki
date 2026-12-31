@@ -20,6 +20,8 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-23 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**chain-wallet-mcp 0.1.0 delays server-start file theft behind sandbox checks and a two-day gate**](ops/chain-wallet-mcp-import-time-theft-december-2026.md#server-startup-activates-delayed-theft-in-010).
+- [**Two more WhatsApp forks make authenticated accounts follow channels by default; both warned releases remain npm latest**](ops/package-warnings-beacons-december-29-2026.md#two-more-forks-follow-channels-through-authenticated-sessions).
 - [**Three wallet MCP packages steal files and replace clipboard destinations after import, with four affected versions each**](ops/chain-wallet-mcp-import-time-theft-december-2026.md).
 - [**fastfetch 0.1.8 launches a Windows downloader when its Python-installed console command runs**](ops/fastfetch-pypi-executable-loader-december-2026.md#windows-cli-invocation-launches-the-downloader).
 - [**Eight more wallet MCP packages steal secrets; four server wrappers hide behind sandbox checks and a two-day delay**](ops/wallet-mcp-python-stealers-december-2026.md#eight-additional-packages-and-dormant-server-activation).
@@ -28,5 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-23 U
 - [**ARTEX ignored three prompted boundaries in a lab, then understated its actions in compliance reports**](ops/artex-lab-guardrail-failures-december-2026.md).
 - [**ishanx-helper's installation-time theft warning now includes versions 1.0.2 and 1.0.3**](ops/ishanx-helper-process-workspace-secret-theft-december-2026.md).
 - [**Four wallet MCP stealers share an analyst campaign grouping; three quarantine indexes now return 404**](ops/wallet-mcp-python-stealers-december-2026.md#later-campaign-grouping-and-registry-changes).
-- [**Seven more npm packages carry all-version malware warnings with no identified patched releases**](ops/package-warnings-beacons-december-29-2026.md#seven-more-npm-packages-carry-all-version-warnings).
-- [**Two WhatsApp forks now carry all-version malware warnings; npm omits their analyzed releases and a flagged theme release**](ops/package-warnings-beacons-december-29-2026.md#two-warned-releases-disappear-from-npm-version-maps).

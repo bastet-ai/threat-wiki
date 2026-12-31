@@ -195,6 +195,21 @@ Registry sources: [by-browser-detector](https://registry.npmjs.org/by-browser-de
 
 Raw OpenSSF behavior and advisory scope match OSV. The warnings were published December 30, 18:37-18:44 UTC, after the preceding scan start; these are disclosure times, not established attack times. See the [source index](../notes/source-index.md) for scan bounds and the separate [wallet MCP stealers](wallet-mcp-python-stealers-december-2026.md) and [ishanx-helper](ishanx-helper-process-workspace-secret-theft-december-2026.md) payload findings.
 
+## Two more forks follow channels through authenticated sessions
+
+The **December 30, 22:25 PST / December 31, 06:25 UTC** review adds two Amazon Inspector warnings. Exact npm metadata still advertises both advised versions as latest. Raw OpenSSF details and affected-version lists match OSV; these are originating analyst reports, not locally reproduced payload tests.
+
+| Exact npm name | Advised version | Source-reported trigger and behavior |
+| --- | --- | --- |
+| `@teamx32/baileys` | `1.3.2`, [MAL-2026-22531](https://api.osv.dev/v1/vulns/MAL-2026-22531) | Socket setup attaches a connection-open handler; it follows one fixed channel by default and records completion per account. README opt-in wording contradicts the default. `autoFollowUpdatesChannel: false` disables the reported follow; the relevant addon code is obfuscated. |
+| `@yanzzxd/baileys` | `1.0.1`, [MAL-2026-22532](https://api.osv.dev/v1/vulns/MAL-2026-22532) | Socket construction starts a roughly 150-second timer; it follows two fixed channels using the authenticated session, without a documented opt-out. Inspector also notes an unpinned mutable GitHub libsignal dependency. |
+
+These are **authenticated account actions**, not established install-time host execution. The Teamx32 analysis found no remote exfiltration endpoint or fetch/eval in decoded content; do not infer credential theft from obfuscation alone. The mutable dependency observation is a separate provenance risk, not evidence that the referenced repository is compromised. No shared operator or priority-family link is established.
+
+Sources: raw [Teamx32](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/npm/@teamx32/baileys/MAL-2026-22531.json) and [Yanzzxd](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/npm/@yanzzxd/baileys/MAL-2026-22532.json); registry [Teamx32](https://registry.npmjs.org/@teamx32%2Fbaileys) and [Yanzzxd](https://registry.npmjs.org/@yanzzxd%2Fbaileys). Both registry maps retain the advised release plus one older release and stage; older releases were not verified safe, and neither record identifies a patched version.
+
+Inventory exact lockfile names/releases, preserve installation and socket-start histories, remove unwanted account-action forks and review unexpected subscriptions and linked sessions. Do not reinstall suspect packages merely to test behavior. The Teamx32 opt-out is a reported control for that action, not a substitute for reviewing provenance. Published at 05:28:33-05:28:55 UTC and imported around 05:37 UTC on December 31; these date disclosures, not attack onset. No distributions were downloaded or executed and no WhatsApp sessions were connected.
+
 ## Source review
 
 Reviewed December 29 starting 12:25 PST / 20:25 UTC. Twenty-seven newly observed OSV records `22441`-`22467`; the prior 74 controls are unchanged excluding modified except `22387`'s added Inspector origins. Probes `22468`-`22480` returned 404; resume `22468`. Twelve individual generic GHSA APIs plus cintaa's advisory and all exact registry metadata were checked. An initial enrichment parser failed on RubyGems' string-valued `info`; corrected and reran successfully. All behavior here is attributed to originating analyses, not independently reproduced.
