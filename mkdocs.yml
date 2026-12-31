@@ -7,6 +7,7 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "npm exact-version warnings on December 30": ops/npm-exact-version-warnings-december-30-2026.md
       - "ByteDance MCP filesystem boundary failures": ops/bytedance-mcp-filesystem-boundary-failures-december-2026.md
       - "ARTEX lab guardrail failures": ops/artex-lab-guardrail-failures-december-2026.md
       - "Wallet MCP Python stealers": ops/wallet-mcp-python-stealers-december-2026.md
