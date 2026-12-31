@@ -61,6 +61,15 @@ PaperCut recommends checking every installation, including upgraded ones. Preser
 
 Keep inbound internet access blocked, including via reverse proxies, while upgrading and investigating. Restrict internal reachability to trusted clients. If compromise is suspected, preserve evidence and follow incident response before a coordinated rebuild and restoration from a known-clean pre-compromise backup. Do not wipe a production print server merely because an indicator list exists. Check authentication material and connected services according to the actual exposure.
 
+## December 31 catalog reference correction
+
+The full KEV feed retrieved at the December 31, 08:25 PST / 16:25 UTC review advances to `2026.12.31` but remains at 1882 entries. Comparing complete CVE-keyed rows with the preceding successful capture finds **no additions or removals** and exactly two changed rows, both restricted to the vendor bulletin URL in `notes`:
+
+- `CVE-2026-94182` now points to the [earlier December Release Station bulletin](https://www.papercut.com/kb/Main/security-bulletin-dec-2026/).
+- `CVE-2026-160616` now points to the [December 29 chained-vulnerability bulletin](https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/).
+
+Their deadlines, forensic-triage fields and required actions are unchanged; all other vulnerability rows are identical. This is a catalog-reference correction, not a new exploitation report or a reason to change the upgrade and station-hardening guidance above. The bulletin bodies were previously reviewed; this follow-up verifies the catalog delta, not a fresh revalidation of every vendor instruction.
+
 ## Review limits
 
 Public sources only. The full KEV comparison, two PaperCut bulletins and Broadcom response matrix were checked directly. Trellix firmware remains unverified because vendor retrieval failed. No exploit requests, credential tests, private logs, package distributions or reported attacker infrastructure were accessed. This review does not identify a common actor or establish new Shai-Hulud, Mini Shai-Hulud or TeamPCP activity. Wider source coverage and limitations are recorded in the [source index](../notes/source-index.md).

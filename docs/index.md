@@ -20,6 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-24 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**Four malware campaigns hide configuration behind public blockchain gateways; ledger history cannot identify infected readers**](ops/blockchain-c2-four-campaigns-december-2026.md).
 - [**litespan 2.4.7 hides a native remote-code dropper; PyPI now explicitly quarantines it**](ops/litespan-native-remote-code-dropper-december-2026.md).
 - [**ankitx-helper steals files and environment data during installation; both warned releases are quarantined**](ops/ishanx-helper-process-workspace-secret-theft-december-2026.md#ankitx-helper-joins-the-analyst-campaign).
 - [**All 1,934 ByteDance filesystem-server downloads in a pre-fix week had path flaws, StepSecurity reports**](ops/bytedance-mcp-filesystem-boundary-failures-december-2026.md#affected-version-downloads-before-the-network-fix).
@@ -29,4 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-24 U
 - [**hbhelper's hidden-relay warning now includes 0.3.6, still advertised as PyPI latest**](ops/package-relays-beacons-channel-follows-december-28-2026.md#hbhelper-warning-expands-to-036).
 - [**chain-wallet-mcp 0.1.0 delays server-start file theft behind sandbox checks and a two-day gate**](ops/chain-wallet-mcp-import-time-theft-december-2026.md#server-startup-activates-delayed-theft-in-010).
 - [**Two more WhatsApp forks make authenticated accounts follow channels by default; both warned releases remain npm latest**](ops/package-warnings-beacons-december-29-2026.md#two-more-forks-follow-channels-through-authenticated-sessions).
-- [**Three wallet MCP packages steal files and replace clipboard destinations after import, with four affected versions each**](ops/chain-wallet-mcp-import-time-theft-december-2026.md).
