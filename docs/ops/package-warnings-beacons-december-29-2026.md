@@ -36,6 +36,14 @@ Amazon Inspector reports the following behavior. Registry availability is indepe
 
 The Pasqua record distinguishes configurable webhook alerts from an author-controlled collector: the alerts are not wired into the socket composition root. The Minato record calls its upstream version check benign. Do not recast these distinctions as credential theft or host implants. Remove forced account-action forks, review affected sessions/subscriptions and replace with verified upstream functionality.
 
+### Pasqua warning expands to 2.1.3
+
+The December 31, 02:25 PST review of [MAL-2026-22456](https://api.osv.dev/v1/vulns/MAL-2026-22456) adds `@pasqua-dev/baileys@2.1.3` alongside `2.1.1`. The [raw OpenSSF record](https://github.com/ossf/malicious-packages/blob/main/osv/malicious/npm/@pasqua-dev/baileys/MAL-2026-22456.json) agrees on both exact versions and the unchanged Inspector description: first authenticated connection follows two fixed newsletters with no disabling option. The separate configurable webhook layer is still not wired into the socket composition root; this is not evidence of credential theft or install-time host execution.
+
+Fresh [npm metadata](https://registry.npmjs.org/%40pasqua-dev%2Fbaileys) retains both advised versions and advertises `2.1.3` as latest. **Upgrading from 2.1.1 to the advertised 2.1.3 does not leave the warned scope.** Preserve lockfiles and first-connection/session history, replace the fork with verified functionality, and review unwanted subscriptions. Other advertised versions are untested, not identified fixes. No distributions were downloaded or executed.
+
+npm dates `2.1.3` to December 31 at 09:02:42 UTC; Inspector's new origin is published at 09:26:23 UTC and imported at 09:36:48 UTC, after the preceding 08:25 UTC scan began. These are release/disclosure observations, not evidence of a newly timed compromise or a common actor.
+
 ### cintaa analysis reaches two newer releases
 
 [MAL-2026-22387](https://api.osv.dev/v1/vulns/MAL-2026-22387) now adds Amazon Inspector origins for `cintaa-baileys` `3.5.0` and `3.5.2`. Those versions were already named by the broader GitHub warning; this adds behavioral-source coverage rather than a newly expanded overall affected-version list. The reported connection-open channel follow and lack of opt-out remain unchanged. Fresh npm metadata still advertises stage/security entries only. See the [preceding fork-warning review](package-relays-beacons-channel-follows-december-28-2026.md#december-29-fork-warnings-and-registry-removals).
