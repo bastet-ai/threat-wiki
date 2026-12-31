@@ -1,0 +1,26 @@
+# litespan hides a native remote-code dropper
+
+kam193 reports that PyPI `litespan@2.4.7` contains a native module hiding a dropper that executes remote code. The endpoint returned only a placeholder during the analyst's examination, so the report does not identify an operational second stage or demonstrate a victim compromise. At the December 31, 2026, 06:25 PST review, PyPI explicitly quarantines the project and exposes no distribution links.
+
+## Exact scope and evidence limits
+
+[OSV MAL-2026-22538](https://api.osv.dev/v1/vulns/MAL-2026-22538), the independently retrieved [raw OpenSSF record](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/pypi/litespan/MAL-2026-22538.json), and the [analyst package page](https://bad-packages.kam193.eu/pypi/package/litespan) name exactly **2.4.7**. Raw OpenSSF and OSV descriptions and affected-version lists agree. The analyst groups it as `2026-12-litespan` and describes native-extension remote-script execution.
+
+The record supplies `hxxps://api.npoint[.]io/2394a3b60550b7d889a5` as a source-reported indicator. This wiki did not contact it. A shared public JSON service is not itself evidence that every use of that service is malicious. The analyst's placeholder observation is point-in-time evidence, not assurance that the destination always served harmless content.
+
+The available description does **not** establish whether installation, import, or a particular exported function activates the native module. It does not name a final malware family, persistence mechanism, stolen data, victim count or operator. Do not infer Shai-Hulud, Mini Shai-Hulud or TeamPCP attribution from supply-chain delivery alone. No patched release is identified or tested.
+
+## Registry observation
+
+The exact [PyPI JSON endpoint](https://pypi.org/pypi/litespan/json) returns 404. The [simple index](https://pypi.org/simple/litespan/) returns 200 with `pypi:project-status` set to `quarantined` and zero distribution links. Quarantine limits current registry delivery; it does not remove cached artifacts or undo past execution.
+
+## Passive triage and containment
+
+- Search preserved dependency inventories, lockfiles, build logs and caches for the exact project and version. Do not install or import it to test exposure.
+- Correlate existing Python/native-module execution telemetry with requests to the **exact indicator path**, rather than treating all npoint.io traffic as malicious.
+- Preserve cached artifacts and endpoint/network timelines. If execution is suspected, isolate the workload, assess accessible credentials and files, and rotate exposed credentials from a clean environment.
+- Review native dependencies and keep package builds and runtime identities away from unrelated secrets. File type and native compilation do not establish trust.
+
+## Review scope
+
+Source publication is December 31, 12:57 UTC; OpenSSF origin import is about 13:37 UTC. Both follow the preceding scan's 12:25 UTC start, but neither is a demonstrated attack-start timestamp. Public advisory and registry metadata only: no distributions downloaded or executed, sandbox samples retrieved, credentials tested, protected data accessed or reported delivery infrastructure contacted. Wider scan evidence is recorded in the [source index](../notes/source-index.md).

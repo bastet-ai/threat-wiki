@@ -8,6 +8,12 @@ Amazon Inspector reports that the PyPI package `ishanx-helper` executes a secret
 
 The reported trigger is a top-level `run()` in `setup.py` during sdist build on a plain pip installation. An unsuccessful build can still have executed earlier top-level code. This is not a verified import-time trigger, and it does not demonstrate that installing a prebuilt wheel executes `setup.py`.
 
+## ankitx-helper joins the analyst campaign
+
+At the December 31, 2026, 06:25 PST review, [MAL-2026-22537](https://api.osv.dev/v1/vulns/MAL-2026-22537) names **ankitx-helper 1.0.0 and 1.0.1**. The independently retrieved [raw OpenSSF record](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/pypi/ankitx-helper/MAL-2026-22537.json) matches OSV's description and exact versions; the [analyst package page](https://bad-packages.kam193.eu/pypi/package/ankitx-helper) groups it as `2026-12-ishanx-helper` and reports installation-time file, environment and credential theft, a `setup.py` install override, and Telegram-bot use. This is analyst campaign grouping, not independently established common ownership or priority-family attribution. Do not transfer Inspector's exact procfs routine, archive filename, hashes or collector chat ID to ankitx-helper without package-specific evidence.
+
+Fresh [ankitx-helper JSON metadata](https://pypi.org/pypi/ankitx-helper/json) returns 404, while its [simple index](https://pypi.org/simple/ankitx-helper/) explicitly says `quarantined` and has no distribution links. Add the two exact releases to historical build/cache hunts and preserve evidence without installing or importing them. The original ishanx-helper JSON/simple endpoints still both return 404; its latest OSV change adds origin metadata, not new behavior or affected versions. Source publication for ankitx-helper is December 31, 12:41 UTC and origin import about 13:10 UTC, after the preceding scan's start, not established attack onset.
+
 ## Reported collection and delivery
 
 - Reads `/proc/*/environ` and `/proc/*/cmdline`, matching Telegram-style tokens and secret-related terms, including TOKEN, SECRET, PASS, OWNER, ADMIN, KEY, DB, MONGO, DATABASE and WORKER. Actual cross-process visibility depends on operating-system permissions and procfs restrictions.
