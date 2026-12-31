@@ -34,6 +34,19 @@ StepSecurity attributes published exploitation reports to **CVE-2026-81735**, no
 
 The report also warns that dependency-audit results can miss these package-level flaws: the two retrieved GitHub advisories expose empty package-vulnerability arrays. StepSecurity observed a forced audit fix downgrade to 1.1.10 that cleared dependency warnings while retaining the escapes. Do not equate a clean audit with a repaired boundary, and do not apply forced downgrades blindly.
 
+## Affected-version downloads before the network fix
+
+StepSecurity's report, refreshed and retrieved on **December 31, 2026**, adds a version-level npm download measurement for **December 23 through 29**, the seven days before the December 30 network-default release:
+
+| ByteDance server | Total downloads | Downloads with the network flaw | Downloads with filesystem path flaws |
+| --- | ---: | ---: | ---: |
+| `@agent-infra/mcp-server-commands` | 1,888 | 1,189 (63%) | Not applicable |
+| `@agent-infra/mcp-server-filesystem` | 1,934 | 1,144 (59%) | 1,934 (100%) |
+
+The report's network column covers **1.2.0 through 1.2.29, including prereleases**, whose pinned shared-library releases default to all network interfaces. It reports that approximately **45%** of the combined downloads occurred on December 29, after Pluto's disclosure on December 28. These are **source-reported download counts, not unique users, running servers, Internet exposure or successful exploitation**. Mirrors, scanners and automated builds contribute to the totals; this wiki did not independently reproduce the historical per-version measurement.
+
+The useful defensive distinction is unchanged: a network-default update does not repair filesystem path authorization. Inventory the configured MCP server **and** cached/resolved npm copies, including `npx` caches outside project dependencies. Recheck both after replacement, rather than using downloads or a clean dependency audit as a host-exposure verdict.
+
 ## Review limits
 
-Reviewed December 30, 2026, 14:25 PST run. Primary report, two individual advisories, npm metadata, maintainer source, PR and archive status were retrieved successfully. The DNS-rebinding advisory API returned 404. No packages installed, exploits executed, secret files read, external targets scanned or reported attacker infrastructure contacted. No Shai-Hulud, Mini Shai-Hulud or TeamPCP attribution is established. Wider source coverage is recorded in the [source index](../notes/source-index.md).
+Initial review December 30, 2026, 14:25 PST; download-measurement follow-up December 31, 04:25 PST. The refreshed primary report adds the historical download table and inventory guidance; this is report enrichment, not a newly timed attack. Primary report, two individual advisories, npm metadata, maintainer source, PR and archive status were retrieved successfully. The DNS-rebinding advisory API returned 404. No packages installed, exploits executed, secret files read, external targets scanned or reported attacker infrastructure contacted. No Shai-Hulud, Mini Shai-Hulud or TeamPCP attribution is established. Wider source coverage is recorded in the [source index](../notes/source-index.md).
