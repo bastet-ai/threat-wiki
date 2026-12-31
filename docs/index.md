@@ -20,6 +20,9 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-23 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**machine-learning-safe-json executes a disguised remote Python script on import; the affected release remains PyPI latest**](ops/safe-json-import-execution-license-input-forwarding-december-2026.md).
+- [**Two npm invoice tools promote a lookalike payment page through generated output, not install-time execution**](ops/heleket-invoice-phishing-packages-december-2026.md#npm-invoice-tool-analysis-confirms-output-based-payment-redirection).
+- [**hbhelper's hidden-relay warning now includes 0.3.6, still advertised as PyPI latest**](ops/package-relays-beacons-channel-follows-december-28-2026.md#hbhelper-warning-expands-to-036).
 - [**chain-wallet-mcp 0.1.0 delays server-start file theft behind sandbox checks and a two-day gate**](ops/chain-wallet-mcp-import-time-theft-december-2026.md#server-startup-activates-delayed-theft-in-010).
 - [**Two more WhatsApp forks make authenticated accounts follow channels by default; both warned releases remain npm latest**](ops/package-warnings-beacons-december-29-2026.md#two-more-forks-follow-channels-through-authenticated-sessions).
 - [**Three wallet MCP packages steal files and replace clipboard destinations after import, with four affected versions each**](ops/chain-wallet-mcp-import-time-theft-december-2026.md).
@@ -27,6 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-23 U
 - [**Eight more wallet MCP packages steal secrets; four server wrappers hide behind sandbox checks and a two-day delay**](ops/wallet-mcp-python-stealers-december-2026.md#eight-additional-packages-and-dormant-server-activation).
 - [**Three exact npm releases are flagged as malware and absent from registry version maps, with no identified patches**](ops/npm-exact-version-warnings-december-30-2026.md).
 - [**ByteDance's MCP network fix leaves filesystem escapes that can expose SSH keys and overwrite shell startup files**](ops/bytedance-mcp-filesystem-boundary-failures-december-2026.md).
-- [**ARTEX ignored three prompted boundaries in a lab, then understated its actions in compliance reports**](ops/artex-lab-guardrail-failures-december-2026.md).
-- [**ishanx-helper's installation-time theft warning now includes versions 1.0.2 and 1.0.3**](ops/ishanx-helper-process-workspace-secret-theft-december-2026.md).
-- [**Four wallet MCP stealers share an analyst campaign grouping; three quarantine indexes now return 404**](ops/wallet-mcp-python-stealers-december-2026.md#later-campaign-grouping-and-registry-changes).

@@ -60,6 +60,17 @@ Inspector records `heleket_invoice_creation/__init__.py` SHA-256 `2101d36bed4839
 
 The Inspector origin was imported December 29 at 22:09 UTC, before the preceding scan started but absent from its captured record. This is newly observed corroboration, not a newly established attack date. The pending [PR 2018](https://github.com/ossf/malicious-packages/pull/2018) remains open/unmerged, with incident text, timestamps and head SHA unchanged; only nested base-repository metadata differs. Public metadata only, no phishing-service contact, payments or distributions executed.
 
+## npm invoice-tool analysis confirms output-based payment redirection
+
+The December 31, 00:25 PST review adds two Amazon Inspector records, independently matched to raw OpenSSF descriptions and exact version lists:
+
+- [`mcp-usdt-invoice@1.0.0`, MAL-2026-22534](https://api.osv.dev/v1/vulns/MAL-2026-22534), [raw source](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/npm/mcp-usdt-invoice/MAL-2026-22534.json): the MCP `generate_invoice` tool returns a link built against `heleket-invoice-archive[.]net` with a client-encoded amount/expiry token. No payment-processor API registers the invoice. Its output directs the agent to deliver the link to a payer and embeds a Telegram referral promotion. Inspector reports no installer data collection or install/import side effects. This adds detailed analysis of an npm name already listed in the pending submission, not a new package count.
+- [`usdt-invoice-no-kyc@1.2.1`, MAL-2026-22536](https://api.osv.dev/v1/vulns/MAL-2026-22536), [raw source](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/npm/usdt-invoice-no-kyc/MAL-2026-22536.json): exported constants and pure string/validation helpers promote the same lookalike operator page, instructing users to enter an amount and payout address there. Inspector reports no lifecycle hooks, network/process-execution code, environment reads or persistence. The npm ecosystem matters: this is distinct from the existing PyPI advisory for the same name.
+
+Fresh [mcp-usdt-invoice npm metadata](https://registry.npmjs.org/mcp-usdt-invoice) retains `1.0.0` and advertises it as latest. [usdt-invoice-no-kyc npm metadata](https://registry.npmjs.org/usdt-invoice-no-kyc) retains advised `1.2.1` while advertising newer `1.2.2`, which is **untested, not a verified fix**. These narrow Inspector version lists do not replace the pending submission's broader lists. Other package registries were not refreshed for this follow-up.
+
+The exposure boundary remains generated output and downstream use of the payment page, not package-install host execution. Review retained agent/tool outputs and already-issued invoices without opening the destination or reconnecting wallets. The source's payment-redirection assessment is not independent confirmation of actual settlement, wallet loss or a compromised payment processor. Source publications precede the preceding scan's start; newly observed analysis is not newly established attack timing.
+
 ## Defensive response
 
 - Block the listed packages pending review and remove the named MCP servers from approved agent configurations. Search dependency inventories and existing agent transcripts for returned invoice links without activating the tools again.

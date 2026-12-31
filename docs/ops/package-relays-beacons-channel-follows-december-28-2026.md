@@ -16,6 +16,10 @@ Defenders should preserve lockfiles, cached wheels and process/network records; 
 
 At the December 30, 18:25 PST review, [raw OpenSSF MAL-2026-22389](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/pypi/hbhelper/MAL-2026-22389.json) adds kam193's hidden-proxy assessment and campaign label `2026-12-hbhelper`. The [analyst package page](https://bad-packages.kam193.eu/pypi/package/hbhelper) was also retrieved. This corroborates undisclosed connection relaying during library use; the seven affected versions and Inspector's detailed behavior are unchanged. It does not establish an install/import hook or a newly timed attack. Fresh PyPI JSON still advertises all seven releases and latest `0.3.5`; the simple index remains active, not quarantined. No distributions were retrieved or executed.
 
+### hbhelper warning expands to 0.3.6
+
+At the December 31, 00:25 PST review, [raw OpenSSF MAL-2026-22389](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/pypi/hbhelper/MAL-2026-22389.json) and [OSV](https://api.osv.dev/v1/vulns/MAL-2026-22389) add **`0.3.6`** to the seven previously listed versions. The descriptions are unchanged: this expands the advised version scope, not the established trigger or payload behavior. Fresh [PyPI JSON](https://pypi.org/pypi/hbhelper/json) advertises all eight advised releases and latest `0.3.6`; no fixed release is identified. Include `0.3.6` in historical dependency and relay-start-call hunts. Metadata availability is not an execution test; no new simple-index claim is made in this follow-up.
+
 ## ya-dlsc0rd RAT warning has limited behavioral detail
 
 [kam193's MAL-2026-22382](https://api.osv.dev/v1/vulns/MAL-2026-22382) names `ya-dlsc0rd@0.1.0`, reporting obfuscated code acting as a RAT, generic exfiltration and campaign label `2026-12-ya-dlsc0rd`. The record does not specify a trigger, destination or persistence mechanism. Preserve that uncertainty rather than inferring install-time execution, Discord credential theft or an operator identity from the name.
