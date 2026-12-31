@@ -20,6 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-24 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**squirrel-signaling exposes an unauthenticated command endpoint, an analyst reports; both warned releases remain on PyPI**](ops/squirrel-signaling-unauthenticated-command-endpoint-december-2026.md).
 - [**HaloPSA authentication bypass is exploited on unpatched self-hosted systems; patching does not remove earlier compromise**](ops/halopsa-authentication-bypass-halo2shell-december-2026.md).
 - [**ankitx-helper scans process secrets and archives workspace files before setup completes, Inspector reports**](ops/ishanx-helper-process-workspace-secret-theft-december-2026.md#ankitx-helper-process-scanning-corroborated).
 - [**Four malware campaigns hide configuration behind public blockchain gateways; ledger history cannot identify infected readers**](ops/blockchain-c2-four-campaigns-december-2026.md).
@@ -29,4 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-24 U
 - [**Pasqua's forced WhatsApp channel-follow warning now includes 2.1.3, still advertised as npm latest**](ops/package-warnings-beacons-december-29-2026.md#pasqua-warning-expands-to-213).
 - [**machine-learning-safe-json executes a disguised remote Python script on import; the affected release remains PyPI latest**](ops/safe-json-import-execution-license-input-forwarding-december-2026.md).
 - [**Two npm invoice tools promote a lookalike payment page through generated output, not install-time execution**](ops/heleket-invoice-phishing-packages-december-2026.md#npm-invoice-tool-analysis-confirms-output-based-payment-redirection).
-- [**hbhelper's hidden-relay warning now includes 0.3.6, still advertised as PyPI latest**](ops/package-relays-beacons-channel-follows-december-28-2026.md#hbhelper-warning-expands-to-036).
