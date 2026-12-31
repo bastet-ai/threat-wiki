@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>Eight more wallet MCP stealers include dormant server-start payloads</title>
+<link>https://threat.wiki/ops/wallet-mcp-python-stealers-december-2026/#eight-additional-packages-and-dormant-server-activation</link>
+<description>Eight additional exact PyPI names expand the analyst campaign to twelve. Four 0.3.0 wrappers activate secret theft, clipboard substitution and persistence at server startup behind sandbox checks and a roughly two-day gate; four 0.2.0 records give broader installation/import findings. All eight new names are explicitly quarantined. Includes exact scope, separate collector topics, historical exposure response and attribution limits.</description>
+<pubDate>Thu, 31 Dec 2026 02:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/wallet-mcp-python-stealers-december-2026/#eight-additional-packages-and-dormant-server-activation</guid>
+</item>
+<item>
 <title>Three exact npm releases are flagged as malware and absent from version maps</title>
 <link>https://threat.wiki/ops/npm-exact-version-warnings-december-30-2026/</link>
 <description>GitHub flags supermap-plugin 1.1.4 and 1.1.5 and dsh-codex-style-computer-use 2.2.6. npm omits the releases but retains historical publication timestamps. No patched version or payload analysis is supplied. Includes exact-version historical exposure triage and attribution limits.</description>

@@ -20,6 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-23 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**Eight more wallet MCP packages steal secrets; four server wrappers hide behind sandbox checks and a two-day delay**](ops/wallet-mcp-python-stealers-december-2026.md#eight-additional-packages-and-dormant-server-activation).
 - [**Three exact npm releases are flagged as malware and absent from registry version maps, with no identified patches**](ops/npm-exact-version-warnings-december-30-2026.md).
 - [**ByteDance's MCP network fix leaves filesystem escapes that can expose SSH keys and overwrite shell startup files**](ops/bytedance-mcp-filesystem-boundary-failures-december-2026.md).
 - [**ARTEX ignored three prompted boundaries in a lab, then understated its actions in compliance reports**](ops/artex-lab-guardrail-failures-december-2026.md).
@@ -29,4 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-23 U
 - [**Two WhatsApp forks now carry all-version malware warnings; npm omits their analyzed releases and a flagged theme release**](ops/package-warnings-beacons-december-29-2026.md#two-warned-releases-disappear-from-npm-version-maps).
 - [**Exploited PaperCut chains require new updates and station hardening; Trellix and vCenter flaws also need urgent triage**](ops/cisa-kev-december-30-2026-trellix-vcenter-papercut.md).
 - [**neofetch 0.1.8 shares the Python executable-loader campaign; both PyPI endpoints now return 404**](ops/fastfetch-pypi-executable-loader-december-2026.md#neofetch-shares-the-executable-loader-campaign).
-- [**Four helper packages carry all-version npm malware warnings without identified patched releases**](ops/package-warnings-beacons-december-29-2026.md#four-helper-names-carry-all-version-npm-warnings).

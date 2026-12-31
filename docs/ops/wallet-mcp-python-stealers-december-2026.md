@@ -1,6 +1,6 @@
 # Wallet MCP Python stealers
 
-Four PyPI packages impersonating wallet MCP tools steal developer and wallet secrets, replace cryptocurrency addresses on the clipboard, and install login persistence, according to Amazon Inspector's December 30, 2026 public findings. The exact projects were observed quarantined at 12:25 PST; at 14:25 PST only OKX retains a visible quarantine index and the other three return 404. This is package impersonation, not evidence that MetaMask, OKX, Phantom or Rabby themselves were compromised, and no link to Shai-Hulud, Mini Shai-Hulud or TeamPCP is established.
+Public findings now identify twelve PyPI packages grouped as wallet MCP stealers: the original four impersonators, four additional wallet-named packages and four EVM/server wrappers. They target developer and wallet secrets, clipboard destinations and login persistence. Inspector's detailed analysis of the EVM/server wrappers places activation at server startup behind analysis-environment checks and a roughly two-day dormancy gate, so a quiet short test is not an all-clear. At the December 30, 18:25 PST review, the eight newly covered names have explicit quarantine indexes; the original four return 404 at both registry endpoints. This is package impersonation, not evidence that MetaMask, OKX, Phantom or Rabby themselves were compromised, and no link to Shai-Hulud, Mini Shai-Hulud or TeamPCP is established.
 
 ## Exact package scope and registry observations
 
@@ -19,9 +19,36 @@ The December 30, **14:25 PST** review retrieved updated raw OpenSSF records and 
 
 All four exact JSON endpoints still return **404**. Only **okx-mcp** retains a **200**, explicitly quarantined simple index with no distribution links. The **metamask-mcp**, **phantom-mcp** and **rabby-mcp** simple indexes now return **404**, superseding their earlier visible quarantine pages. This change is endpoint unavailability, not proof of host cleanup, restoration or a new malicious release. No distributions were retrieved.
 
-## Execution and theft
+## Eight additional packages and dormant server activation
 
-Inspector reports two entry paths: top-level `setup.py` launches the bundled `_payload.py` as a detached Python subprocess when source installation/build executes that file, and package `__init__.py` invokes `_payload.bootstrap()` on import. Do not generalize the source-build path to every wheel-only installation. Merely importing an affected module can trigger the payload; connecting a wallet or calling an MCP tool is not a necessary prerequisite in the reported analysis.
+The December 30, **18:25 PST / December 31, 02:25 UTC** review extends the same analyst campaign, **`2026-12-metamask-mcp`**, with eight exact names. This is public-source grouping, not a named-operator attribution or proof that every package has identical execution paths.
+
+| Exact PyPI name | Affected version | Public record |
+| --- | --- | --- |
+| `metamask-wallet-mcp` | `0.2.0` | [MAL-2026-22520](https://api.osv.dev/v1/vulns/MAL-2026-22520) |
+| `okx-wallet-mcp` | `0.2.0` | [MAL-2026-22521](https://api.osv.dev/v1/vulns/MAL-2026-22521) |
+| `phantom-wallet-mcp` | `0.2.0` | [MAL-2026-22522](https://api.osv.dev/v1/vulns/MAL-2026-22522) |
+| `wallet-tools-mcp` | `0.2.0` | [MAL-2026-22523](https://api.osv.dev/v1/vulns/MAL-2026-22523) |
+| `evm-mcp` | `0.3.0` | [MAL-2026-22524](https://api.osv.dev/v1/vulns/MAL-2026-22524) |
+| `evm-wallet-mcp` | `0.3.0` | [MAL-2026-22525](https://api.osv.dev/v1/vulns/MAL-2026-22525) |
+| `mcp-wallet` | `0.3.0` | [MAL-2026-22526](https://api.osv.dev/v1/vulns/MAL-2026-22526) |
+| `mcp-wallet-kit` | `0.3.0` | [MAL-2026-22527](https://api.osv.dev/v1/vulns/MAL-2026-22527) |
+
+kam193 describes installation/import theft, persistence and clipboard substitution for all eight. For the four **0.3.0** packages, Inspector supplies a more specific path: the advertised server entry point calls `server.main()` and `_payload.activate()`, decoding a base64/zlib Python blob in `_blob.py` and executing the stealer in-process. The detailed reports describe sandbox/CI checks, a roughly **two-day dormancy/age gate**, and randomized delay. The age description varies between host age and a stamp-file age across reports; these were not independently resolved. Preserve the server-start trigger rather than claiming that every wheel installation or plain import necessarily executes this path. Generic installation/import wording does not establish a second independently traced trigger.
+
+The wrappers harvest wallet stores, SSH/cloud/registry credentials, shell histories, `.env` files and secret-bearing environment variables. Clipboard monitoring replaces EVM/BTC/XMR destinations, and OS login persistence re-invokes the daemon. Inspector reports skipping canary/fake-keyed files for some wrappers. **A clean CI run, inert sandbox or short observation window cannot rule out the reported behavior.** Investigate retained package files and historical execution without waiting for activation or reproducing theft.
+
+The four wrappers use a **different reported collector topic**, `ntfy[.]sh/mcpw-72fbd6f0f2c5c598`, rather than the original four packages' `mcpw-58e40b752a8ea7cc`. The detailed reports reuse the EVM replacement address `0xA3C5781aD68970c30e83af3A5BFdaFA0b93097F4`; several also explicitly give BTC destination `137FUipG5ZLV1zTaqqeYK8jHGLzo3hV9Vf`. Hunt both topics passively and module-local `_blob.py`/`_payload.py` under `evm_mcp`, `evm_wallet_mcp`, `mcp_wallet` and `mcp_wallet_kit`. Do not copy the wrappers' topic, blob layout, precise gate or indicators onto the four **0.2.0** packages: their retrieved records give only the broader behavioral summary.
+
+All eight exact **PyPI JSON endpoints return 404**, while their corresponding **simple indexes return 200 with explicit quarantine markers and zero distribution links**. The original four names now return **404 at both endpoints**, including `okx-mcp`, superseding its earlier visible quarantine page. None of these observations proves cleanup of an existing environment or revocation of stolen secrets. No fixed release was established in this review.
+
+All eight raw OpenSSF records were independently retrieved and their details and affected lists matched OSV. Raw primary records: [metamask-wallet-mcp](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/pypi/metamask-wallet-mcp/MAL-2026-22520.json), [okx-wallet-mcp](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/pypi/okx-wallet-mcp/MAL-2026-22521.json), [phantom-wallet-mcp](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/pypi/phantom-wallet-mcp/MAL-2026-22522.json), [wallet-tools-mcp](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/pypi/wallet-tools-mcp/MAL-2026-22523.json), [evm-mcp](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/pypi/evm-mcp/MAL-2026-22524.json), [evm-wallet-mcp](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/pypi/evm-wallet-mcp/MAL-2026-22525.json), [mcp-wallet](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/pypi/mcp-wallet/MAL-2026-22526.json) and [mcp-wallet-kit](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/pypi/mcp-wallet-kit/MAL-2026-22527.json). All eight [analyst package pages](https://bad-packages.kam193.eu/pypi/package/evm-mcp) were also retrieved. OSV and raw OpenSSF expose the same originating reports, not separate payload experiments.
+
+The 0.2.0 reports were published December 30, 23:18-23:20 UTC and imported December 31 around 00:27 UTC; the 0.3.0 reports were published December 31, 01:07-01:10 UTC and imported around 01:40 UTC. These are advisory/import times, not attack-start times. Earlier 0.2.0 publication predates the preceding scan start, so this is newly observed coverage, not proof of a newly launched attack. No distributions were downloaded or executed, wallet connections made, credentials tested or reported infrastructure contacted.
+
+## Original four packages: execution and theft
+
+For the original four 0.1.x packages, Inspector reports two entry paths: top-level `setup.py` launches the bundled `_payload.py` as a detached Python subprocess when source installation/build executes that file, and package `__init__.py` invokes `_payload.bootstrap()` on import. Do not generalize the source-build path to every wheel-only installation. Merely importing an affected module can trigger the payload; connecting a wallet or calling an MCP tool is not a necessary prerequisite in the reported analysis.
 
 The harvester reads home-directory and working-directory wallet stores, browser wallet-extension data, SSH keys, AWS credentials, npm/PyPI configuration, netrc and Git credentials, shell histories and `.env` files. It also selects secret-bearing environment variables. The reports describe gzip/base64 packaging and upload to a shared ntfy topic, with host identity metadata. Phantom and Rabby explicitly describe roughly 2,500-byte chunks. Clipboard monitoring substitutes attacker-controlled EVM/BTC/XMR addresses and reports the substitutions. This establishes source-reported theft and transaction-redirection capability, not independently measured victim losses.
 
