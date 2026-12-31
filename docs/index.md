@@ -20,6 +20,8 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-24 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**HaloPSA authentication bypass is exploited on unpatched self-hosted systems; patching does not remove earlier compromise**](ops/halopsa-authentication-bypass-halo2shell-december-2026.md).
+- [**ankitx-helper scans process secrets and archives workspace files before setup completes, Inspector reports**](ops/ishanx-helper-process-workspace-secret-theft-december-2026.md#ankitx-helper-process-scanning-corroborated).
 - [**Four malware campaigns hide configuration behind public blockchain gateways; ledger history cannot identify infected readers**](ops/blockchain-c2-four-campaigns-december-2026.md).
 - [**litespan 2.4.7 hides a native remote-code dropper; PyPI now explicitly quarantines it**](ops/litespan-native-remote-code-dropper-december-2026.md).
 - [**ankitx-helper steals files and environment data during installation; both warned releases are quarantined**](ops/ishanx-helper-process-workspace-secret-theft-december-2026.md#ankitx-helper-joins-the-analyst-campaign).
@@ -28,5 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-24 U
 - [**machine-learning-safe-json executes a disguised remote Python script on import; the affected release remains PyPI latest**](ops/safe-json-import-execution-license-input-forwarding-december-2026.md).
 - [**Two npm invoice tools promote a lookalike payment page through generated output, not install-time execution**](ops/heleket-invoice-phishing-packages-december-2026.md#npm-invoice-tool-analysis-confirms-output-based-payment-redirection).
 - [**hbhelper's hidden-relay warning now includes 0.3.6, still advertised as PyPI latest**](ops/package-relays-beacons-channel-follows-december-28-2026.md#hbhelper-warning-expands-to-036).
-- [**chain-wallet-mcp 0.1.0 delays server-start file theft behind sandbox checks and a two-day gate**](ops/chain-wallet-mcp-import-time-theft-december-2026.md#server-startup-activates-delayed-theft-in-010).
-- [**Two more WhatsApp forks make authenticated accounts follow channels by default; both warned releases remain npm latest**](ops/package-warnings-beacons-december-29-2026.md#two-more-forks-follow-channels-through-authenticated-sessions).

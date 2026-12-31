@@ -7,6 +7,7 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "HaloPSA authentication bypass and Halo2Shell exploitation": ops/halopsa-authentication-bypass-halo2shell-december-2026.md
       - "Blockchain C2 hunting across four campaigns": ops/blockchain-c2-four-campaigns-december-2026.md
       - "litespan native remote-code dropper": ops/litespan-native-remote-code-dropper-december-2026.md
       - "Safe JSON import execution and license input forwarding": ops/safe-json-import-execution-license-input-forwarding-december-2026.md

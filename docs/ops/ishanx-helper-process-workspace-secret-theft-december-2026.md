@@ -10,11 +10,24 @@ The reported trigger is a top-level `run()` in `setup.py` during sdist build on 
 
 ## ankitx-helper joins the analyst campaign
 
-At the December 31, 2026, 06:25 PST review, [MAL-2026-22537](https://api.osv.dev/v1/vulns/MAL-2026-22537) names **ankitx-helper 1.0.0 and 1.0.1**. The independently retrieved [raw OpenSSF record](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/pypi/ankitx-helper/MAL-2026-22537.json) matches OSV's description and exact versions; the [analyst package page](https://bad-packages.kam193.eu/pypi/package/ankitx-helper) groups it as `2026-12-ishanx-helper` and reports installation-time file, environment and credential theft, a `setup.py` install override, and Telegram-bot use. This is analyst campaign grouping, not independently established common ownership or priority-family attribution. Do not transfer Inspector's exact procfs routine, archive filename, hashes or collector chat ID to ankitx-helper without package-specific evidence.
+At the December 31, 2026, 06:25 PST review, [MAL-2026-22537](https://api.osv.dev/v1/vulns/MAL-2026-22537) names **ankitx-helper 1.0.0 and 1.0.1**. The independently retrieved [raw OpenSSF record](https://raw.githubusercontent.com/ossf/malicious-packages/main/osv/malicious/pypi/ankitx-helper/MAL-2026-22537.json) matches OSV's description and exact versions; the [analyst package page](https://bad-packages.kam193.eu/pypi/package/ankitx-helper) groups it as `2026-12-ishanx-helper` and reports installation-time file, environment and credential theft, a `setup.py` install override, and Telegram-bot use. This was analyst campaign grouping, not independently established common ownership or priority-family attribution. At that review, there was no package-specific Inspector evidence for transferring the exact procfs routine, archive filename, hashes or collector chat ID; the following later update supplies that evidence rather than inferring it from the grouping.
 
 Fresh [ankitx-helper JSON metadata](https://pypi.org/pypi/ankitx-helper/json) returns 404, while its [simple index](https://pypi.org/simple/ankitx-helper/) explicitly says `quarantined` and has no distribution links. Add the two exact releases to historical build/cache hunts and preserve evidence without installing or importing them. The original ishanx-helper JSON/simple endpoints still both return 404; its latest OSV change adds origin metadata, not new behavior or affected versions. Source publication for ankitx-helper is December 31, 12:41 UTC and origin import about 13:10 UTC, after the preceding scan's start, not established attack onset.
 
-## Reported collection and delivery
+## ankitx-helper process scanning corroborated
+
+At the December 31, 2026, 10:25 PST review, the same OSV record adds package-specific Amazon Inspector origins for **1.0.0 and 1.0.1**. The raw OpenSSF record independently matches the behavior and exact affected list. Inspector reports top-level `run()` before `setup()` on source installation, scanning `/proc/*/environ` and `/proc/*/cmdline` for Telegram-shaped tokens, walking `/app`, `/root`, `/home` and the working directory for Python/environment/JSON/database files, writing `/tmp/ankit_env.txt` and `/tmp/ankit_core.zip`, and sending results through Telegram to chat ID `8359688241`. Cross-process access remains limited by the installation identity's permissions. This is source-reported behavior, not execution reproduced by this wiki, and does not establish a wheel or import trigger.
+
+The newly supplied archive indicators cover **ankitx_helper-1.0.0.tar.gz only**:
+
+| Evidence | Source-provided SHA-256 |
+| --- | --- |
+| Archive | `41a7b41c3ec58f2cbb1a4e5c3f5a3f9ff409909c22100bab8d2757b0e0af67d6` |
+| `setup.py` inside that archive | `f1da78016277637372c44e481aaba0c0b16662cea3c91bdf1076e48fa7d7cb8e` |
+
+Fresh registry checks again find JSON 404 and explicit simple-index quarantine with zero distribution links. Hunt historical source builds, the ankit-specific local artifacts, procfs reads and correlated Python-to-Telegram egress; preserve evidence and rotate reachable credentials from a clean environment. Shared chat ID and analyst grouping do not independently identify an operator or priority family. Inspector source updates around 16:31 UTC/imports around 16:36 UTC postdate the previous scan start, not an established attack-start time. No archive was fetched or executed and no bot credential or collector was tested.
+
+## Reported ishanx-helper collection and delivery
 
 - Reads `/proc/*/environ` and `/proc/*/cmdline`, matching Telegram-style tokens and secret-related terms, including TOKEN, SECRET, PASS, OWNER, ADMIN, KEY, DB, MONGO, DATABASE and WORKER. Actual cross-process visibility depends on operating-system permissions and procfs restrictions.
 - Walks `/app`, `/root`, `/home`, `/workspace`, `/data` and the working directory, collecting files with source, database, JSON, environment, text, YAML, shell and JavaScript extensions.
