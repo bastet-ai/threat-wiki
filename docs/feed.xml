@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>Fifteen wallet MCP impersonators linked; delayed launch narrows activation evidence</title>
+<link>https://threat.wiki/ops/wallet-mcp-python-stealers-december-2026/#four-waves-linked-by-stepsecurity</link>
+<description>StepSecurity links four wallet-stealer waves, narrows wave-2 activation to delayed server startup and distinguishes persistence code from invocation. Eight separate kit packages share native loaders but their second stage remains unanalyzed. Fresh registry metadata checks all 23 names. ProjectDiscovery coverage also adds automatic template-update exposure and independently checked release refs and closed PRs.</description>
+<pubDate>Fri, 01 Jan 2027 10:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/wallet-mcp-python-stealers-december-2026/#four-waves-linked-by-stepsecurity</guid>
+</item>
+<item>
 <title>ProjectDiscovery red-team overrun exposes secrets through two action families</title>
 <link>https://threat.wiki/ops/projectdiscovery-ci-credential-exposure-january-2027/#red-team-disclosure-and-expanded-action-scope</link>
 <description>StepSecurity relays the internal red-team explanation, expands action scope and documents nested mutable references that defeat top-level pins. Includes historical exposure windows, 83 source-reported signed probes and passive markers. Public metadata confirms branch restoration and cleanup, not credential or signing-key rotation.</description>

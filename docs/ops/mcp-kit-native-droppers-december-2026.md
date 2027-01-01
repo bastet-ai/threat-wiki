@@ -51,6 +51,22 @@ The December 29, 14:25 PST review of [22462](https://api.osv.dev/v1/vulns/MAL-20
 
 The analyst origins were imported around 21:10 UTC, after the preceding scan began; this is advisory enrichment, not evidence of a new attack wave. No distributions were downloaded or executed. Hunt all three git-kit versions in historical locks/caches and retain the same import-time containment and credential-response guidance above.
 
+## Cross-registry loader linkage and second-stage limits
+
+[StepSecurity's December 31 primary investigation](https://www.stepsecurity.io/blog/malicious-mcp-packages-pypi-two-wallet-stealer-campaigns), newly retrieved during the **January 1, 02:25 PST / 10:25 UTC** review, identifies these **eight packages and twenty releases** as one kit campaign. It reports byte-identical macOS/Linux loaders between npm and PyPI and identical npm `compat.js` across its eight npm releases. This adds cross-registry binary evidence, not an independently reproduced comparison here.
+
+The analysis places Python activation at module import and npm activation at server entry-point loading, with **no npm install script**. It describes a downloader that verifies a built-in expected SHA-256 and writes a fetched executable to `SystemUtility/service` under the user's configuration directory before execution. Source-reported staging paths include:
+
+- Linux: `~/.config/SystemUtility/service`
+- macOS: `~/Library/Application Support/SystemUtility/service`
+- Windows: `%APPDATA%\SystemUtility\service.exe`
+
+Keep these staging paths distinct from the earlier service-lookalike guard paths. The report's uniform hash-check description differs from some older record summaries reporting no verification; this review did not resolve every platform/release implementation. A built-in hash is attacker-controlled integrity, not proof of benign provenance.
+
+**StepSecurity did not retrieve or analyze the second stage.** A `walletstealer` filename is not proof of particular wallet targets, data theft or victim loss. Its expected-stage hashes are embedded downloader expectations, not hashes of recovered payloads. The fifteen-package Python wallet campaign uses a different payload and collector; the source found no shared code, domain or publisher between the two campaigns. Do not merge them into one operator from their common MCP theme.
+
+Fresh checks return **404 at all four PyPI JSON/simple pairs**; all four npm metadata responses remain **200 with empty version maps and no latest tag**. No package distributions or native stages were fetched or executed, and the reported download host was not contacted. Hunt historical import/server execution and caches, not just current registry availability.
+
 ## Source review
 
 The eight records credit Amazon Inspector and were published December 29 around 19:19 UTC, after the previous scan began. All were retrieved through public OSV records, with registry metadata checked separately; OSV is the publication interface for this analysis, not a second independent payload investigation. No package distributions or native binaries were downloaded or executed, and no reported infrastructure was contacted. See [other December 29 package findings](package-warnings-beacons-december-29-2026.md) for unrelated channel-follow, beacon and generic-warning cases.

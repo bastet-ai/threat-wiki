@@ -20,7 +20,9 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-24 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
-- [**ProjectDiscovery's red-team overrun exposed secrets through two action families; nested mutable references bypass top-level pins**](ops/projectdiscovery-ci-credential-exposure-january-2027.md#red-team-disclosure-and-expanded-action-scope).
+- [**Fifteen wallet MCP impersonators form four linked waves; delayed server launch, not import, activates the reviewed second wave**](ops/wallet-mcp-python-stealers-december-2026.md#four-waves-linked-by-stepsecurity).
+- [**Nuclei automatic template updates could pull the withdrawn probe release without a manual download**](ops/projectdiscovery-ci-credential-exposure-january-2027.md#automatic-updates-widen-historical-template-exposure).
+- [**Eight MCP kit packages share native downloaders across npm and PyPI; the second stage remains unanalyzed**](ops/mcp-kit-native-droppers-december-2026.md#cross-registry-loader-linkage-and-second-stage-limits).
 - [**Rosyn's forced WhatsApp channel-follow warning now includes 0.1.12, still advertised as npm latest**](ops/package-warnings-beacons-december-29-2026.md#rosyn-warning-expands-to-0112).
 - [**squirrel-signaling exposes an unauthenticated command endpoint, an analyst reports; both warned releases remain on PyPI**](ops/squirrel-signaling-unauthenticated-command-endpoint-december-2026.md).
 - [**HaloPSA authentication bypass is exploited on unpatched self-hosted systems; patching does not remove earlier compromise**](ops/halopsa-authentication-bypass-halo2shell-december-2026.md).
@@ -28,5 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-24 U
 - [**Four malware campaigns hide configuration behind public blockchain gateways; ledger history cannot identify infected readers**](ops/blockchain-c2-four-campaigns-december-2026.md).
 - [**litespan 2.4.7 hides a native remote-code dropper; PyPI now explicitly quarantines it**](ops/litespan-native-remote-code-dropper-december-2026.md).
 - [**ankitx-helper steals files and environment data during installation; both warned releases are quarantined**](ops/ishanx-helper-process-workspace-secret-theft-december-2026.md#ankitx-helper-joins-the-analyst-campaign).
-- [**All 1,934 ByteDance filesystem-server downloads in a pre-fix week had path flaws, StepSecurity reports**](ops/bytedance-mcp-filesystem-boundary-failures-december-2026.md#affected-version-downloads-before-the-network-fix).
-- [**Pasqua's forced WhatsApp channel-follow warning now includes 2.1.3, still advertised as npm latest**](ops/package-warnings-beacons-december-29-2026.md#pasqua-warning-expands-to-213).

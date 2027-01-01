@@ -53,6 +53,16 @@ StepSecurity also reports a short-lived `httpx` dev marker and exposure in sever
 
 **Response now:** inventory both action families and their nested callers; revoke or rotate every reusable secret accessible during affected execution, including credentials reachable from code-template hosts. Review audit activity for expired job tokens and cloud sessions. Before owner-approved deletion of secret-bearing logs, retain only restricted incident evidence plus non-secret run IDs, timestamps and resolved revisions. Quarantine cached probe templates; determine whether `-code` execution occurred before declaring a scanner host compromised. Require independent confirmation of signing-key replacement before trusting newly signed content. The internal-test explanation does not neutralize public exposure.
 
+## Automatic updates widen historical template exposure
+
+StepSecurity's report, revised to **January 1, 08:55 UTC** and retrieved during the **02:25 PST / 10:25 UTC** review, clarifies that a user need not have manually downloaded `v10.5.6`: Nuclei's automatic template update could have pulled it during scans between **04:44 and 06:12 UTC**. Inventory automated scans, template caches and container layers as well as explicit downloads. Receiving a template still does not establish code-protocol execution or scanner-host compromise. The source recommends disabling update checks during triage; avoid running a potentially affected scanner merely to inspect its state.
+
+The revised table uses **06:48 UTC** as the end of the nuclei-action/cache exposure window; the older timeline's 06:47 restoration observation is not a reason to shorten the conservative response window. The report counts **37 public workflow files** referencing `nuclei-action@v3` in an **08:41 UTC GitHub code-search snapshot**. That is an analyst-reported reference count, not a count of executions, organizations, exposed hosts or victims; it was not independently reproduced here.
+
+Two public tag-ref lookups independently confirm `nuclei-action` **v3.1.1** resolves to `cc153d0541e1adf8a42bbe31c0a4fb2376147538` and **v2.1.0** to `51a9aa9ebd4ec21ccc43d8618d2b747926cd63dd`. StepSecurity identifies those as pre-incident commits; ref resolution alone is not a clean-code audit. Full pins still require nested-reference review.
+
+Public GitHub metadata independently confirms [goja_nodejs PR 7](https://github.com/projectdiscovery/goja_nodejs/pull/7), [interactsh-web PR 265](https://github.com/projectdiscovery/interactsh-web/pull/265) and [nuclei-templates PR 19008](https://github.com/projectdiscovery/nuclei-templates/pull/19008) are **closed without merging**, with creation times 04:52:50, 05:29:28 and 05:59:31 UTC respectively. This is additional attempted-change scope, not evidence these PRs executed or exposed more credentials. No job logs or secret values were retrieved. Signing-key replacement, credential rotation and outside misuse remain unverified.
+
 ## Earlier developing report
 
 The sections below retain the **06:12 UTC** source cutoff and **06:25 UTC** observations for provenance. Their unresolved operator and still-active branch statements are historical, superseded by the update above.

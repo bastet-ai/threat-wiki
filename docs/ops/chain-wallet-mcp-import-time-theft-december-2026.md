@@ -37,6 +37,14 @@ This is a **server-start trace for one version**, not proof that every affected 
 
 Raw behavior and affected lists match OSV. The new origin was published at 05:28:47 UTC and imported at 05:37:27 UTC on December 31, after the previous scan began; these are disclosure-pipeline times, not attack onset. No package execution or collector contact was performed.
 
+## StepSecurity links the remotely configured fourth wave
+
+During the **January 1, 02:25 PST / 10:25 UTC** review, [StepSecurity's December 31 primary analysis](https://www.stepsecurity.io/blog/malicious-mcp-packages-pypi-two-wallet-stealer-campaigns) links these three packages to the earlier twelve [wallet MCP impersonators](wallet-mcp-python-stealers-december-2026.md#four-waves-linked-by-stepsecurity). It cites shared code structure and the `mcpw-72fbd6f0f2c5c598` collector topic across waves 3 and 4, describing one fifteen-package wallet campaign. This refines the earlier separate analyst campaign labels; it is source-attributed linkage, not verified operator identity or proof of a link to the native kit downloader campaign.
+
+The report says wave 4 obtains file targets and wallet addresses from remote configuration, with **clipboard replacement supported in 0.3.0 and 0.4.0**. Preserve that version distinction: the earlier broader four-version warning does not independently demonstrate clipboard substitution in each release, and Inspector's detailed 0.1.0 trace remains a delayed server-start path. No attempt was made to retrieve the remote configuration or reproduce theft.
+
+Fresh registry checks leave all three JSON endpoints **404** and all three simple indexes **200 with explicit quarantine markers and zero distribution links**. Recovery still requires historical execution and credential/wallet triage, not merely an absent download.
+
 ## Review provenance
 
 The three source publication timestamps are December 31, **02:53-02:56 UTC**, with origin imports around **03:37 UTC**. These date the advisory pipeline, not attack onset. This review used public advisory, analyst and registry metadata only. No distributions were downloaded or executed, wallets connected, credentials tested or reported infrastructure contacted.
