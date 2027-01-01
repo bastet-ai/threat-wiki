@@ -2,11 +2,11 @@
 <rss version="2.0">
   <channel>
 <item>
-<title>Nuclei Action v3 exposes CI secrets and unexpected templates reached v10.5.6, StepSecurity warns</title>
-<link>https://threat.wiki/ops/projectdiscovery-ci-credential-exposure-january-2027/</link>
-<description>Developing report separates CI secret-bearing logs from scanner-host code-template execution. Operator and authorized-testing status remain unresolved. Includes credential rotation, restricted evidence handling and public metadata showing both v10.5.6 release and exact tag lookups now return 404.</description>
-<pubDate>Fri, 01 Jan 2027 06:25:00 GMT</pubDate>
-<guid>https://threat.wiki/ops/projectdiscovery-ci-credential-exposure-january-2027/</guid>
+<title>ProjectDiscovery red-team overrun exposes secrets through two action families</title>
+<link>https://threat.wiki/ops/projectdiscovery-ci-credential-exposure-january-2027/#red-team-disclosure-and-expanded-action-scope</link>
+<description>StepSecurity relays the internal red-team explanation, expands action scope and documents nested mutable references that defeat top-level pins. Includes historical exposure windows, 83 source-reported signed probes and passive markers. Public metadata confirms branch restoration and cleanup, not credential or signing-key rotation.</description>
+<pubDate>Fri, 01 Jan 2027 08:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/projectdiscovery-ci-credential-exposure-january-2027/#red-team-disclosure-and-expanded-action-scope</guid>
 </item>
 <item>
 <title>Rosyn channel-follow warning expands to 0.1.12, still npm latest</title>

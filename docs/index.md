@@ -20,7 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-24 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
-- [**Nuclei Action v3 exposes CI secrets and unexpected code templates reached v10.5.6, StepSecurity warns**](ops/projectdiscovery-ci-credential-exposure-january-2027.md).
+- [**ProjectDiscovery's red-team overrun exposed secrets through two action families; nested mutable references bypass top-level pins**](ops/projectdiscovery-ci-credential-exposure-january-2027.md#red-team-disclosure-and-expanded-action-scope).
 - [**Rosyn's forced WhatsApp channel-follow warning now includes 0.1.12, still advertised as npm latest**](ops/package-warnings-beacons-december-29-2026.md#rosyn-warning-expands-to-0112).
 - [**squirrel-signaling exposes an unauthenticated command endpoint, an analyst reports; both warned releases remain on PyPI**](ops/squirrel-signaling-unauthenticated-command-endpoint-december-2026.md).
 - [**HaloPSA authentication bypass is exploited on unpatched self-hosted systems; patching does not remove earlier compromise**](ops/halopsa-authentication-bypass-halo2shell-december-2026.md).
