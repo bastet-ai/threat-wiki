@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>Nuclei Action v3 exposes CI secrets and unexpected templates reached v10.5.6, StepSecurity warns</title>
+<link>https://threat.wiki/ops/projectdiscovery-ci-credential-exposure-january-2027/</link>
+<description>Developing report separates CI secret-bearing logs from scanner-host code-template execution. Operator and authorized-testing status remain unresolved. Includes credential rotation, restricted evidence handling and public metadata showing both v10.5.6 release and exact tag lookups now return 404.</description>
+<pubDate>Fri, 01 Jan 2027 06:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/projectdiscovery-ci-credential-exposure-january-2027/</guid>
+</item>
+<item>
 <title>Rosyn channel-follow warning expands to 0.1.12, still npm latest</title>
 <link>https://threat.wiki/ops/package-warnings-beacons-december-29-2026/#rosyn-warning-expands-to-0112</link>
 <description>OpenSSF and OSV now name 0.1.10 and 0.1.12; npm retains both. The unchanged Inspector report describes an unwanted channel follow on authenticated connection-open, not installation-time host execution or established credential theft. Includes passive account-action triage and exact-version limits.</description>

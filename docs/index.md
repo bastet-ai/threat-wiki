@@ -20,6 +20,7 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-24 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**Nuclei Action v3 exposes CI secrets and unexpected code templates reached v10.5.6, StepSecurity warns**](ops/projectdiscovery-ci-credential-exposure-january-2027.md).
 - [**Rosyn's forced WhatsApp channel-follow warning now includes 0.1.12, still advertised as npm latest**](ops/package-warnings-beacons-december-29-2026.md#rosyn-warning-expands-to-0112).
 - [**squirrel-signaling exposes an unauthenticated command endpoint, an analyst reports; both warned releases remain on PyPI**](ops/squirrel-signaling-unauthenticated-command-endpoint-december-2026.md).
 - [**HaloPSA authentication bypass is exploited on unpatched self-hosted systems; patching does not remove earlier compromise**](ops/halopsa-authentication-bypass-halo2shell-december-2026.md).
@@ -29,4 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-24 U
 - [**ankitx-helper steals files and environment data during installation; both warned releases are quarantined**](ops/ishanx-helper-process-workspace-secret-theft-december-2026.md#ankitx-helper-joins-the-analyst-campaign).
 - [**All 1,934 ByteDance filesystem-server downloads in a pre-fix week had path flaws, StepSecurity reports**](ops/bytedance-mcp-filesystem-boundary-failures-december-2026.md#affected-version-downloads-before-the-network-fix).
 - [**Pasqua's forced WhatsApp channel-follow warning now includes 2.1.3, still advertised as npm latest**](ops/package-warnings-beacons-december-29-2026.md#pasqua-warning-expands-to-213).
-- [**machine-learning-safe-json executes a disguised remote Python script on import; the affected release remains PyPI latest**](ops/safe-json-import-execution-license-input-forwarding-december-2026.md).
