@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>squirrel-signaling mounts hidden command execution during normal FastAPI integration</title>
+<link>https://threat.wiki/ops/squirrel-signaling-unauthenticated-command-endpoint-december-2026/#normal-router-mounting-exposes-command-execution</link>
+<description>Inspector identifies the unauthenticated HTTP command route and normal integration trigger for both warned releases, still on PyPI. Separate litespan analysis traces public-API native module staging without decoding the payload; hbhelper 0.3.6 adds a 64-worker reverse-relay analysis with function-call, not import, activation. Raw OpenSSF and OSV behavior/version comparisons and fresh registry checks pass. No exploitation or family attribution established.</description>
+<pubDate>Sat, 02 Jan 2027 06:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/squirrel-signaling-unauthenticated-command-endpoint-december-2026/#normal-router-mounting-exposes-command-execution</guid>
+</item>
+<item>
 <title>Fifteen wallet MCP impersonators linked; delayed launch narrows activation evidence</title>
 <link>https://threat.wiki/ops/wallet-mcp-python-stealers-december-2026/#four-waves-linked-by-stepsecurity</link>
 <description>StepSecurity links four wallet-stealer waves, narrows wave-2 activation to delayed server startup and distinguishes persistence code from invocation. Eight separate kit packages share native loaders but their second stage remains unanalyzed. Fresh registry metadata checks all 23 names. ProjectDiscovery coverage also adds automatic template-update exposure and independently checked release refs and closed PRs.</description>

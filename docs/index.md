@@ -20,6 +20,9 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-25 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**squirrel-signaling mounts an unauthenticated command route during normal FastAPI integration; both warned releases remain available**](ops/squirrel-signaling-unauthenticated-command-endpoint-december-2026.md#normal-router-mounting-exposes-command-execution).
+- [**litespan's ordinary search API reaches native module staging; the embedded payload remains undecoded**](ops/litespan-native-remote-code-dropper-december-2026.md#public-api-reaches-native-module-staging).
+- [**hbhelper 0.3.6 starts a 64-worker remotely controlled relay when called, not on import**](ops/package-relays-beacons-channel-follows-december-28-2026.md#hbhelper-036-uses-a-64-worker-reverse-relay).
 - [**Fifteen wallet MCP impersonators form four linked waves; delayed server launch, not import, activates the reviewed second wave**](ops/wallet-mcp-python-stealers-december-2026.md#four-waves-linked-by-stepsecurity).
 - [**Nuclei automatic template updates could pull the withdrawn probe release without a manual download**](ops/projectdiscovery-ci-credential-exposure-january-2027.md#automatic-updates-widen-historical-template-exposure).
 - [**Eight MCP kit packages share native downloaders across npm and PyPI; the second stage remains unanalyzed**](ops/mcp-kit-native-droppers-december-2026.md#cross-registry-loader-linkage-and-second-stage-limits).
@@ -27,6 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-25 U
 - [**squirrel-signaling exposes an unauthenticated command endpoint, an analyst reports; both warned releases remain on PyPI**](ops/squirrel-signaling-unauthenticated-command-endpoint-december-2026.md).
 - [**HaloPSA authentication bypass is exploited on unpatched self-hosted systems; patching does not remove earlier compromise**](ops/halopsa-authentication-bypass-halo2shell-december-2026.md).
 - [**ankitx-helper scans process secrets and archives workspace files before setup completes, Inspector reports**](ops/ishanx-helper-process-workspace-secret-theft-december-2026.md#ankitx-helper-process-scanning-corroborated).
-- [**Four malware campaigns hide configuration behind public blockchain gateways; ledger history cannot identify infected readers**](ops/blockchain-c2-four-campaigns-december-2026.md).
-- [**litespan 2.4.7 hides a native remote-code dropper; PyPI now explicitly quarantines it**](ops/litespan-native-remote-code-dropper-december-2026.md).
-- [**ankitx-helper steals files and environment data during installation; both warned releases are quarantined**](ops/ishanx-helper-process-workspace-secret-theft-december-2026.md#ankitx-helper-joins-the-analyst-campaign).
