@@ -20,6 +20,8 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-26 U
 <!-- /popular-this-week:auto -->
 
 ## Recent entries
+- [**Juju upstream CI branches collected secrets before PRs merged; branch cleanup did not remove reported output**](ops/canonical-juju-ci-credential-exposure-january-2027.md).
+- [**Sixteen Dagster releases steal credentials at Python startup without a Dagster import; affected files are no longer linked by PyPI**](ops/dagster-pypi-startup-credential-theft-january-2027.md).
 - [**Nuclei v3.12.0 retires the exposed signing key; updating templates alone leaves older clients trusting it**](ops/projectdiscovery-ci-credential-exposure-january-2027.md#signing-key-replacement-and-official-postmortem).
 - [**squirrel-signaling mounts an unauthenticated command route during normal FastAPI integration; both warned releases remain available**](ops/squirrel-signaling-unauthenticated-command-endpoint-december-2026.md#normal-router-mounting-exposes-command-execution).
 - [**litespan's ordinary search API reaches native module staging; the embedded payload remains undecoded**](ops/litespan-native-remote-code-dropper-december-2026.md#public-api-reaches-native-module-staging).
@@ -28,5 +30,3 @@ _Auto-maintained from Cloudflare zone analytics, last 7 days ending 2026-12-26 U
 - [**Nuclei automatic template updates could pull the withdrawn probe release without a manual download**](ops/projectdiscovery-ci-credential-exposure-january-2027.md#automatic-updates-widen-historical-template-exposure).
 - [**Eight MCP kit packages share native downloaders across npm and PyPI; the second stage remains unanalyzed**](ops/mcp-kit-native-droppers-december-2026.md#cross-registry-loader-linkage-and-second-stage-limits).
 - [**Rosyn's forced WhatsApp channel-follow warning now includes 0.1.12, still advertised as npm latest**](ops/package-warnings-beacons-december-29-2026.md#rosyn-warning-expands-to-0112).
-- [**squirrel-signaling exposes an unauthenticated command endpoint, an analyst reports; both warned releases remain on PyPI**](ops/squirrel-signaling-unauthenticated-command-endpoint-december-2026.md).
-- [**HaloPSA authentication bypass is exploited on unpatched self-hosted systems; patching does not remove earlier compromise**](ops/halopsa-authentication-bypass-halo2shell-december-2026.md).

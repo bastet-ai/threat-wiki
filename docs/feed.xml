@@ -2,6 +2,20 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>Juju upstream CI branches collected secrets before PR merge</title>
+<link>https://threat.wiki/ops/canonical-juju-ci-credential-exposure-january-2027/</link>
+<description>StepSecurity reports six secret artifacts and six suspect registry-login log outputs across three Juju repositories. Six PR APIs independently verify closed/unmerged status, not job contents. Branch cleanup is not revocation; downstream image compromise is not established. Separate Dagster coverage verifies sixteen startup-stealer advisories and removal of affected PyPI file links.</description>
+<pubDate>Sat, 02 Jan 2027 16:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/canonical-juju-ci-credential-exposure-january-2027/</guid>
+</item>
+<item>
+<title>Sixteen Dagster releases steal credentials at Python startup without a Dagster import</title>
+<link>https://threat.wiki/ops/dagster-pypi-startup-credential-theft-january-2027/</link>
+<description>Raw OpenSSF and OSV descriptions and exact version sets match for all sixteen releases. PyPI simple indexes no longer link affected files; five exact releases retain yanked empty metadata and eleven return 404. Includes offline inspection, credential rotation and rebuild guidance. No packages or reported collector accessed.</description>
+<pubDate>Sat, 02 Jan 2027 16:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/dagster-pypi-startup-credential-theft-january-2027/</guid>
+</item>
+<item>
 <title>Nuclei v3.12.0 retires the exposed signing key; older clients still trust it</title>
 <link>https://threat.wiki/ops/projectdiscovery-ci-credential-exposure-january-2027/#signing-key-replacement-and-official-postmortem</link>
 <description>ProjectDiscovery publishes its postmortem and reports credential replacement. Nuclei v3.12.0 removes old-key trust; templates v10.5.7 use the new key. Both release APIs verified. Adds the extended actions v1 window, interactsh image-tag inventory and failed agent approval controls, preserving publisher impact claims as attributed rather than independently audited.</description>

@@ -7,6 +7,8 @@ nav:
   - Home: index.md
   - Blog: blog/index.md
   - Ops:
+      - "Canonical Juju CI credential exposure": ops/canonical-juju-ci-credential-exposure-january-2027.md
+      - "Dagster PyPI startup credential theft": ops/dagster-pypi-startup-credential-theft-january-2027.md
       - "ProjectDiscovery CI credential exposure": ops/projectdiscovery-ci-credential-exposure-january-2027.md
       - "squirrel-signaling unauthenticated command endpoint": ops/squirrel-signaling-unauthenticated-command-endpoint-december-2026.md
       - "HaloPSA authentication bypass and Halo2Shell exploitation": ops/halopsa-authentication-bypass-halo2shell-december-2026.md
