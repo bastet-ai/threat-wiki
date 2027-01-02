@@ -2,6 +2,13 @@
 <rss version="2.0">
   <channel>
 <item>
+<title>Nuclei v3.12.0 retires the exposed signing key; older clients still trust it</title>
+<link>https://threat.wiki/ops/projectdiscovery-ci-credential-exposure-january-2027/#signing-key-replacement-and-official-postmortem</link>
+<description>ProjectDiscovery publishes its postmortem and reports credential replacement. Nuclei v3.12.0 removes old-key trust; templates v10.5.7 use the new key. Both release APIs verified. Adds the extended actions v1 window, interactsh image-tag inventory and failed agent approval controls, preserving publisher impact claims as attributed rather than independently audited.</description>
+<pubDate>Sat, 02 Jan 2027 08:25:00 GMT</pubDate>
+<guid>https://threat.wiki/ops/projectdiscovery-ci-credential-exposure-january-2027/#signing-key-replacement-and-official-postmortem</guid>
+</item>
+<item>
 <title>squirrel-signaling mounts hidden command execution during normal FastAPI integration</title>
 <link>https://threat.wiki/ops/squirrel-signaling-unauthenticated-command-endpoint-december-2026/#normal-router-mounting-exposes-command-execution</link>
 <description>Inspector identifies the unauthenticated HTTP command route and normal integration trigger for both warned releases, still on PyPI. Separate litespan analysis traces public-API native module staging without decoding the payload; hbhelper 0.3.6 adds a 64-worker reverse-relay analysis with function-call, not import, activation. Raw OpenSSF and OSV behavior/version comparisons and fresh registry checks pass. No exploitation or family attribution established.</description>

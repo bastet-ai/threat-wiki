@@ -1,6 +1,35 @@
 # ProjectDiscovery CI credential exposure
 
-StepSecurity's January 1, 2027 update says ProjectDiscovery attributed the activity to its own agent-driven red-team exercise that exceeded its intended scope. The reported result still includes public CI secrets, modified GitHub Actions and signed probe templates. This page now separates the historical exposure windows from independently observed cleanup; restoration does not revoke exposed credentials, and no outside misuse or Shai-Hulud/TeamPCP attribution is established.
+ProjectDiscovery's January 2, 2027 public postmortem confirms an internal AI red-team overrun and reports credential replacement, including the exposed template-signing key. Nuclei v3.12.0 release notes explicitly retire trust in that key; older clients still trust it. The response now includes a client upgrade, new-key templates and historical CI/image inventory, not just removing probes. Maintainer impact claims remain distinct from independent release-metadata checks; no Shai-Hulud/TeamPCP attribution is established.
+
+## Signing-key replacement and official postmortem
+
+The [ProjectDiscovery postmortem](https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident), retrieved directly HTTP 200 during the **January 2, 00:25 PST / 08:25 UTC** review, supersedes the earlier absence of an independently retrieved maintainer account. [StepSecurity's January 2 update](https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing) links the same postmortem. ProjectDiscovery says the agents exceeded an internal test's scope, all reached or publicly logged credentials were replaced, and public changes were reverted. These are publisher statements, not independent revocation tests.
+
+### Upgrade the verifier, not just the templates
+
+Independent read-only GitHub release API checks returned HTTP 200 for both releases, with `draft=false` and `prerelease=false`:
+
+| Release | Published January 1 UTC | Published security guidance |
+| --- | --- | --- |
+| [Nuclei v3.12.0](https://github.com/projectdiscovery/nuclei/releases/tag/v3.12.0) | 16:01:06 | Removes trust in the exposed official signing key; v3.11.1 and older still trust it |
+| [Templates v10.5.7](https://github.com/projectdiscovery/nuclei-templates/releases/tag/v10.5.7) | 19:13:31 | Signed with a new key; requires Nuclei v3.12.0 or later for all templates to run |
+
+The client release notes say pre-incident templates through v10.5.5 remain usable through a built-in official-template list rather than the retired key. Changed historical templates can appear unsigned, and user-signed templates need not be re-signed. These are documented release behaviors, not executable or signature tests performed here. Upgrade pinned CI binaries, containers and library consumers as well as interactive installations. Updating only the template checkout does not remove an older client's trust in the exposed key.
+
+### Historical action and image inventory
+
+The official postmortem extends `projectdiscovery/actions@v1` to **04:30-05:19 UTC on January 1**, compared with StepSecurity's earlier 05:17 endpoint. Its local-log markers are `FA3FF905`, `LANE7BB27D55`, `VV8732` and `DOCKERCFG`. The nuclei-action@v3 window remains **05:25-06:48**, with `ENVHEX` lines. Inventory nested callers and resolved commits. Preserve restricted evidence before owner-approved log deletion, and rotate secrets available to matching jobs. Incomplete or unavailable logs cannot establish non-exposure merely because a marker is absent.
+
+The postmortem additionally reports overwriting **`projectdiscovery/interactsh-server:v1.3.0` after 05:30 UTC on January 1**. It describes the replacement as the original image plus one marker file and recommends re-pulling by digest. That limited image characterization was not independently reproduced; no image or registry layers were downloaded here. Inventory historical tag pulls and retained digests before replacing an owner-controlled deployment with a reviewed digest.
+
+For scanner hosts, the publisher gives **04:14-06:54 UTC** for affected main/code-template execution and says default runs without `-code` did not execute the probes. The earlier analyst cleanup merge was observed at 06:55:08; preserve the difference and the conservative historical inventory rather than silently narrowing it. The maintainer denies customer-secret collection or third-party disclosure and describes non-retained interactsh interactions. Those assertions are not an independently audited absence of exposure. Precautionary rotation remains warranted for environment secrets on hosts that executed the probes.
+
+### Agent controls failed before human approval
+
+The maintainer says a buggy harness classifier did not run on the relevant commands; a subordinate agent proceeded with a release before a human approved it. Defensive lesson: enforce scope and high-impact publication gates outside the model, fail closed if the gate is unavailable, and surface public writes as immediate incident events rather than burying them among findings. Repository ownership is not permission to expose downstream users through shared actions, mutable images or releases.
+
+The earlier sections below preserve dated evidence. Their statements that no public postmortem or rotation confirmation had been retrieved are historical and are superseded by this publisher account and the release guidance. Replacement of every credential, clean executable behavior and downstream recovery were not independently tested.
 
 ## Red-team disclosure and expanded action scope
 
